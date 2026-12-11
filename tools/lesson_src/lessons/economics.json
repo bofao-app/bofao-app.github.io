@@ -1,0 +1,129 @@
+{
+"how-companies-earn": {"title": "How companies make money", "summary": "Business models, moats and who really pays.", "mins": 5, "level": 1,
+ "intro": "Every company has a business model: a way it earns more from customers than it spends serving them. Understanding it is the first step in understanding any stock.",
+ "sections": [
+  {"h": "Business models", "p": ["Some companies sell products, like Toyota selling cars. Some sell subscriptions, like Netflix. Some earn fees on transactions, like Visa, and some sell advertising, like Google and Meta.", "Many mix several of these."]},
+  {"h": "Customers and moats", "p": ["Strong businesses have something that keeps customers coming back and rivals out, often called a moat.", "Moats include a famous brand, a network everyone uses, very low costs, or products that are hard to switch away from."]},
+  {"h": "Follow the money", "p": ["Ask who pays, how often, and why they'd keep paying.", "A company paid every month by loyal customers is usually more predictable than one that has to win every sale again."]}],
+ "figure": {"type": "waterfall", "labels": ["Revenue", "Costs", "Taxes", "Profit"], "caption": "Money in, money out: what's left is profit. Example numbers."},
+ "example": {"h": "Real-world example", "p": "Visa doesn't lend money or issue cards. It runs the network that connects banks and stores, and earns a small fee each time a Visa card is used. Because it doesn't take on lending risk, it keeps a large share of its revenue as profit."},
+ "vocab": [["Business model", "How a company earns money."], ["Recurring revenue", "Money that comes in regularly, such as subscriptions."], ["Moat", "A lasting advantage that protects a business from competitors."], ["Customer", "Whoever actually pays the company, which isn't always the user."]],
+ "takeaways": ["Every company has a model for earning money.", "Moats keep customers loyal and rivals away.", "Recurring revenue is usually more predictable."],
+ "quiz": [
+  {"q": "How does Google earn most of its money?", "a": ["Advertising", "Selling phones", "Bank loans"], "c": 0, "e": "Ads on Search and YouTube bring in most of its revenue."},
+  {"q": "What is a moat?", "a": ["A lasting advantage that keeps competitors out", "A company's office building", "A type of loan"], "c": 0, "e": "Brands, networks and low costs are common moats."},
+  {"q": "Which of these is recurring revenue?", "a": ["A monthly subscription", "A one-time sale of a house", "A lottery win"], "c": 0, "e": "Subscriptions repeat on a schedule."}],
+ "check": {"q": "A free social app earns money only from ads. Who is its paying customer?", "a": ["Advertisers", "The users", "No one"], "c": 0, "e": "Users get the app free; advertisers pay to reach them."}},
+
+"revenue-profit": {"title": "Revenue and profit", "summary": "From sales to the bottom line, margins and P/E.", "mins": 6, "level": 2,
+ "intro": "Revenue is all the money a company brings in from sales. Profit is what's left after paying every cost. A company can have huge revenue and still lose money.",
+ "sections": [
+  {"h": "From revenue to profit", "p": ["Start with revenue and subtract the direct cost of what was sold to get gross profit. Subtract running costs like salaries, rent and research to get operating profit.", "Subtract interest and taxes to get net income: the bottom line."]},
+  {"h": "Margins", "p": ["Profit margin is profit divided by revenue. A software company might keep 25 cents of profit from every dollar of sales; a supermarket might keep 2 or 3 cents.", "Neither is good or bad on its own. Compare companies in the same industry."]},
+  {"h": "Earnings per share and P/E", "p": ["Earnings per share, or EPS, is net income divided by the number of shares.", "The price-to-earnings ratio, or P/E, divides the share price by EPS. A P/E of 20 means investors pay $20 for each $1 of yearly profit."]}],
+ "figure": {"type": "waterfall", "labels": ["Revenue", "Costs", "Taxes", "Profit"], "caption": "From $100 of revenue to $24 of profit. Example numbers."},
+ "example": {"h": "Real-world example", "p": "Amazon reported losses or tiny profits for years after going public in 1997, while its revenue grew quickly and it reinvested in growth. Investors who looked only at profit at the time missed how the business was being built."},
+ "vocab": [["Revenue", "Total money from sales, before any costs."], ["Net income", "Profit after all costs, interest and taxes."], ["Profit margin", "Profit divided by revenue."], ["P/E ratio", "Share price divided by earnings per share."]],
+ "takeaways": ["Revenue is money in; profit is what's left.", "Compare margins within the same industry.", "P/E shows how much investors pay for $1 of profit."],
+ "quiz": [
+  {"q": "A company has $100 million of revenue and $10 million of net income. Its net margin is…", "a": ["10%", "90%", "1%"], "c": 0, "e": "$10 million ÷ $100 million = 10%."},
+  {"q": "A stock costs $60 and earns $3 per share. Its P/E is…", "a": ["20", "3", "180"], "c": 0, "e": "$60 ÷ $3 = 20."},
+  {"q": "Can a company with high revenue lose money?", "a": ["Yes, if its costs are higher than its revenue", "No, never", "Only on weekends"], "c": 0, "e": "Revenue is before costs; profit is after."}],
+ "check": {"q": "Two supermarkets have similar sales. A has a 2% margin and B has a 4% margin. Which keeps more profit from each $100 of sales?", "a": ["B keeps $4, A keeps $2", "A keeps more", "They keep the same"], "c": 0, "e": "Margin × sales: 4% of $100 is $4, 2% is $2."}},
+
+"supply-demand": {"title": "Supply and demand", "summary": "How prices get set in almost every market.", "mins": 4, "level": 1,
+ "intro": "Supply and demand explain how prices are set in almost every market, from coffee to stocks to housing.",
+ "sections": [
+  {"h": "Demand", "p": ["Demand is how much of something people want at each price.", "Usually, the higher the price, the less people buy."]},
+  {"h": "Supply", "p": ["Supply is how much sellers offer at each price.", "Higher prices usually encourage more production, because selling becomes more profitable."]},
+  {"h": "Finding the price", "p": ["The market price settles where the amount people want to buy equals the amount sellers want to sell.", "When demand jumps or supply drops, prices rise; when demand falls or supply surges, prices fall."]}],
+ "figure": {"type": "supplydemand", "labels": ["Price", "Quantity", "Demand", "Supply", "Market price"], "caption": "The price settles where the two curves cross."},
+ "example": {"h": "Real-world example", "p": "In 2020 and 2021, demand for computer chips surged while factories struggled to keep up, and carmakers couldn't get enough chips. Fewer new cars were built, and used-car prices in the US jumped sharply."},
+ "vocab": [["Demand", "How much buyers want at each price."], ["Supply", "How much sellers offer at each price."], ["Equilibrium", "The price where supply and demand meet."], ["Shortage", "When people want more than is available at the current price."]],
+ "takeaways": ["Higher prices usually mean less demand and more supply.", "Prices settle where supply meets demand.", "Shocks to either side move prices."],
+ "quiz": [
+  {"q": "If demand rises and supply stays the same, prices usually…", "a": ["Rise", "Fall", "Stay the same"], "c": 0, "e": "More buyers compete for the same amount."},
+  {"q": "Higher prices tend to make producers…", "a": ["Supply more", "Supply less", "Stop selling"], "c": 0, "e": "Selling becomes more profitable."},
+  {"q": "What is a shortage?", "a": ["People want more than is available at the current price", "Too much is produced", "Prices fall"], "c": 0, "e": "Shortages usually push prices up."}],
+ "check": {"q": "A drought destroys much of this year's coffee harvest. What usually happens to coffee prices?", "a": ["They rise", "They fall", "They don't change"], "c": 0, "e": "Less supply with the same demand pushes prices up."}},
+
+"inflation": {"title": "Inflation", "summary": "Why prices rise and what it does to your money.", "mins": 5, "level": 1,
+ "intro": "Inflation is the general rise in prices over time. When it's high, each dollar buys less, and savings sitting in cash quietly lose value.",
+ "sections": [
+  {"h": "Measuring it", "p": ["Governments track the price of a basket of everyday goods and services. In the US, the Consumer Price Index, or CPI, is the best-known measure.", "If the basket costs 3% more than a year ago, inflation is 3%."]},
+  {"h": "What causes it", "p": ["Prices rise when demand outruns what the economy can produce, when costs like energy jump, or when a lot of new money enters the economy.", "Expectations matter too: if everyone expects prices to rise, they often do."]},
+  {"h": "What it means for you", "p": ["Inflation erodes cash. Borrowers with fixed-rate loans can benefit, because they repay with dollars that are worth less.", "Central banks usually aim for low, steady inflation, often around 2% a year."]}],
+ "figure": {"type": "inflation", "labels": ["Today", "In 10 years", "In 20 years", "In 30 years", "What $100 buys with 3% yearly inflation"], "caption": "Purchasing power shrinks a little every year."},
+ "example": {"h": "Real-world example", "p": "US inflation reached 9.1% in June 2022, its highest in about 40 years, after pandemic disruptions and an energy-price shock. In extreme cases, such as Zimbabwe in 2008 or Venezuela in the late 2010s, prices rose so fast that money became almost worthless."},
+ "vocab": [["Inflation", "The general rise in prices over time."], ["CPI", "Consumer Price Index: a measure of everyday prices."], ["Purchasing power", "How much your money can buy."], ["Hyperinflation", "Extremely fast inflation, often defined as over 50% a month."]],
+ "takeaways": ["Inflation means each dollar buys less over time.", "Central banks usually target about 2% a year.", "Cash loses purchasing power when inflation is high."],
+ "quiz": [
+  {"q": "A basket of goods cost $100 last year and $104 now. Inflation is…", "a": ["4%", "104%", "0.4%"], "c": 0, "e": "The basket costs 4% more."},
+  {"q": "All else equal, who benefits from inflation?", "a": ["Borrowers with fixed-rate loans", "People holding lots of cash", "Lenders at fixed rates"], "c": 0, "e": "They repay with dollars that buy less."},
+  {"q": "What inflation rate do many central banks aim for?", "a": ["About 2% a year", "Exactly 0%", "20% a year"], "c": 0, "e": "Low, steady inflation is the usual goal."}],
+ "check": {"q": "Your savings account pays 1% a year while inflation is 4%. What's happening to your purchasing power?", "a": ["It's shrinking by about 3% a year", "It's growing", "It's unchanged"], "c": 0, "e": "Your real return is roughly 1% − 4% = −3%."}},
+
+"interest-rates": {"title": "Interest rates", "summary": "The price of borrowing, and how it moves markets.", "mins": 6, "level": 2,
+ "intro": "An interest rate is the price of borrowing money. When rates change, the effects ripple through loans, savings, businesses and the stock market.",
+ "sections": [
+  {"h": "Borrowers and savers", "p": ["Higher rates make loans for homes, cars and businesses more expensive, so people borrow and spend less.", "They also mean savers earn more on deposits and bonds."]},
+  {"h": "Rates and stocks", "p": ["When safe investments pay more, stocks have to work harder to attract money, and companies' future profits look less valuable in today's dollars.", "That's why rising rates often hit fast-growing companies hardest."]},
+  {"h": "Bonds move the opposite way", "p": ["A bond pays fixed interest. If rates rise, new bonds pay more, so existing bonds paying less fall in price.", "When rates fall, existing bonds rise in price."]}],
+ "figure": {"type": "rates", "labels": ["Interest rates rise", "Loans cost more", "Savings and new bonds pay more", "Existing bond prices fall", "Stocks often wobble"], "caption": "One change, many ripples."},
+ "example": {"h": "Real-world example", "p": "The US Federal Reserve raised its key rate from near zero in March 2022 to 5.25–5.50% by July 2023, one of its fastest increases in decades. Mortgage rates roughly doubled, and many growth stocks fell sharply in 2022."},
+ "vocab": [["Interest rate", "The yearly cost of borrowing money, as a percentage."], ["Bond", "A loan to a government or company that pays fixed interest."], ["Yield", "The yearly return an investment pays, as a percentage of its price."], ["Mortgage", "A loan used to buy a home."]],
+ "takeaways": ["Rates are the price of borrowing.", "Higher rates cool spending and pressure stock prices.", "Bond prices move opposite to rates."],
+ "quiz": [
+  {"q": "When rates rise, existing bond prices usually…", "a": ["Fall", "Rise", "Stay the same"], "c": 0, "e": "New bonds pay more, so older ones are worth less."},
+  {"q": "Higher rates usually make mortgages…", "a": ["More expensive", "Cheaper", "Free"], "c": 0, "e": "Borrowing costs more."},
+  {"q": "Why can rising rates hurt growth stocks?", "a": ["Their future profits are worth less in today's money", "Growth companies can't borrow at all", "Rates don't affect stocks"], "c": 0, "e": "Profits expected far in the future get discounted more heavily."}],
+ "check": {"q": "Savings accounts start paying 5% instead of 0.5%. What might some investors do?", "a": ["Move some money from risky stocks into savings", "Buy only riskier stocks", "Nothing at all"], "c": 0, "e": "A safe 5% makes some people less willing to take stock-market risk."}},
+
+"federal-reserve": {"title": "The Federal Reserve", "summary": "America's central bank and its tools.", "mins": 6, "level": 2,
+ "intro": "The Federal Reserve, or Fed, is the central bank of the United States. Its decisions on interest rates move markets around the world.",
+ "sections": [
+  {"h": "What it is", "p": ["Congress created the Fed in December 1913, after a series of banking panics.", "Its two main goals, often called the dual mandate, are maximum employment and stable prices. It also supervises banks and lends to them in emergencies."]},
+  {"h": "Its main tool", "p": ["The Fed sets a target for the federal funds rate, the rate banks charge each other for overnight loans.", "That rate influences loans, mortgages and savings rates across the whole economy."]},
+  {"h": "Other tools", "p": ["The Fed can also buy or sell government bonds to change how much money flows through the economy.", "Buying in very large amounts, called quantitative easing, was used after 2008 and in 2020 to support the economy."]}],
+ "figure": {"type": "fed", "labels": ["The Fed sets its key rate", "Banks' borrowing costs change", "Loan and savings rates follow", "People and businesses spend more or less", "Inflation and jobs respond"], "caption": "How a rate decision travels through the economy."},
+ "example": {"h": "Real-world example", "p": "In March 2020, as COVID-19 shut down economies, the Fed cut its key rate to near zero and began buying bonds on a huge scale. Markets steadied, and the S&P 500 recovered its losses by August 2020."},
+ "vocab": [["Central bank", "The institution that manages a country's money and interest rates."], ["Federal funds rate", "The Fed's key rate for overnight loans between banks."], ["Dual mandate", "The Fed's goals of maximum employment and stable prices."], ["Quantitative easing", "A central bank buying bonds in large amounts to support the economy."]],
+ "takeaways": ["The Fed is the US central bank, created in 1913.", "It aims for maximum employment and stable prices.", "Its rate decisions ripple through every market."],
+ "quiz": [
+  {"q": "When was the Federal Reserve created?", "a": ["1913", "1776", "2008"], "c": 0, "e": "The Federal Reserve Act was signed in December 1913."},
+  {"q": "What are the Fed's two main goals?", "a": ["Maximum employment and stable prices", "High stock prices and low taxes", "Printing money and lending to individuals"], "c": 0, "e": "This is the dual mandate."},
+  {"q": "What is quantitative easing?", "a": ["Buying bonds in large amounts to support the economy", "Raising taxes", "Closing banks"], "c": 0, "e": "It pushes money into the financial system."}],
+ "check": {"q": "Inflation is far above 2% and unemployment is low. What would the Fed typically do?", "a": ["Raise interest rates", "Cut rates to zero", "Send money to every household"], "c": 0, "e": "Higher rates cool spending and bring inflation down."}},
+
+"recessions": {"title": "Recessions", "summary": "Why economies shrink and how to get through it.", "mins": 5, "level": 2,
+ "intro": "A recession is a significant, widespread decline in economic activity: people spend less, companies earn less and unemployment rises. Recessions are painful but a normal part of the economic cycle.",
+ "sections": [
+  {"h": "The business cycle", "p": ["Economies tend to move in cycles: expansion, a peak, a contraction or recession, a low point called the trough, and then recovery.", "A common rule of thumb calls two straight quarters of shrinking output a recession, but in the US a committee of economists makes the official call."]},
+  {"h": "What happens", "p": ["Businesses cut back, layoffs rise and profits fall.", "Stock markets often fall before a recession is officially announced, because investors look ahead."]},
+  {"h": "Getting through one", "p": ["Recessions have always ended, though some last much longer than others.", "An emergency fund, diversified investments and steady regular investing help people avoid selling at the worst time."]}],
+ "figure": {"type": "cycle", "labels": ["Expansion", "Peak", "Recession", "Trough", "Time", "Economic output"], "caption": "The business cycle: growth, a peak, a downturn, a trough, and recovery."},
+ "example": {"h": "Real-world example", "p": "The Great Recession officially ran from December 2007 to June 2009, the longest US downturn since World War II. The COVID-19 recession of 2020 was the shortest on record: just two months, from February to April."},
+ "vocab": [["Recession", "A significant, widespread decline in economic activity."], ["GDP", "Gross domestic product: the value of everything an economy produces."], ["Business cycle", "The repeating pattern of expansion and contraction."], ["Unemployment rate", "The share of people who want work but can't find it."]],
+ "takeaways": ["Recessions are a normal part of the cycle.", "Stocks often fall before a recession is announced.", "Preparation beats prediction."],
+ "quiz": [
+  {"q": "What's a common rule of thumb for a recession?", "a": ["Two straight quarters of shrinking output", "One bad day for stocks", "Any rise in prices"], "c": 0, "e": "In the US the official call is made by a committee, but this rule of thumb is widely used."},
+  {"q": "How long was the 2020 COVID recession?", "a": ["About two months", "Ten years", "It never ended"], "c": 0, "e": "It ran from February to April 2020."},
+  {"q": "Why do stocks often fall before a recession is announced?", "a": ["Investors look ahead", "Exchanges close", "Companies stop reporting"], "c": 0, "e": "Prices reflect expectations about the future."}],
+ "check": {"q": "Headlines say a recession may be coming. Your money is invested for 20 years and you have an emergency fund. What's a sensible response?", "a": ["Stick to your plan and keep investing regularly", "Sell everything today", "Borrow to buy more"], "c": 0, "e": "You're prepared, and your horizon is long."}},
+
+"economic-indicators": {"title": "Economic indicators", "summary": "GDP, jobs and inflation: the numbers markets watch.", "mins": 5, "level": 3,
+ "intro": "Economic indicators are the regular measurements that show how an economy is doing. Investors watch them because they shape interest rates, profits and prices.",
+ "sections": [
+  {"h": "GDP", "p": ["Gross domestic product measures the total value of goods and services an economy produces.", "Growing GDP usually means more jobs and profits; shrinking GDP can signal a recession."]},
+  {"h": "Jobs and inflation", "p": ["Every month the US reports how many jobs were added and the unemployment rate, and inflation data like the CPI shows how fast prices are rising.", "Together they guide the Fed's interest-rate decisions."]},
+  {"h": "Leading and lagging", "p": ["Some indicators, like new orders and consumer confidence, tend to change before the economy turns. These are leading indicators.", "Others, like unemployment, often change after. No single number tells the whole story."]}],
+ "figure": {"type": "gauges", "labels": ["GDP growth", "Unemployment", "Inflation"], "caption": "Investors read several gauges together to judge whether the economy is running too hot or too cold."},
+ "example": {"h": "Real-world example", "p": "When a monthly US jobs or inflation report comes in much stronger or weaker than economists expected, stock and bond markets can move sharply within minutes, because the numbers change expectations for interest rates."},
+ "vocab": [["Economic indicator", "A regularly published statistic about the economy."], ["Leading indicator", "A measure that tends to change before the economy does."], ["Lagging indicator", "A measure that changes after the economy has turned."], ["Consumer confidence", "A survey of how optimistic people feel about the economy."]],
+ "takeaways": ["GDP, jobs and inflation are the big three.", "Surprises move markets more than the numbers themselves.", "Read several indicators together."],
+ "quiz": [
+  {"q": "What does GDP measure?", "a": ["The value of everything an economy produces", "Stock prices", "Government debt only"], "c": 0, "e": "It's the broadest measure of economic output."},
+  {"q": "Unemployment is usually a…", "a": ["Lagging indicator", "Leading indicator", "Stock ticker"], "c": 0, "e": "Job losses usually show up after a downturn has started."},
+  {"q": "Why can a jobs report move markets?", "a": ["It changes expectations for interest rates", "It sets stock prices by law", "It's announced only once a decade"], "c": 0, "e": "Strong jobs data can mean higher rates for longer, and weak data the opposite."}],
+ "check": {"q": "Inflation comes in much hotter than expected. What do markets often assume next?", "a": ["Interest rates may stay higher for longer", "Rates will be cut immediately", "Nothing will change"], "c": 0, "e": "Hot inflation makes rate cuts less likely."}}
+}

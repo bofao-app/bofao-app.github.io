@@ -1,0 +1,55 @@
+import sys, json, time, re
+sys.path.insert(0, '/home/claude/scripts')
+from mocks import handle
+from playwright.sync_api import sync_playwright
+BASE = 'http://127.0.0.1:8790/'
+res = []
+def ok(name, cond, extra=''):
+    res.append(cond); print(('PASS ' if cond else 'FAIL ') + name + (' :: ' + str(extra) if extra else ''))
+with sync_playwright() as p:
+    b = p.chromium.launch()
+    ctx = b.new_context(viewport={'width': 1366, 'height': 900})
+    ctx.route(re.compile(r'^https?://(?!127\.0\.0\.1)'), handle)
+    ctx.route_web_socket(re.compile(r'^wss?://'), lambda ws: None)
+    page = ctx.new_page()
+    errors = []
+    page.on('pageerror', lambda e: errors.append(str(e)))
+    page.on('console', lambda m: m.type == 'error' and not re.search(r'Failed to load resource|net::ERR|WebSocket', m.text) and errors.append('console: ' + m.text))
+    page.goto(BASE); page.wait_for_timeout(1200)
+    ok('first visit goes to welcome', '#/welcome' in page.url, page.url)
+    ok('landing headline', page.locator('h1').first.inner_text().startswith('Learn how money'), page.locator('h1').first.inner_text())
+    page.wait_for_timeout(800)
+    ok('landing BTC price from CoinGecko mock', '$92,345' in page.inner_text('#lv-price'), page.inner_text('#lv-price'))
+    ok('landing chart drawn', page.locator('#lv-chart svg path.ln').count() == 1)
+    page.screenshot(path='/tmp/shots/landing.png', full_page=False)
+    page.click('.l-cta a[href="#/start"]'); page.wait_for_timeout(500)
+    ok('onboarding step 1', 'Question 1 of 6' in page.inner_text('body'))
+    page.click('[data-opt="crypto"]'); page.click('[data-opt="practice"]'); page.click('[data-next]'); page.wait_for_timeout(300)
+    page.click('[data-opt="little"]'); page.wait_for_timeout(500)
+    ok('single choice auto-advances', 'Question 3 of 6' in page.inner_text('body'))
+    page.click('[data-opt="bitcoin"]'); page.click('[data-opt="trading"]'); page.click('[data-next]'); page.wait_for_timeout(300)
+    page.click('[data-skip]'); page.wait_for_timeout(300)
+    ok('skip works', 'Question 5 of 6' in page.inner_text('body'))
+    page.click('[data-opt="regular"]'); page.wait_for_timeout(500)
+    page.fill('#ob-name', '<b>Alex</b>'); page.click('[data-next]'); page.wait_for_timeout(1000)
+    body = page.inner_text('body')
+    ok('result screen persona', 'hands-on trader' in body, body[:200])
+    ok('name sanitized', 'Alex, your Bofao is ready' in body and '<b>' not in body)
+    page.screenshot(path='/tmp/shots/ob-result.png')
+    page.click('a.btn-primary[href="#/"]'); page.wait_for_timeout(1500)
+    ok('dashboard greets', 'Alex' in page.inner_text('h1'), page.inner_text('h1'))
+    ok('dashboard account $10,000', '$10,000.00' in page.inner_text('#p-acct'))
+    ok('dashboard crypto list', 'Bitcoin' in page.inner_text('#p-mkt'))
+    ok('daily question present', page.locator('[data-dq]').count() >= 3)
+    page.locator('[data-dq]').first.click(); page.wait_for_timeout(400)
+    ok('daily answered + explanation', page.locator('#p-daily .explain').count() == 1)
+    page.screenshot(path='/tmp/shots/dashboard.png', full_page=True)
+    routes = ['markets', 'markets/crypto', 'markets/funds', 'markets/map', 'asset/AAPL', 'asset/c%3Abitcoin', 'asset/005930.KS', 'asset/SPY', 'practice', 'learn', 'lesson/what-is-investing', 'glossary', 'quiz', 'history', 'history/voc', 'people', 'people/buffett', 'people/nakamoto', 'ai', 'saved', 'progress', 'settings', 'legal']
+    for r in routes:
+        page.goto(BASE + '#/' + r); page.wait_for_timeout(900)
+        txt = page.inner_text('#view')
+        ok('route ' + r, len(txt) > 80 and 'This page didn' not in txt, txt[:80].replace('\n', ' '))
+        page.screenshot(path='/tmp/shots/' + r.replace('/', '_').replace('%3A', '-') + '.png', full_page=True)
+    ok('no JS errors', not errors, errors[:5])
+    b.close()
+print(f"{sum(res)}/{len(res)} passed")

@@ -1,0 +1,905 @@
+@nav 12
+Main
+Home
+Markets
+Practice
+Learn
+History
+People
+Bofao AI
+Saved
+Progress
+Settings
+More
+@common 14
+All
+Back
+Continue
+Cancel
+Close
+Open
+Save
+Saved
+Saved
+Removed from saved
+See all
+Copied. Paste it anywhere to share.
+Couldn't copy. Try again.
+Breadcrumb
+@search 11
+Search Bofao
+Search stocks, crypto, lessons, people…
+Nothing found. Try another word.
+Pages
+Stocks and funds
+Crypto
+Lessons
+People
+History
+Glossary
+More stocks (live search)
+@err 3
+This page didn't load
+Check your connection, then reload. Your progress is saved on this device.
+Reload
+@time 1
+{y} BC
+@land 48
+Learn how money and markets work
+Learn how money really works.
+Free lessons from first steps to advanced, real market prices, and a practice account with $10,000 in virtual money. No real money, ever.
+Get started
+Explore first
+Open Bofao
+Virtual money only
+Real market data
+10 languages
+Bitcoin, live
+Last 30 days
+in 30 days
+Live prices appear here when you're online.
+Practice cash
+Lessons
+Languages
+Everything you need to understand markets
+A real learning path
+{n} lessons in four paths: investing, trading, crypto, and business and economics. Each one has examples, illustrations, a quiz and a knowledge check.
+$10,000 to practice with
+Buy and sell real stocks and coins at real prices with virtual money. Make mistakes here, not with your savings.
+Real market data
+Live crypto prices and charts for thousands of companies around the world.
+5,000 years of money
+From the first coins to Bitcoin: what happened, why it mattered and what it teaches.
+People who changed finance
+Investors, economists and builders, with their ideas explained and their records checked.
+Bofao AI, a patient teacher
+Ask anything about money and get an answer at your level, in your language. It explains; it never tells you what to buy.
+In your language
+Switch languages anytime. Arabic reads right to left.
+How Bofao works
+Tell us about you
+A few quick questions shape your dashboard, lessons and AI. Skip any of them.
+Learn a little each day
+Short lessons, a daily question and streaks keep you moving without overwhelming you.
+Practice with virtual money
+Try what you learned with $10,000 that isn't real, at prices that are.
+Built to be safe
+Virtual money only
+Practice balances have no cash value. You can't deposit, withdraw or win anything.
+Education, not advice
+Bofao explains how things work. It never tells you what to buy or sell.
+Real data, credited
+Prices and charts come from CoinGecko, TradingView and Finnhub, and every screen says which.
+Start learning in two minutes
+No account, no card, no real money. Your progress stays on your device.
+Bofao is a free financial education project. Not investment advice.
+@ob 69
+Welcome to Bofao
+Question {n} of {total}
+Skip
+Finish
+What brings you to Bofao?
+Pick as many as you like.
+I want to learn about investing
+I want to understand stocks
+I want to learn about Bitcoin and crypto
+I want to practice trading
+I want to understand how money and markets work
+I'm interested in building long-term wealth
+I'm just exploring
+How much do you know about investing?
+Be honest; this only changes how things are explained.
+Complete beginner
+Words like stock or ETF are new to me.
+I know a little
+I know the basics but want them to click.
+Intermediate
+I've read about markets or invested a bit.
+Advanced
+I'm comfortable with valuation and risk.
+What are you most interested in?
+Pick as many as you like.
+Stocks
+Cryptocurrency
+Bitcoin
+Trading
+Long-term investing
+Business and companies
+Economics
+Personal finance
+What's your main learning goal?
+Pick the one that matters most right now.
+Learn the basics
+Understand how markets work
+Get better at analyzing companies
+Learn how to manage risk
+Practice trading
+Become financially educated
+How much time do you want to spend each day?
+This sets your daily goal. Change it anytime.
+About 5 minutes
+One short lesson or question a day.
+About 10 minutes
+A lesson plus practice.
+20 minutes or more
+Steady progress through every path.
+What should we call you?
+Optional. It stays on this device.
+First name or nickname
+For example, Alex
+Leave it empty if you'd rather not say.
+All set
+Your Bofao is ready
+{name}, your Bofao is ready
+Your learning style
+Start here: {path}
+People to study first
+Your practice account
+It's yours to practice with. The money is virtual; the prices are real.
+Your existing practice account stays as it is.
+Your daily goal
+Earn {xp} XP a day to keep your streak going.
+Bofao AI will explain things at your level and in your language.
+You can change any of these answers in Settings.
+Start my first lesson
+Go to my dashboard
+@persona 12
+The patient builder
+You care about growing money steadily over years. We'll start with how investing compounds, how to spread risk and what the long-term greats did.
+The curious explorer
+You want to see how it all fits together. We'll start with the basics and let you wander into markets, history and crypto.
+The hands-on trader
+You learn by doing. We'll cover orders, charts and risk first, then let you practice with virtual money.
+The crypto learner
+You want to understand Bitcoin and blockchains. We'll explain how they work, how to stay safe and how they compare with stocks.
+The company analyst
+You want to understand businesses. We'll start with how companies make money and how to read their numbers.
+The big-picture thinker
+You want to know how money and markets work. We'll start with inflation, interest rates and the forces that move economies.
+@path 8
+Investing
+How investing works, from your first stock to a long-term plan.
+Trading
+Orders, charts and the habits that separate trading from gambling.
+Cryptocurrency
+Bitcoin, blockchains, wallets and how to avoid scams.
+Business and economics
+How companies earn money and what moves the economy.
+@sector 14
+Technology
+Communication
+Consumer
+Everyday goods
+Health care
+Finance
+Industrials
+Energy
+Materials
+Utilities
+Real estate
+Fund (ETF)
+Crypto
+Other
+@region 5
+North America
+Latin America
+Europe
+Asia-Pacific
+Middle East and Africa
+@level 14
+Level {n}
+Newcomer
+Explorer
+Saver
+Learner
+Analyst
+Strategist
+Investor
+Portfolio builder
+Market scholar
+Expert
+Mentor
+Master
+Legend
+@xp 16
++{n} XP: {what}
+Level {n} reached: {name}
+{n} XP in total
+{n} XP to the next level
+Top level reached
+lesson complete
+badge earned
+challenge complete
+daily question right
+daily question answered
+all daily goals done
+quiz finished
+first practice trade
+question asked
+history story read
+profile read
+@streak 2
+{n} day streak
+{n} day streak
+@badge 45
+Badge earned: {name}
+First lesson
+Finish any lesson.
+Five lessons
+Finish five lessons.
+Fifteen lessons
+Finish fifteen lessons.
+Every lesson
+Finish all the lessons.
+Investing path
+Finish the investing path.
+Trading path
+Finish the trading path.
+Crypto path
+Finish the crypto path.
+Economics path
+Finish the business and economics path.
+Perfect quiz
+Get every quiz question right in a lesson.
+Three-day streak
+Learn three days in a row.
+One-week streak
+Learn seven days in a row.
+One-month streak
+Learn thirty days in a row.
+Daily regular
+Answer seven daily questions.
+First trade
+Make your first practice trade.
+Diversified
+Hold five assets from three different sectors.
+Historian
+Read fifteen history stories.
+Biographer
+Read ten profiles.
+Curious mind
+Ask Bofao AI ten questions.
+Market explorer
+Open twenty stock or coin pages.
+Level 5
+Reach level 5.
+Level 10
+Reach level 10.
+Billionaire (virtual)
+Grow a practice account to $1 billion. Close to impossible.
+@goal 5
+Finish a lesson
+Answer today's question
+Make a practice trade
+Read a history story
+Read a profile
+@goals 1
+All of today's goals are done. +20 XP
+@act 10
+Finished {title}
+Bought {q} {name} at {price}
+Sold {q} {name} at {price}
+Earned the {name} badge
+Reached level {n}: {name}
+Got the daily question right
+Answered the daily question
+Completed: {name}
+Joined Bofao
+Reset the practice account
+@dash 33
+Good morning, {name}
+Good afternoon, {name}
+Good evening, {name}
+Make Bofao yours.
+Answer a few questions and your dashboard, lessons and AI will adapt.
+Personalize
+Market overview
+Crypto
+Watchlist
+Stock indexes
+Your watchlist is empty. Add stocks or coins from their pages.
+Browse markets
+Recommended for you
+Continue learning
+All lessons
+You've finished every lesson. Try a quiz or challenge a friend.
+Popular stocks
+{n} of {goal} XP today
+Daily goal met: {n} XP today
+Today's goals
+Question of the day
+Share result
+Read the lesson
+Bofao question of the day, {date}: {result} Streak: {streak} days. {url}
+I got it right.
+I learned something new.
+On this day
+From financial history
+Read the story
+Someone to study
+Recent activity
+Your activity will show up here.
+Ask anything about money, markets or a lesson.
+@topic 6
+Interest rates
+Inflation
+Bitcoin halving
+Diversification
+Candlestick charts
+Compound interest
+@mkt 44
+Markets
+Real prices for crypto, charts for thousands of stocks worldwide, and background on the companies behind them.
+Stocks
+Crypto
+Funds
+Market map
+US stock market: open
+US stock market: closed
+US stock market: closed for a holiday
+Crypto trades 24/7
+To see live stock prices and practice-trade stocks, connect your own free Finnhub key. It takes about a minute.
+Connect live prices
+Search companies or tickers
+Search funds
+Search coins
+Region
+All regions
+Countries
+Sector
+Sort
+Most popular
+Name
+Biggest gains today
+Biggest drops today
+Market value
+Name
+Country
+Sector
+Price
+Today
+Coin
+Market value
+Last 7 days
+Not live
+Home market only
+No US-listed shares, so free live prices aren't available. The chart still works.
+Show {n} more
+More results from live search
+Stock prices appear when you connect your free Finnhub key.
+updated {time}
+Crypto prices didn't load
+The free price service may be busy. Try again in a minute.
+Crypto prices can rise or fall sharply in hours. Stablecoins like USDT and USDC aim to stay at $1.
+Each box is a company in the S&P 500. Bigger boxes are bigger companies; color shows today's move.
+@src 9
+Crypto data by CoinGecko
+CoinGecko
+Prices from Finnhub
+Prices and numbers from Finnhub, using your own free key.
+Finnhub
+Live quotes by
+Live chart by
+Financial data by
+This chart couldn't load. A slow connection or an ad blocker can stop it. Try refreshing the page.
+@asset 67
+We couldn't find that
+Check the ticker, or search Markets.
+Watch
+Watching
+Added to your watchlist
+Removed from your watchlist
+Ask Bofao AI
+today
+Live
+As of {time}
+Last price, {time}
+Connect live prices
+No live price right now.
+The chart shows the main listing ({tv}), which may trade in another currency.
+About
+This company isn't in Bofao's library yet. The chart and numbers still come from live data.
+Founded
+Headquarters
+Industry
+Main listing
+Listed since
+Market value
+Website
+Key numbers
+P/E ratio
+Earnings per share
+Dividend yield
+Beta
+52-week range
+Revenue growth (yearly)
+Profit margin
+None
+52-week low
+52-week high
+Where the price sits
+Earnings per share by year
+Milestones
+Opportunities and risks
+Opportunities
+Risks
+General and educational, not a forecast or a recommendation.
+News
+More news
+Headlines appear when you connect your free Finnhub key. You can also search the news yourself.
+No headlines in the last 10 days.
+Headlines link to their publishers. Read news critically.
+Practice trade
+Buy {name} with your virtual $10,000 to see how it would do.
+Connect live prices to trade stocks
+This company has no US-listed shares, so free live prices aren't available for practice trades. You can still follow the chart.
+Competitors
+Learn the ideas behind it
+Rank #{n}
+in 24 hours
+Chart range
+over this period
+The chart didn't load. Try again in a minute.
+Key numbers
+Traded in 24 hours
+Coins in circulation
+Maximum supply
+No fixed limit
+24-hour range
+All-time high
+From all-time high
+Bofao doesn't have a write-up for this coin yet. Many coins are experiments; read the crypto lessons before you put time or money into one.
+Crypto is very risky. Prices can fall more than 50% and some coins go to zero. Practice here first.
+@lens 14
+Through famous investors' eyes
+Simple versions of public rules of thumb, applied to live numbers.
+Benjamin Graham's bargain test
+Low price for the earnings and assets: P/E under 15 and price-to-book under 1.5. This one: P/E {pe}, price-to-book {pb}.
+Peter Lynch's growth at a fair price
+P/E divided by earnings growth (PEG) under 1. This one: {peg}.
+Warren Buffett's quality check
+High return on equity and healthy margins: above 15% and 10%. This one: {roe} and {m}.
+Dividend income
+Pays a dividend yield of 2.5% or more. This one: {y}.
+Fits
+Doesn't fit
+Not enough data
+Rules of thumb for learning, not buy or sell signals. Real investors look at much more.
+@practice 58
+Practice trading
+Learn by doing with virtual money. Prices are real; the money isn't.
+Practice account
+Account value
+Virtual money
+Ready when you are
+since you started
+Cash
+Invested
+Holdings
+New trade
+Open practice
+Share results
+Make your first trade
+Everything here is virtual money with no cash value. You can't deposit, withdraw or win anything, and practice results don't predict real results. Accounts start at $10,000 and are capped at {max}.
+{n} holdings are waiting for a price. Totals use the last price we saw.
+You hit the $1 billion cap. That's as far as a practice account can go.
+Started {date}.
+Reset {n} times.
+Performance
+1W
+1M
+All
+Your chart starts after your first trade.
+Your holdings
+{n} assets
+Quantity
+Average cost
+Value
+Gain or loss
+Share of account
+last known price
+Nothing here yet
+Pick a stock or coin and buy a little with your virtual cash.
+Where your money is
+Spreading money across different kinds of assets lowers the damage any one of them can do.
+Practice challenges
+Done
+Transaction history
+When
+Action
+Amount
+Profit or loss
+Your trades will be listed here.
+You own
+Size each position
+Decide how much you could lose before you buy.
+Spread it out
+Several assets beat one big bet.
+Watch your feelings
+Fear and excitement cause most mistakes.
+Crypto prices from CoinGecko. Stock prices from Finnhub with your own key. Trades fill at the latest real price, with no fees.
+Reset practice account
+Reset your practice account?
+Your holdings and history will be cleared and you'll start again with $10,000 in virtual money. XP you've earned stays.
+Reset account
+Your practice account starts fresh with $10,000.
+My Bofao practice account (virtual money): {value}, {pct} since I started. {url}
+@trade 33
+Buy
+Sell
+Latest price
+Amount
+Amount in dollars
+Amount in {sym}
+shares
+Max
+All
+You'll get about
+Estimated total
+Cash after
+You own
+This would put about {pct} of your account in one asset. Spreading out lowers risk.
+Crypto can swing 10% or more in a day.
+The US market is closed, so this fills at the last trading price.
+Getting the latest price…
+Buy {name}
+Sell {name}
+Virtual money. Nothing real is bought or sold.
+Bought {q} {sym} of {name} for {total} (virtual)
+Sold {q} {sym} of {name} for {total} (virtual)
+Enter an amount.
+We couldn't get the latest price. Try again in a minute.
+The smallest trade is $1.
+That's more than your cash ({max}).
+You can't sell more than you own.
+Check the amount and try again.
+Live prices needed
+Practice trades use real, live prices. Connect your free Finnhub key to trade stocks.
+What do you want to buy?
+Search coins or stocks
+Only crypto is available until you connect live stock prices.
+@ch 25
+Challenge complete: {name}
+First trade
+Buy anything.
+Three at once
+Own three different assets at the same time.
+Different baskets
+Own assets from three different sectors.
+Own the market
+Buy an index fund like SPY, VOO or QQQ.
+Bitcoin curious
+Own a piece of a bitcoin.
+Keep a cushion
+Hold 3+ assets while keeping 10–30% in cash.
+No single bet
+Hold 4+ assets with none above 35% of your account.
+Patient holder
+Keep a position for seven days.
+Take a profit
+Sell something for more than you paid.
+Ten trades
+Make ten trades.
+Grow to $11,000
+Grow your account by 10% with real price moves.
+Learn before you leap
+Finish the risk management lesson.
+@learn 34
+Learn
+Structured paths from knowing nothing to understanding markets. Short lessons, real examples, quick quizzes.
+Start learning
+Continue
+Quiz me
+Lessons finished
+of {total}
+Glossary
+Every key term in plain words.
+Saved lessons
+{n} saved
+{n} min
+Beginner
+Intermediate
+Advanced
+Up next
+Lesson {n} of {total}
+Completed
+We couldn't find that lesson.
+Key vocabulary
+Key takeaways
+Quick quiz
+Three questions to lock it in.
+Knowledge check
+Use what you learned in a real situation.
+Lesson complete
+Nice work. Your XP and progress are saved.
+You finished this lesson before. You can retake the quiz anytime.
+Next lesson
+Recommended next
+In this lesson
+Stuck? Ask Bofao AI
+See the whole path
+For education only. Examples are illustrations, not recommendations.
+@quiz 22
+Quiz
+Question {n} of {total}
+Score {n}
+Right.
+Not quite.
+See my score
+Perfect score
+Good work
+Every miss is a lesson
+Send these same five questions to a friend and compare scores.
+Your name in the challenge (optional)
+Challenge a friend
+New quiz
+Just for fun: no prizes, no money.
+{name} scored {n} out of 5 on this quiz. Can you beat it?
+A friend
+You beat {name}'s score of {n}.
+You tied with {name} at {n}.
+{name} scored {n}. Try another round.
+I scored {n}/5 on a Bofao money quiz. Can you beat me? {url}
+Challenge link copied. Send it to a friend.
+From the lesson: {title}
+@gloss 5
+{n} terms explained in plain words.
+Search terms
+Explain with an example
+Explain "{term}" simply, with an everyday example.
+Learn it in a lesson
+@gl 5
+Market capitalization
+P/E ratio
+Earnings per share
+Dividend yield
+Beta
+@hist 20
+Financial history
+{n} moments that shaped money and markets, from the first coins to today. Tap any story to open it.
+Filter stories
+Jump to an era
+Money
+Banking
+Stock markets
+Crashes
+Rules
+Technology
+Crypto
+When it took off
+Took off
+What happened
+Why it mattered
+How it changed investing
+Lesson:
+Ask about this
+Related lesson
+Dates and figures come from widely documented historical records. Recent events are described as of December 2026.
+@people 29
+People who changed finance
+{n} investors, economists, builders and crypto pioneers. History first; anything current is marked with a date.
+Search people
+Suggested for you
+Everyone
+Investor
+Economist
+Builder
+Crypto
+Born {y}
+Read
+We couldn't find that person.
+Ask about them
+Biography
+Background
+Career
+Major accomplishments
+Philosophy
+Lessons to take
+Famous decisions
+Influence on modern finance
+Current, as of {date}
+Historical profile
+Died in {y}. Everything here is history.
+We only include current details when they're well documented.
+To read
+Related people
+Bofao paraphrases ideas instead of quoting, and doesn't guess what living people think today.
+Profiles summarize public records. Returns quoted are historical and don't predict the future.
+@ai 54
+Bofao AI
+A patient teacher for money, markets and crypto. It explains at your level and never tells you what to buy.
+Ask Bofao AI
+Ask about this lesson
+What would you like to understand?
+Ask anything about money, investing, trading, crypto or the economy. Bofao AI adjusts to your level.
+Ask about {x}
+Ask a question…
+Send
+Thinking
+Education only, not financial advice. AI can make mistakes.
+{n} questions left today
+Your conversations
+Your conversations are saved on this device.
+New conversation
+New conversation
+Delete conversation
+Open full page
+Connected
+Running inside Claude
+Not connected
+Bofao AI isn't connected yet
+The person who runs this site hasn't switched on the free AI helper yet. Lessons, markets and practice trading all work without it.
+The AI helper isn't answering right now. Try again in a few minutes.
+See AI settings
+Bofao AI isn't connected right now.
+You've used today's {n} questions. They reset tomorrow.
+Lots of questions right now. Wait a minute and try again.
+Couldn't reach Bofao AI. Check your connection and try again.
+The AI didn't answer. Try asking another way.
+Something went wrong. Try again in a moment.
+the basics of investing
+Explain stocks like I'm new to them
+What's the difference between saving and investing?
+Why do people like index funds?
+What is Bitcoin, in simple words?
+How is trading different from investing?
+How do interest rates affect stocks?
+Make me a 2-week learning plan
+Quiz me on investing basics
+Explain this lesson more simply
+Give me another real-world example
+Quiz me on this lesson
+What does {name} do, and how does it make money?
+Explain {name}'s key numbers simply
+What risks should a beginner know about {name}?
+What are the biggest risks of {name}?
+How does {name}'s supply work?
+Why did this event matter so much?
+Could something like this happen again?
+What's the lesson for investors today?
+What can I learn from {name}?
+Summarize {name}'s philosophy simply
+How could a beginner apply {name}'s ideas?
+@saved 9
+Saved
+Your watchlist and everything you've saved.
+Watchlist
+Tap Watch on any stock or coin.
+Lessons
+People
+History
+Glossary terms
+Nothing saved yet.
+@prog 11
+Your progress
+Experience points, streaks and badges. They reward learning and good habits, never risky trades.
+Experience points
+Current streak
+Best: {n} days
+Last 28 days
+Today
+Learning paths
+Badges
+How points work
+Lessons give 40 XP plus 10 for each right answer. The daily question gives 25. Challenges and badges add more. A day counts toward your streak when you learn something.
+@settings 40
+Settings
+Your profile
+Name
+Not set
+Edit my answers
+Language and appearance
+Language
+Changes menus, lessons and Bofao AI's answers.
+Theme
+Auto
+Light
+Dark
+Status
+Today's questions
+{n} asked today on this device.
+Running this site? Bofao AI uses a free Cloudflare helper. The setup guide in the project's README walks you through it in about five minutes, with no card needed.
+Conversation history
+{n} conversations saved on this device.
+Clear
+Delete all saved conversations on this device?
+Your data
+Everything you do on Bofao is saved only in this browser. Nothing is sent to a Bofao server.
+Download a backup
+Your progress, watchlist and practice account in one file. Your Finnhub key isn't included.
+Download
+Restore a backup
+Load a Bofao backup file on this device.
+Choose file
+Backup restored.
+That isn't a Bofao backup file.
+That file is too large to be a Bofao backup.
+Start again with $10,000 in virtual money.
+Erase everything
+Remove your profile, progress and practice account from this device.
+Erase
+This permanently erases your Bofao progress, saved items and practice account on this device. It can't be undone.
+What Bofao is and isn't, privacy and data sources.
+About Bofao
+Version {v}. A free financial education project.
+See the welcome page
+@connect 29
+Market data
+Bofao only shows real data from real providers, and it follows their rules. Here's where each kind comes from.
+Crypto prices
+Live from CoinGecko's free public service, which allows educational use with credit.
+Stock charts
+Live charts for thousands of stocks worldwide from TradingView's free widgets.
+Live stock prices, news and numbers
+Free stock-data plans are for personal use, so each person connects their own free Finnhub key. You'll need it to practice-trade stocks.
+On
+Off
+Create a free Finnhub account. No card needed.
+Open finnhub.io
+After you sign in, copy the API key shown on your Finnhub dashboard.
+Paste it here and tap Connect.
+Your Finnhub API key
+Paste your key
+Connect
+Checking your key…
+Live stock prices are connected.
+That doesn't look like a Finnhub key. Copy it again from your Finnhub dashboard.
+Finnhub didn't accept that key. Copy it again from your dashboard.
+Finnhub is busy. Wait a minute and try again.
+The key works, but no price came back. Try again shortly.
+Couldn't reach Finnhub. Check your connection.
+Connected ({key})
+Disconnect
+Remove your Finnhub key from this device? Stock prices will stop updating.
+Your key stays in this browser and is only sent to Finnhub. Never share it with anyone.
+Your Finnhub key stopped working. Check it in Settings.
+@tr 3
+Some of this content isn't translated yet, so it appears in English. Bofao AI can explain anything in your language.
+This lesson isn't translated yet, so it appears in English. Ask Bofao AI to explain it in your language.
+This profile isn't translated yet, so it appears in English.
+@legal 25
+Legal, privacy and data
+What Bofao is, what it isn't, and how it handles your data. Plain words, no fine print.
+Data sources
+Bofao is a free education platform. The practice account uses virtual money only, and nothing on Bofao is investment advice.
+Education only
+Bofao teaches how money, investing, trading, crypto and economies work. Lessons, examples, the AI assistant and the practice account are for learning. Bofao is not a broker, bank, exchange or investment adviser.
+Virtual money
+Every practice account starts with $10,000 in virtual money and is capped at $1 billion. Virtual money has no cash value. It can't be deposited, withdrawn, transferred, exchanged, sold or used to win prizes. Practice trades are simulations: nothing is actually bought or sold, and practice results don't predict real results.
+Not investment advice
+Nothing on Bofao recommends buying, selling or holding any investment. Investing involves risk, including losing money. Before investing real money, do your own research and consider talking to a licensed professional where you live.
+Bofao shows real market data and credits where it comes from:
+Crypto prices and charts: CoinGecko's free public service, used for education with credit.
+Stock charts, quotes and financial widgets: TradingView's free website widgets.
+Live stock prices, company numbers and news: Finnhub, through each person's own free key for their personal use.
+Bofao AI: runs on a free Cloudflare Workers AI helper set up by the site owner, or on Claude when Bofao is previewed inside Claude.
+Data can be delayed, incomplete or occasionally wrong. Always check important figures with an official source.
+Privacy
+Bofao has no accounts and no Bofao server storing your data. Your profile answers, progress, watchlist, saved items, AI conversations and practice account are kept in your own browser. You can download or erase them in Settings. Charts and prices load from the providers above, which receive normal web requests from your browser. Fonts load from Google Fonts.
+About Bofao AI
+Your questions are sent to the AI helper to get an answer and aren't stored by Bofao. Don't type personal details, passwords or account numbers. AI can make mistakes, so check anything important.
+Young learners
+Bofao is made for learning at any age. If you're under 18, explore it with a parent or guardian, and never use real money without them.
+Content
+Lessons and profiles summarize widely documented facts in Bofao's own words. Company names and tickers belong to their owners and are used only to identify them. Bofao doesn't use company logos.
+Last updated: December 2026.

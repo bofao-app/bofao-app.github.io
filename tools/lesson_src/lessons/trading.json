@@ -1,0 +1,145 @@
+{
+"market-orders": {"title": "Market orders", "summary": "Buying or selling right now at the best available price.", "mins": 4, "level": 1,
+ "intro": "A market order tells your broker: buy or sell right now at the best price available. It's the simplest kind of order, and it's what Bofao's practice account uses.",
+ "sections": [
+  {"h": "How a market order works", "p": ["Every stock has a bid, the highest price someone will pay right now, and an ask, the lowest price someone will sell for.", "A market order to buy fills at the ask; a market order to sell fills at the bid. It's fast and almost always fills."]},
+  {"h": "The spread", "p": ["The gap between the bid and the ask is called the spread. For huge companies like Apple it's usually a cent or two.", "For small, rarely traded stocks or some coins it can be wide, and a market order pays that gap."]},
+  {"h": "When the price moves", "p": ["In fast markets, the price can change between clicking buy and the trade filling. That difference is called slippage.", "On busy stocks it's tiny; on thinly traded assets or right after big news it can be larger."]}],
+ "figure": {"type": "orders", "labels": ["Sellers asking", "Buyers bidding", "A limit order waits at its price", "A market order fills right away at the best price"], "caption": "The order book: offers to sell above, offers to buy below. Example prices."},
+ "example": {"h": "Real-world example", "p": "When big news breaks overnight, a stock can open far from yesterday's closing price. A market order placed overnight fills at whatever the price is when trading opens, which may be very different from the price you saw the evening before."},
+ "vocab": [["Bid", "The highest price a buyer is currently willing to pay."], ["Ask", "The lowest price a seller is currently willing to accept."], ["Spread", "The difference between the bid and the ask."], ["Slippage", "The difference between the price you expected and the price you got."]],
+ "takeaways": ["Market orders fill fast at the best available price.", "You pay the spread, which is wider for rarely traded assets.", "In fast markets the fill price can differ from what you saw."],
+ "quiz": [
+  {"q": "A market order to buy usually fills at the…", "a": ["Ask", "Bid", "Yesterday's close"], "c": 0, "e": "Buyers pay what sellers are asking."},
+  {"q": "What is the spread?", "a": ["The gap between the bid and the ask", "A company's profit", "The broker's yearly fee"], "c": 0, "e": "It's the difference between the best buy and sell prices."},
+  {"q": "Where is slippage usually largest?", "a": ["Thinly traded assets during fast moves", "Huge companies on a calm day", "Savings accounts"], "c": 0, "e": "Few orders and fast moves mean the price can jump before you're filled."}],
+ "check": {"q": "A small stock shows a bid of $4.80 and an ask of $5.20. You place a market order to buy 100 shares. About how much will you pay?", "a": ["About $520", "About $480", "About $500"], "c": 0, "e": "A market buy fills at the ask: 100 × $5.20 = $520."}},
+
+"limit-orders": {"title": "Limit orders", "summary": "Choosing your price, and accepting you might not get filled.", "mins": 5, "level": 2,
+ "intro": "A limit order lets you set your price: buy only at this price or lower, or sell only at this price or higher. You control the price, but the trade may never happen.",
+ "sections": [
+  {"h": "Setting your price", "p": ["If a stock trades at $50 and you place a limit order to buy at $48, it only fills if someone is willing to sell at $48 or less.", "A limit order to sell at $55 only fills at $55 or more."]},
+  {"h": "The trade-off", "p": ["Market orders guarantee a fill but not a price. Limit orders guarantee a price but not a fill.", "If the price never reaches your limit, nothing happens, and you might miss a move you wanted."]},
+  {"h": "Stop orders", "p": ["A stop order turns into a market order once a chosen price is reached. Investors sometimes use a stop-loss to sell automatically if the price falls to a level they picked in advance.", "In a sudden crash, the fill can be well below the stop price."]}],
+ "figure": {"type": "orders", "labels": ["Sellers asking", "Buyers bidding", "Your limit order waits here", "A market order fills right away at the best price"], "caption": "A limit buy order waits in the book until a seller meets your price."},
+ "example": {"h": "Real-world example", "p": "On May 6, 2010, during the Flash Crash, some stocks briefly traded for as little as a penny, and some stop orders filled at absurd prices. Many of those trades were later canceled. Limit orders protected investors from selling far below the price they intended."},
+ "vocab": [["Limit order", "An order to buy at or below, or sell at or above, a set price."], ["Stop-loss order", "An order that sells once the price falls to a chosen level."], ["Fill", "When an order is carried out."], ["Order book", "The list of waiting buy and sell orders at each price."]],
+ "takeaways": ["Limit orders control the price but may not fill.", "Market orders fill but don't control the price.", "Stop orders can fill far from the stop in a crash."],
+ "quiz": [
+  {"q": "You place a limit buy at $20 while the stock trades at $22. When does it fill?", "a": ["When a seller accepts $20 or less", "Immediately at $22", "Never; limit orders are only for selling"], "c": 0, "e": "A limit buy only fills at your price or better."},
+  {"q": "What's the main downside of a limit order?", "a": ["It might never fill", "It always fills at a worse price", "It costs extra fees by law"], "c": 0, "e": "If the market never reaches your price, nothing happens."},
+  {"q": "A stop-loss order becomes what when it's triggered?", "a": ["A market order", "A dividend", "A limit order at a guaranteed price"], "c": 0, "e": "Once triggered it sells at the next available price, which may be lower than the stop."}],
+ "check": {"q": "You want to buy a thinly traded stock but refuse to pay more than $10. Which order fits?", "a": ["A limit buy at $10", "A market buy", "A stop-loss at $10"], "c": 0, "e": "A limit order caps the price you'll pay."}},
+
+"day-trading": {"title": "What is day trading?", "summary": "Trading within a single day, and why most people who try it lose.", "mins": 5, "level": 2,
+ "intro": "Day traders buy and sell within the same day, trying to profit from small price moves, and close every position before the market closes. It's one of the hardest ways to make money in markets.",
+ "sections": [
+  {"h": "How it works", "p": ["Day traders watch price charts minute by minute and often trade many times a day.", "Because each move is small, some use large positions or borrowed money, which magnifies losses as much as gains."]},
+  {"h": "Why most lose", "p": ["Studies of real trading accounts have repeatedly found that most day traders lose money over time.", "They compete against professional firms with faster computers and better information, and costs like spreads add up with every trade."]},
+  {"h": "Rules and risks", "p": ["Brokers and regulators often set extra rules for frequent traders, such as minimum balances for accounts that use borrowed money.", "Day trading also takes hours of focus every day. Practicing with virtual money first shows you what it feels like without the cost."]}],
+ "figure": {"type": "intraday", "labels": ["Market opens 9:30", "Market closes 16:00", "Day traders close every position before the close"], "caption": "One trading day, minute by minute. Moves this small are mostly noise."},
+ "example": {"h": "Real-world example", "p": "Economists studied people in Brazil who day-traded futures for more than 300 days. About 97% of them lost money, and only about 1% earned more than Brazil's minimum wage from it."},
+ "vocab": [["Day trade", "Buying and selling the same asset within one day."], ["Intraday", "Within a single trading day."], ["Volatility", "How much and how fast a price moves."], ["Margin account", "An account that lets you borrow from your broker to trade."]],
+ "takeaways": ["Day traders profit only from small, short moves.", "Most day traders lose money over time.", "Practice with virtual money before risking anything real."],
+ "quiz": [
+  {"q": "When do day traders close their positions?", "a": ["Before the market closes each day", "After a year", "Never"], "c": 0, "e": "Holding nothing overnight is what makes it day trading."},
+  {"q": "What did research on persistent day traders in Brazil find?", "a": ["About 97% lost money", "Most became rich", "Half earned a full salary"], "c": 0, "e": "The vast majority lost money, and almost none earned a living wage."},
+  {"q": "Why do costs add up for day traders?", "a": ["They pay spreads and fees on every trade", "Brokers charge by the hour", "Costs only apply to long-term investors"], "c": 0, "e": "Many trades means many small costs."}],
+ "check": {"q": "A friend says they'll quit their job to day trade with their savings. Based on the evidence, what's the most reasonable advice?", "a": ["Go all in; it's easy money", "Practice with virtual money first and take the odds seriously", "Borrow more to speed it up"], "c": 1, "e": "The evidence says most people lose. Practicing first costs nothing."}},
+
+"swing-trading": {"title": "Swing trading", "summary": "Holding trades for days or weeks to catch one move.", "mins": 5, "level": 2,
+ "intro": "Swing traders hold positions for days to weeks, trying to catch one swing in a price trend. It's slower than day trading, but still very different from long-term investing.",
+ "sections": [
+  {"h": "Riding a move", "p": ["A swing trader might buy a stock that's been rising steadily, aiming to sell a week or two later before the trend fades.", "Decisions usually rely on charts and recent news rather than a company's long-term value."]},
+  {"h": "Entries, exits and plans", "p": ["Good swing traders decide in advance where they'll take profit and where they'll admit they were wrong.", "Without that plan, a small loss can quietly turn into a big one."]},
+  {"h": "Risks overnight", "p": ["Unlike day traders, swing traders hold positions overnight and over weekends.", "News can arrive while the market is closed, so prices can open far from where they closed. This is called a gap."]}],
+ "figure": {"type": "trend", "labels": ["Higher highs", "Higher lows", "Moving average"], "caption": "Swing traders try to buy during uptrends like this and sell before they end."},
+ "example": {"h": "Real-world example", "p": "Companies report earnings four times a year, often after the market closes. A stock can open 10% or more higher or lower the next morning, jumping straight past a swing trader's planned exit price."},
+ "vocab": [["Swing trade", "A trade held for days or weeks to capture one price move."], ["Gap", "When a price opens well above or below the previous close."], ["Trend", "The general direction a price has been moving."], ["Exit plan", "Your decision in advance about when you'll sell."]],
+ "takeaways": ["Swing trades last days to weeks.", "Plan your exit before you enter.", "Overnight news can make prices gap past your plan."],
+ "quiz": [
+  {"q": "How long do swing trades typically last?", "a": ["Days to weeks", "A few seconds", "Decades"], "c": 0, "e": "Long enough to catch a move, short enough not to be long-term investing."},
+  {"q": "What is a gap?", "a": ["When a price opens far from the previous close", "The space between two companies", "A type of dividend"], "c": 0, "e": "News while the market is closed can make the next open jump."},
+  {"q": "Why decide your exit before buying?", "a": ["So emotions don't turn a small loss into a big one", "Because brokers require it", "It guarantees profits"], "c": 0, "e": "Decisions made in advance are calmer than decisions made under pressure."}],
+ "check": {"q": "You planned to sell if a swing trade fell 7%. It drops 7% in two days. What does sticking to your plan mean?", "a": ["Sell as planned", "Wait until it comes back", "Buy more to lower your average price"], "c": 0, "e": "The plan exists for exactly this moment."}},
+
+"candlesticks": {"title": "Candlestick charts", "summary": "Reading open, high, low and close in a single bar.", "mins": 5, "level": 2,
+ "intro": "Candlestick charts pack four prices into each bar: where the price opened, the highest and lowest it went, and where it closed. Japanese rice traders developed them centuries ago, and they're now standard on trading screens.",
+ "sections": [
+  {"h": "Reading one candle", "p": ["The thick body runs from the open to the close. The thin lines above and below, called wicks or shadows, show the high and the low.", "Green means the price closed higher than it opened; red means it closed lower."]},
+  {"h": "What shapes suggest", "p": ["A long green body means buyers were in control. A long wick on top means the price rose but sellers pushed it back down.", "A tiny body with long wicks on both sides, called a doji, shows indecision."]},
+  {"h": "Use with care", "p": ["Candlestick patterns describe what happened, not what will happen next.", "Traders treat them as clues to combine with trends, volume and news, never as guarantees."]}],
+ "figure": {"type": "candle", "labels": ["High", "Close", "Open", "Low", "Up day: closed above the open", "Down day: closed below the open", "Body"], "caption": "Each candle shows one period's open, high, low and close."},
+ "example": {"h": "Real-world example", "p": "On a daily chart, each candle is one trading day; on an hourly chart, each is one hour. The same price history looks very different depending on the time frame, which is why traders often check several. Open any stock's chart in Bofao and switch between them."},
+ "vocab": [["Candlestick", "A chart bar showing the open, high, low and close for a period."], ["Body", "The thick part of a candle, between the open and the close."], ["Wick", "The thin line showing the high or low beyond the body."], ["Doji", "A candle with a very small body, signaling indecision."]],
+ "takeaways": ["Each candle shows open, high, low and close.", "Green closes above the open; red closes below it.", "Patterns are clues, not predictions."],
+ "quiz": [
+  {"q": "What does the body of a candle show?", "a": ["The range from the open to the close", "The company's profit", "How many shares traded"], "c": 0, "e": "The wicks show the high and low; the body shows open to close."},
+  {"q": "A red candle means…", "a": ["The price closed below where it opened", "The price went up", "Trading stopped"], "c": 0, "e": "Red means a lower close than open."},
+  {"q": "A long upper wick suggests…", "a": ["The price rose but sellers pushed it back down", "The stock paid a dividend", "Nothing at all"], "c": 0, "e": "The high was rejected before the period closed."}],
+ "check": {"q": "A daily candle opens at $50, rises to $56, drops to $49 and closes at $55. What does it look like?", "a": ["A green body from $50 to $55, with wicks up to $56 and down to $49", "A red body from $55 down to $50", "A single dot at $55"], "c": 0, "e": "It closed above the open, so it's green, with wicks marking the high and low."}},
+
+"technical-analysis": {"title": "Technical analysis", "summary": "Reading trends, moving averages and volume on charts.", "mins": 6, "level": 3,
+ "intro": "Technical analysis studies price charts and trading volume to look for trends and patterns. It doesn't ask what a company is worth, only how its price has been behaving.",
+ "sections": [
+  {"h": "Trends", "p": ["An uptrend shows higher highs and higher lows; a downtrend shows lower highs and lower lows.", "Many traders follow the idea that a trend tends to continue until clear signs say otherwise."]},
+  {"h": "Moving averages and volume", "p": ["A moving average smooths prices by averaging, say, the last 50 days. When the price stays above a rising average, the trend is up.", "Volume, the number of shares traded, shows how much conviction is behind a move."]},
+  {"h": "Limits", "p": ["Charts reflect past behavior, and many patterns are easy to see only in hindsight.", "Research on whether technical analysis beats the market is mixed at best once trading costs are counted. Treat it as one tool, not a crystal ball."]}],
+ "figure": {"type": "trend", "labels": ["Higher highs", "Higher lows", "50-day moving average"], "caption": "An uptrend with its moving average."},
+ "example": {"h": "Real-world example", "p": "Two widely watched signals use the 50-day and 200-day moving averages. When the 50-day crosses above the 200-day, traders call it a golden cross; when it crosses below, a death cross. Both have produced plenty of false alarms."},
+ "vocab": [["Technical analysis", "Studying past prices and volume to judge future moves."], ["Moving average", "The average price over a recent number of days, updated daily."], ["Volume", "How many shares or coins traded in a period."], ["Fundamental analysis", "Judging an investment by the business behind it: its profits, debts and growth."]],
+ "takeaways": ["Technical analysis reads trends from charts.", "Moving averages smooth out noise; volume shows conviction.", "Patterns are often clearer in hindsight."],
+ "quiz": [
+  {"q": "What defines an uptrend?", "a": ["Higher highs and higher lows", "Lower highs and lower lows", "A flat line"], "c": 0, "e": "Each peak and each dip is higher than the last."},
+  {"q": "What does a 50-day moving average show?", "a": ["The average price over the last 50 days", "Profit over 50 days", "The next 50 days of prices"], "c": 0, "e": "It's a rolling average of recent prices."},
+  {"q": "How do technical and fundamental analysis differ?", "a": ["Technical studies price charts; fundamental studies the business", "They're the same thing", "Fundamental analysis only uses charts"], "c": 0, "e": "One looks at price behavior, the other at the company itself."}],
+ "check": {"q": "A stock trades far below a falling 200-day moving average, and volume rises on down days. On its own, what does that suggest?", "a": ["A downtrend with sellers in control", "A guaranteed bargain", "A strong uptrend"], "c": 0, "e": "Falling averages and heavy selling volume describe a downtrend. Nothing is guaranteed."}},
+
+"support-resistance": {"title": "Support and resistance", "summary": "Price floors, ceilings and breakouts.", "mins": 5, "level": 3,
+ "intro": "Support and resistance are price levels where a market has repeatedly paused or turned. Traders watch them because so many other traders watch them too.",
+ "sections": [
+  {"h": "Support", "p": ["Support is a price where buying has tended to stop declines: a floor.", "It often forms where many buyers stepped in before, or at round numbers like $100."]},
+  {"h": "Resistance", "p": ["Resistance is a price where selling has tended to stop rises: a ceiling.", "Investors who bought higher may sell to get their money back once the price returns there."]},
+  {"h": "Breakouts", "p": ["When the price pushes clearly through resistance, often on high volume, traders call it a breakout, and the old resistance can become new support.", "Many breakouts fail, though, so traders look for confirmation and plan an exit."]}],
+ "figure": {"type": "supres", "labels": ["Resistance: sellers step in", "Support: buyers step in", "Breakout"], "caption": "Price bouncing between support and resistance, then breaking out."},
+ "example": {"h": "Real-world example", "p": "Bitcoin spent much of 2024 below its March high of about $73,000, then broke through after the US election in November and passed $100,000 for the first time in December."},
+ "vocab": [["Support", "A price level where falling prices have tended to stop."], ["Resistance", "A price level where rising prices have tended to stall."], ["Breakout", "A clear move through support or resistance."], ["Confirmation", "Extra evidence, like strong volume, that a move is real."]],
+ "takeaways": ["Support is a floor where buyers appear; resistance is a ceiling where sellers appear.", "Broken resistance can become support.", "Many breakouts fail, so plan your exit."],
+ "quiz": [
+  {"q": "What is support?", "a": ["A level where falling prices tend to stop", "A company's customer service", "A dividend"], "c": 0, "e": "Buyers have tended to step in there."},
+  {"q": "What can happen to resistance after a breakout?", "a": ["It can become support", "It disappears forever", "The stock stops trading"], "c": 0, "e": "Old ceilings often become new floors."},
+  {"q": "Why do round numbers often act as support or resistance?", "a": ["Many people place orders at them", "Exchanges require it", "Prices can't legally pass them"], "c": 0, "e": "Clusters of orders at round numbers can slow prices down."}],
+ "check": {"q": "A stock has turned down at $50 three times. It now rises to $50.20 on very low volume. What's the most careful reading?", "a": ["A possible breakout, but not confirmed", "A guaranteed breakout", "The company is going bankrupt"], "c": 0, "e": "Low volume means the move lacks conviction. Wait for confirmation."}},
+
+"trading-psychology": {"title": "Trading psychology", "summary": "Fear, greed and the biases behind most mistakes.", "mins": 6, "level": 2,
+ "intro": "Markets test emotions as much as knowledge. Fear, greed and the urge to follow the crowd cause more investing mistakes than a lack of information does.",
+ "sections": [
+  {"h": "Fear and greed", "p": ["When prices soar, greed and the fear of missing out push people to buy near the top. When prices crash, fear pushes them to sell near the bottom.", "Both feel completely reasonable in the moment."]},
+  {"h": "Common biases", "p": ["Loss aversion means losses feel roughly twice as painful as equal gains feel good, so people hold losers too long and sell winners too early.", "Overconfidence after a few wins leads to bigger, riskier bets, and confirmation bias makes us seek out news that agrees with us."]},
+  {"h": "Building calm habits", "p": ["Write a plan before each trade, size positions so no loss is catastrophic, and keep a journal of what you did and why.", "Taking a break after a big loss prevents revenge trading."]}],
+ "figure": {"type": "emotions", "labels": ["Optimism", "Excitement", "Euphoria", "Anxiety", "Fear", "Panic", "Hope", "Relief"], "caption": "The emotional cycle many investors go through. The worst decisions tend to happen at the extremes."},
+ "example": {"h": "Real-world example", "p": "During the dot-com bubble, many people bought internet stocks in early 2000 because prices had only gone up. The Nasdaq then fell about 78% by October 2002, and many investors sold near the bottom, just before a long recovery."},
+ "vocab": [["FOMO", "Fear of missing out: buying because others seem to be making money."], ["Loss aversion", "Feeling losses more strongly than equal gains."], ["Overconfidence", "Believing you're better at predicting than you really are."], ["Trading journal", "A record of your trades and the reasons behind them."]],
+ "takeaways": ["Fear and greed push people to buy high and sell low.", "Losses feel about twice as strong as gains.", "Plans, small positions and a journal keep emotions in check."],
+ "quiz": [
+  {"q": "What does FOMO often lead to?", "a": ["Buying near the top", "Selling at the top", "Saving more"], "c": 0, "e": "Fear of missing out pulls people in after big gains."},
+  {"q": "Loss aversion means…", "a": ["Losses feel worse than equal gains feel good", "People enjoy losing", "Losses don't matter"], "c": 0, "e": "This bias makes people hold losers too long."},
+  {"q": "What's a good habit after a big loss?", "a": ["Take a break and review your plan", "Immediately double your next bet", "Stop keeping records"], "c": 0, "e": "Breaks prevent revenge trading."}],
+ "check": {"q": "Your practice stock is up 40% in a week and everyone online is excited. You feel you must buy more right now. What's the calm move?", "a": ["Check your plan and position size before doing anything", "Put all your cash in immediately", "Borrow to buy more"], "c": 0, "e": "A pause and a plan beat an emotional decision."}},
+
+"trading-mistakes": {"title": "Common trading mistakes", "summary": "The handful of errors behind most losses.", "mins": 5, "level": 2,
+ "intro": "Most trading losses come from a handful of repeat mistakes. Knowing them won't make you immune, but it makes them easier to spot.",
+ "sections": [
+  {"h": "No plan, too much size", "p": ["Trading without an exit plan and putting too much into one position are the two fastest ways to turn a mistake into a disaster."]},
+  {"h": "Chasing and overtrading", "p": ["Buying after a big jump because it can't stop now, or trading constantly out of boredom, racks up costs and usually means buying high.", "More trades don't mean more skill."]},
+  {"h": "Ignoring costs, taxes and leverage", "p": ["Spreads, fees and taxes on short-term gains eat into profits.", "Borrowed money and complex products such as options can lose more than you expect, very quickly."]}],
+ "figure": {"type": "scam", "labels": ["Trading without an exit plan", "Putting too much into one trade", "Chasing prices after a big jump", "Trading out of boredom or revenge", "Using money you can't afford to lose"], "caption": "Five mistakes behind most trading losses."},
+ "example": {"h": "Real-world example", "p": "In January 2021, GameStop's share price jumped from under $20 to an intraday high above $480 within weeks as online traders piled in. Many who bought near the top saw the price fall more than 80% within days."},
+ "vocab": [["Overtrading", "Trading too often, usually driven by emotion rather than a plan."], ["Chasing", "Buying after a big price jump, hoping it keeps going."], ["Revenge trading", "Taking big risks to win back a loss quickly."], ["Options", "Contracts giving the right to buy or sell at a set price: complex and risky for beginners."]],
+ "takeaways": ["Have an exit plan and keep positions small.", "More trades usually mean more costs, not more skill.", "Leverage and complex products can multiply losses."],
+ "quiz": [
+  {"q": "What is revenge trading?", "a": ["Taking big risks to win back a loss quickly", "Trading against a friend", "A legal requirement"], "c": 0, "e": "It's an emotional reaction that usually makes losses bigger."},
+  {"q": "Why can overtrading hurt?", "a": ["Costs add up and decisions get emotional", "It's illegal", "It guarantees profits"], "c": 0, "e": "Every trade costs something, and boredom isn't a strategy."},
+  {"q": "What happened to many who bought GameStop near its January 2021 peak?", "a": ["They saw it fall more than 80% within days", "They doubled their money", "Nothing changed"], "c": 0, "e": "Chasing a spike often means buying at the top."}],
+ "check": {"q": "You just lost $500 of virtual money on a trade. Which response avoids a classic mistake?", "a": ["Review what went wrong and stick to your normal position size", "Immediately make a trade five times bigger to win it back", "Delete your trade history"], "c": 0, "e": "Learning from the loss beats trying to win it back in one go."}}
+}

@@ -1,0 +1,905 @@
+@nav 12
+Principal
+Início
+Mercados
+Prática
+Aprender
+História
+Pessoas
+Bofao AI
+Salvos
+Progresso
+Configurações
+Mais
+@common 14
+Tudo
+Voltar
+Continuar
+Cancelar
+Fechar
+Abrir
+Salvar
+Salvo
+Salvo
+Removido dos salvos
+Ver tudo
+Copiado. Cole onde quiser para compartilhar.
+Não foi possível copiar. Tente de novo.
+Trilha de navegação
+@search 11
+Buscar no Bofao
+Busque ações, cripto, lições, pessoas…
+Nada encontrado. Tente outra palavra.
+Páginas
+Ações e fundos
+Cripto
+Lições
+Pessoas
+História
+Glossário
+Mais ações (busca ao vivo)
+@err 3
+Esta página não carregou
+Verifique sua conexão e recarregue. Seu progresso está salvo neste dispositivo.
+Recarregar
+@time 1
+{y} a.C.
+@land 48
+Aprenda como o dinheiro e os mercados funcionam
+Aprenda como o dinheiro realmente funciona.
+Aulas grátis do primeiro passo ao avançado, preços reais do mercado e uma conta de prática com US$ 10.000 em dinheiro virtual. Nunca dinheiro de verdade.
+Começar
+Explorar primeiro
+Abrir o Bofao
+Só dinheiro virtual
+Dados reais do mercado
+10 idiomas
+Bitcoin, ao vivo
+Últimos 30 dias
+em 30 dias
+Os preços ao vivo aparecem aqui quando você está online.
+Dinheiro de prática
+Lições
+Idiomas
+Tudo o que você precisa para entender os mercados
+Uma trilha de aprendizado de verdade
+{n} lições em quatro trilhas: investimentos, trading, cripto, e negócios e economia. Cada uma tem exemplos, ilustrações, um quiz e um teste de conhecimento.
+US$ 10.000 para praticar
+Compre e venda ações e moedas reais a preços reais com dinheiro virtual. Erre aqui, não com suas economias.
+Dados reais do mercado
+Preços de cripto ao vivo e gráficos de milhares de empresas do mundo todo.
+5.000 anos de dinheiro
+Das primeiras moedas ao Bitcoin: o que aconteceu, por que importou e o que ensina.
+Pessoas que mudaram as finanças
+Investidores, economistas e fundadores, com suas ideias explicadas e seus resultados verificados.
+Bofao AI, um professor paciente
+Pergunte o que quiser sobre dinheiro e receba uma resposta no seu nível, no seu idioma. Ele explica; nunca diz o que comprar.
+No seu idioma
+Mude de idioma quando quiser. O árabe é lido da direita para a esquerda.
+Como o Bofao funciona
+Conte sobre você
+Algumas perguntas rápidas ajustam seu painel, suas lições e a IA. Pule qualquer uma.
+Aprenda um pouco por dia
+Lições curtas, uma pergunta diária e sequências mantêm você avançando sem sobrecarga.
+Pratique com dinheiro virtual
+Teste o que aprendeu com US$ 10.000 que não são reais, a preços que são.
+Feito para ser seguro
+Só dinheiro virtual
+Saldos de prática não têm valor em dinheiro. Não dá para depositar, sacar nem ganhar nada.
+Educação, não recomendação
+O Bofao explica como as coisas funcionam. Nunca diz o que comprar ou vender.
+Dados reais, com crédito
+Preços e gráficos vêm da CoinGecko, da TradingView e da Finnhub, e cada tela mostra a fonte.
+Comece a aprender em dois minutos
+Sem conta, sem cartão, sem dinheiro real. Seu progresso fica no seu dispositivo.
+O Bofao é um projeto gratuito de educação financeira. Não é recomendação de investimento.
+@ob 69
+Boas-vindas ao Bofao
+Pergunta {n} de {total}
+Pular
+Concluir
+O que traz você ao Bofao?
+Escolha quantas quiser.
+Quero aprender sobre investimentos
+Quero entender ações
+Quero aprender sobre Bitcoin e cripto
+Quero praticar trading
+Quero entender como o dinheiro e os mercados funcionam
+Tenho interesse em construir patrimônio no longo prazo
+Só estou explorando
+Quanto você sabe sobre investimentos?
+Seja sincero; isso só muda a forma como as coisas são explicadas.
+Iniciante total
+Palavras como ação ou ETF são novas para mim.
+Sei um pouco
+Sei o básico, mas quero que faça sentido de verdade.
+Intermediário
+Já li sobre mercados ou investi um pouco.
+Avançado
+Estou à vontade com avaliação de empresas e risco.
+O que mais interessa a você?
+Escolha quantas quiser.
+Ações
+Criptomoedas
+Bitcoin
+Trading
+Investimento de longo prazo
+Negócios e empresas
+Economia
+Finanças pessoais
+Qual é sua principal meta de aprendizado?
+Escolha a que mais importa agora.
+Aprender o básico
+Entender como os mercados funcionam
+Analisar empresas melhor
+Aprender a gerenciar risco
+Praticar trading
+Ter educação financeira
+Quanto tempo você quer dedicar por dia?
+Isso define sua meta diária. Mude quando quiser.
+Cerca de 5 minutos
+Uma lição curta ou uma pergunta por dia.
+Cerca de 10 minutos
+Uma lição e um pouco de prática.
+20 minutos ou mais
+Avanço constante em todas as trilhas.
+Como podemos chamar você?
+Opcional. Fica neste dispositivo.
+Nome ou apelido
+Por exemplo, Alex
+Deixe em branco se preferir não dizer.
+Tudo pronto
+Seu Bofao está pronto
+{name}, seu Bofao está pronto
+Seu estilo de aprendizado
+Comece aqui: {path}
+Pessoas para estudar primeiro
+Sua conta de prática
+É sua para praticar. O dinheiro é virtual; os preços são reais.
+Sua conta de prática atual continua como está.
+Sua meta diária
+Ganhe {xp} XP por dia para manter sua sequência.
+O Bofao AI vai explicar as coisas no seu nível e no seu idioma.
+Você pode mudar qualquer resposta em Configurações.
+Começar minha primeira lição
+Ir para meu painel
+@persona 12
+O construtor paciente
+Você quer fazer o dinheiro crescer de forma constante ao longo dos anos. Vamos começar com juros compostos, como diluir o risco e o que fizeram os grandes do longo prazo.
+O explorador curioso
+Você quer ver como tudo se encaixa. Vamos começar pelo básico e deixar você passear por mercados, história e cripto.
+O trader prático
+Você aprende fazendo. Vamos ver ordens, gráficos e risco primeiro, e depois você pratica com dinheiro virtual.
+O aprendiz de cripto
+Você quer entender o Bitcoin e as blockchains. Vamos explicar como funcionam, como se proteger e como se comparam às ações.
+O analista de empresas
+Você quer entender negócios. Vamos começar com como as empresas ganham dinheiro e como ler seus números.
+O pensador do quadro geral
+Você quer saber como o dinheiro e os mercados funcionam. Vamos começar com inflação, juros e as forças que movem a economia.
+@path 8
+Investimentos
+Como investir funciona, da sua primeira ação a um plano de longo prazo.
+Trading
+Ordens, gráficos e os hábitos que separam o trading da aposta.
+Criptomoedas
+Bitcoin, blockchains, carteiras e como evitar golpes.
+Negócios e economia
+Como as empresas ganham dinheiro e o que move a economia.
+@sector 14
+Tecnologia
+Comunicação
+Consumo
+Bens essenciais
+Saúde
+Finanças
+Indústria
+Energia
+Materiais
+Serviços públicos
+Imóveis
+Fundo (ETF)
+Cripto
+Outro
+@region 5
+América do Norte
+América Latina
+Europa
+Ásia-Pacífico
+Oriente Médio e África
+@level 14
+Nível {n}
+Novato
+Explorador
+Poupador
+Aprendiz
+Analista
+Estrategista
+Investidor
+Montador de carteira
+Estudioso do mercado
+Especialista
+Mentor
+Mestre
+Lenda
+@xp 16
++{n} XP: {what}
+Nível {n} alcançado: {name}
+{n} XP no total
+{n} XP para o próximo nível
+Nível máximo alcançado
+lição concluída
+medalha conquistada
+desafio concluído
+pergunta do dia certa
+pergunta do dia respondida
+todas as metas do dia cumpridas
+quiz concluído
+primeira operação de prática
+pergunta feita
+história lida
+perfil lido
+@streak 2
+Sequência de {n} dia
+Sequência de {n} dias
+@badge 45
+Medalha conquistada: {name}
+Primeira lição
+Conclua qualquer lição.
+Cinco lições
+Conclua cinco lições.
+Quinze lições
+Conclua quinze lições.
+Todas as lições
+Conclua todas as lições.
+Trilha de investimentos
+Conclua a trilha de investimentos.
+Trilha de trading
+Conclua a trilha de trading.
+Trilha de cripto
+Conclua a trilha de cripto.
+Trilha de economia
+Conclua a trilha de negócios e economia.
+Quiz perfeito
+Acerte todas as perguntas do quiz de uma lição.
+Sequência de três dias
+Aprenda três dias seguidos.
+Sequência de uma semana
+Aprenda sete dias seguidos.
+Sequência de um mês
+Aprenda trinta dias seguidos.
+Presença diária
+Responda sete perguntas do dia.
+Primeira operação
+Faça sua primeira operação de prática.
+Diversificado
+Tenha cinco ativos de três setores diferentes.
+Historiador
+Leia quinze histórias.
+Biógrafo
+Leia dez perfis.
+Mente curiosa
+Faça dez perguntas ao Bofao AI.
+Explorador do mercado
+Abra vinte páginas de ações ou moedas.
+Nível 5
+Chegue ao nível 5.
+Nível 10
+Chegue ao nível 10.
+Bilionário (virtual)
+Faça uma conta de prática chegar a US$ 1 bilhão. Quase impossível.
+@goal 5
+Concluir uma lição
+Responder a pergunta de hoje
+Fazer uma operação de prática
+Ler uma história
+Ler um perfil
+@goals 1
+Todas as metas de hoje foram cumpridas. +20 XP
+@act 10
+Concluiu {title}
+Comprou {q} {name} a {price}
+Vendeu {q} {name} a {price}
+Ganhou a medalha {name}
+Chegou ao nível {n}: {name}
+Acertou a pergunta do dia
+Respondeu a pergunta do dia
+Concluído: {name}
+Entrou no Bofao
+Reiniciou a conta de prática
+@dash 33
+Bom dia, {name}
+Boa tarde, {name}
+Boa noite, {name}
+Deixe o Bofao com a sua cara.
+Responda algumas perguntas e seu painel, suas lições e a IA vão se adaptar.
+Personalizar
+Visão do mercado
+Cripto
+Lista de acompanhamento
+Índices de ações
+Sua lista de acompanhamento está vazia. Adicione ações ou moedas nas páginas delas.
+Ver mercados
+Recomendado para você
+Continue aprendendo
+Todas as lições
+Você concluiu todas as lições. Faça um quiz ou desafie um amigo.
+Ações populares
+{n} de {goal} XP hoje
+Meta diária cumprida: {n} XP hoje
+Metas de hoje
+Pergunta do dia
+Compartilhar resultado
+Ler a lição
+Pergunta do dia do Bofao, {date}: {result} Sequência: {streak} dias. {url}
+Acertei.
+Aprendi algo novo.
+Neste dia
+Da história financeira
+Ler a história
+Alguém para estudar
+Atividade recente
+Sua atividade vai aparecer aqui.
+Pergunte qualquer coisa sobre dinheiro, mercados ou uma lição.
+@topic 6
+Taxas de juros
+Inflação
+Halving do Bitcoin
+Diversificação
+Gráficos de candles
+Juros compostos
+@mkt 44
+Mercados
+Preços reais de cripto, gráficos de milhares de ações do mundo todo e o contexto das empresas por trás delas.
+Ações
+Cripto
+Fundos
+Mapa do mercado
+Bolsa dos EUA: aberta
+Bolsa dos EUA: fechada
+Bolsa dos EUA: fechada por feriado
+Cripto é negociada 24/7
+Para ver preços de ações ao vivo e praticar com ações, conecte sua própria chave gratuita da Finnhub. Leva cerca de um minuto.
+Conectar preços ao vivo
+Busque empresas ou tickers
+Busque fundos
+Busque moedas
+Região
+Todas as regiões
+Países
+Setor
+Ordenar
+Mais populares
+Nome
+Maiores altas de hoje
+Maiores quedas de hoje
+Valor de mercado
+Nome
+País
+Setor
+Preço
+Hoje
+Moeda
+Valor de mercado
+Últimos 7 dias
+Sem dado ao vivo
+Só no mercado local
+Não tem ações listadas nos EUA, então não há preços ao vivo grátis. O gráfico funciona normalmente.
+Mostrar mais {n}
+Mais resultados da busca ao vivo
+Os preços das ações aparecem quando você conecta sua chave gratuita da Finnhub.
+atualizado {time}
+Os preços de cripto não carregaram
+O serviço gratuito de preços pode estar ocupado. Tente de novo em um minuto.
+Os preços de cripto podem subir ou cair muito em poucas horas. Stablecoins como USDT e USDC tentam se manter em US$ 1.
+Cada quadrado é uma empresa do S&P 500. Quadrados maiores são empresas maiores; a cor mostra o movimento de hoje.
+@src 9
+Dados de cripto da CoinGecko
+CoinGecko
+Preços da Finnhub
+Preços e números da Finnhub, com sua própria chave gratuita.
+Finnhub
+Cotações ao vivo por
+Gráfico ao vivo por
+Dados financeiros por
+Este gráfico não carregou. Uma conexão lenta ou um bloqueador de anúncios pode impedir. Tente recarregar a página.
+@asset 67
+Não encontramos isso
+Confira o ticker ou busque em Mercados.
+Acompanhar
+Acompanhando
+Adicionado à sua lista de acompanhamento
+Removido da sua lista de acompanhamento
+Perguntar ao Bofao AI
+hoje
+Ao vivo
+Em {time}
+Último preço, {time}
+Conectar preços ao vivo
+Sem preço ao vivo agora.
+O gráfico mostra a listagem principal ({tv}), que pode ser negociada em outra moeda.
+Sobre
+Esta empresa ainda não está na biblioteca do Bofao. O gráfico e os números continuam vindo de dados ao vivo.
+Fundação
+Sede
+Setor de atuação
+Listagem principal
+Listada desde
+Valor de mercado
+Site
+Números principais
+Índice P/L
+Lucro por ação
+Dividend yield
+Beta
+Faixa de 52 semanas
+Crescimento da receita (anual)
+Margem de lucro
+Nenhum
+Mínima de 52 semanas
+Máxima de 52 semanas
+Onde o preço está
+Lucro por ação por ano
+Marcos
+Oportunidades e riscos
+Oportunidades
+Riscos
+Geral e educativo; não é previsão nem recomendação.
+Notícias
+Mais notícias
+As manchetes aparecem quando você conecta sua chave gratuita da Finnhub. Você também pode buscar as notícias por conta própria.
+Nenhuma manchete nos últimos 10 dias.
+As manchetes levam aos seus veículos. Leia notícias com senso crítico.
+Operação de prática
+Compre {name} com seus US$ 10.000 virtuais para ver como se sairia.
+Conecte preços ao vivo para operar ações
+Esta empresa não tem ações listadas nos EUA, então não há preços ao vivo grátis para operações de prática. Você ainda pode acompanhar o gráfico.
+Concorrentes
+Aprenda as ideias por trás
+Posição #{n}
+em 24 horas
+Período do gráfico
+neste período
+O gráfico não carregou. Tente de novo em um minuto.
+Números principais
+Negociado em 24 horas
+Moedas em circulação
+Oferta máxima
+Sem limite fixo
+Faixa de 24 horas
+Máxima histórica
+Desde a máxima histórica
+O Bofao ainda não tem um texto sobre esta moeda. Muitas moedas são experimentos; leia as lições de cripto antes de investir tempo ou dinheiro nelas.
+Cripto é muito arriscado. Os preços podem cair mais de 50% e algumas moedas vão a zero. Pratique aqui primeiro.
+@lens 14
+Pelos olhos de investidores famosos
+Versões simples de regras práticas públicas, aplicadas a números ao vivo.
+O teste de pechincha de Benjamin Graham
+Preço baixo em relação a lucros e ativos: P/L abaixo de 15 e preço/valor patrimonial abaixo de 1,5. Esta: P/L {pe}, preço/valor patrimonial {pb}.
+O crescimento a preço justo de Peter Lynch
+P/L dividido pelo crescimento do lucro (PEG) abaixo de 1. Esta: {peg}.
+O teste de qualidade de Warren Buffett
+Alto retorno sobre o patrimônio e boas margens: acima de 15% e 10%. Esta: {roe} e {m}.
+Renda com dividendos
+Paga dividend yield de 2,5% ou mais. Esta: {y}.
+Atende
+Não atende
+Dados insuficientes
+Regras práticas para aprender, não sinais de compra ou venda. Investidores de verdade olham muito mais coisas.
+@practice 58
+Praticar trading
+Aprenda fazendo com dinheiro virtual. Os preços são reais; o dinheiro não.
+Conta de prática
+Valor da conta
+Dinheiro virtual
+Pronta quando você estiver
+desde o início
+Caixa
+Investido
+Posições
+Nova operação
+Abrir prática
+Compartilhar resultados
+Faça sua primeira operação
+Tudo aqui é dinheiro virtual sem valor em dinheiro. Não dá para depositar, sacar nem ganhar nada, e os resultados da prática não preveem resultados reais. As contas começam com US$ 10.000 e têm limite de {max}.
+{n} posições estão esperando um preço. Os totais usam o último preço que vimos.
+Você chegou ao limite de US$ 1 bilhão. É o máximo de uma conta de prática.
+Começou em {date}.
+Reiniciada {n} vezes.
+Desempenho
+1 sem
+1 mês
+Tudo
+Seu gráfico começa depois da primeira operação.
+Suas posições
+{n} ativos
+Quantidade
+Custo médio
+Valor
+Ganho ou perda
+Parte da conta
+último preço conhecido
+Nada aqui ainda
+Escolha uma ação ou moeda e compre um pouco com seu dinheiro virtual.
+Onde está seu dinheiro
+Dividir o dinheiro entre tipos diferentes de ativos reduz o estrago que qualquer um deles pode causar.
+Desafios de prática
+Feito
+Histórico de operações
+Quando
+Ação
+Valor
+Lucro ou prejuízo
+Suas operações vão aparecer aqui.
+Você tem
+Dimensione cada posição
+Decida quanto poderia perder antes de comprar.
+Diversifique
+Vários ativos são melhores que uma grande aposta.
+Cuide das emoções
+Medo e empolgação causam a maioria dos erros.
+Preços de cripto da CoinGecko. Preços de ações da Finnhub com sua própria chave. As operações são executadas pelo último preço real, sem taxas.
+Reiniciar conta de prática
+Reiniciar sua conta de prática?
+Suas posições e seu histórico serão apagados e você recomeçará com US$ 10.000 em dinheiro virtual. O XP que você ganhou continua.
+Reiniciar conta
+Sua conta de prática recomeça com US$ 10.000.
+Minha conta de prática do Bofao (dinheiro virtual): {value}, {pct} desde que comecei. {url}
+@trade 33
+Comprar
+Vender
+Último preço
+Valor
+Valor em dólares
+Quantidade em {sym}
+ações
+Máx.
+Tudo
+Você recebe cerca de
+Total estimado
+Caixa depois
+Você tem
+Isso colocaria cerca de {pct} da sua conta em um único ativo. Diversificar reduz o risco.
+Cripto pode variar 10% ou mais em um dia.
+A bolsa dos EUA está fechada, então a operação sai pelo último preço negociado.
+Buscando o último preço…
+Comprar {name}
+Vender {name}
+Dinheiro virtual. Nada real é comprado ou vendido.
+Comprou {q} {sym} de {name} por {total} (virtual)
+Vendeu {q} {sym} de {name} por {total} (virtual)
+Digite um valor.
+Não conseguimos o último preço. Tente de novo em um minuto.
+A operação mínima é de US$ 1.
+Isso é mais do que seu caixa ({max}).
+Você não pode vender mais do que tem.
+Confira o valor e tente de novo.
+Preços ao vivo necessários
+As operações de prática usam preços reais ao vivo. Conecte sua chave gratuita da Finnhub para operar ações.
+O que você quer comprar?
+Busque moedas ou ações
+Só cripto está disponível até você conectar os preços de ações ao vivo.
+@ch 25
+Desafio concluído: {name}
+Primeira operação
+Compre qualquer coisa.
+Três de uma vez
+Tenha três ativos diferentes ao mesmo tempo.
+Cestas diferentes
+Tenha ativos de três setores diferentes.
+Compre o mercado
+Compre um fundo de índice como SPY, VOO ou QQQ.
+Curiosidade pelo Bitcoin
+Tenha um pedaço de um bitcoin.
+Guarde uma reserva
+Tenha 3+ ativos e mantenha de 10 a 30% em caixa.
+Sem aposta única
+Tenha 4+ ativos, nenhum acima de 35% da conta.
+Investidor paciente
+Mantenha uma posição por sete dias.
+Realize lucro
+Venda algo por mais do que pagou.
+Dez operações
+Faça dez operações.
+Chegue a US$ 11.000
+Aumente sua conta em 10% com movimentos reais de preço.
+Aprenda antes de pular
+Conclua a lição de gestão de risco.
+@learn 34
+Aprender
+Trilhas estruturadas, de não saber nada a entender os mercados. Lições curtas, exemplos reais, quizzes rápidos.
+Começar a aprender
+Continuar
+Me faça um quiz
+Lições concluídas
+de {total}
+Glossário
+Cada termo importante em palavras simples.
+Lições salvas
+{n} salvas
+{n} min
+Iniciante
+Intermediário
+Avançado
+A seguir
+Lição {n} de {total}
+Concluída
+Não encontramos essa lição.
+Vocabulário principal
+Pontos principais
+Quiz rápido
+Três perguntas para fixar.
+Teste de conhecimento
+Use o que aprendeu em uma situação real.
+Lição concluída
+Bom trabalho. Seu XP e seu progresso estão salvos.
+Você já concluiu esta lição. Pode refazer o quiz quando quiser.
+Próxima lição
+Recomendado a seguir
+Nesta lição
+Travou? Pergunte ao Bofao AI
+Ver a trilha completa
+Só para fins educativos. Os exemplos são ilustrações, não recomendações.
+@quiz 22
+Quiz
+Pergunta {n} de {total}
+Pontos: {n}
+Certo.
+Não exatamente.
+Ver minha pontuação
+Pontuação perfeita
+Bom trabalho
+Cada erro é uma lição
+Mande estas mesmas cinco perguntas para um amigo e comparem as pontuações.
+Seu nome no desafio (opcional)
+Desafiar um amigo
+Novo quiz
+Só por diversão: sem prêmios, sem dinheiro.
+{name} fez {n} de 5 neste quiz. Você consegue superar?
+Um amigo
+Você superou a pontuação de {name}, que foi {n}.
+Você empatou com {name} em {n}.
+{name} fez {n}. Tente outra rodada.
+Fiz {n}/5 em um quiz de dinheiro do Bofao. Consegue me superar? {url}
+Link do desafio copiado. Mande para um amigo.
+Da lição: {title}
+@gloss 5
+{n} termos explicados em palavras simples.
+Buscar termos
+Explicar com um exemplo
+Explique "{term}" de forma simples, com um exemplo do dia a dia.
+Aprender em uma lição
+@gl 5
+Capitalização de mercado
+Índice P/L
+Lucro por ação
+Dividend yield
+Beta
+@hist 20
+História financeira
+{n} momentos que moldaram o dinheiro e os mercados, das primeiras moedas até hoje. Toque em qualquer história para abrir.
+Filtrar histórias
+Ir para uma época
+Dinheiro
+Bancos
+Bolsas de valores
+Crises
+Regras
+Tecnologia
+Cripto
+Quando decolou
+Decolou
+O que aconteceu
+Por que importou
+Como mudou os investimentos
+Lição:
+Perguntar sobre isto
+Lição relacionada
+Datas e números vêm de registros históricos amplamente documentados. Fatos recentes são descritos como estavam em dezembro de 2026.
+@people 29
+Pessoas que mudaram as finanças
+{n} investidores, economistas, fundadores e pioneiros de cripto. História primeiro; tudo o que é atual traz data.
+Buscar pessoas
+Sugestões para você
+Todos
+Investidor
+Economista
+Fundador
+Cripto
+Nasceu em {y}
+Lido
+Não encontramos essa pessoa.
+Perguntar sobre esta pessoa
+Biografia
+Contexto
+Carreira
+Principais conquistas
+Filosofia
+Lições para levar
+Decisões famosas
+Influência nas finanças modernas
+Atual, em {date}
+Perfil histórico
+Morreu em {y}. Tudo aqui é história.
+Só incluímos detalhes atuais quando estão bem documentados.
+Para ler
+Pessoas relacionadas
+O Bofao parafraseia ideias em vez de citar e não tenta adivinhar o que pessoas vivas pensam hoje.
+Os perfis resumem registros públicos. Os retornos citados são históricos e não preveem o futuro.
+@ai 54
+Bofao AI
+Um professor paciente de dinheiro, mercados e cripto. Explica no seu nível e nunca diz o que comprar.
+Perguntar ao Bofao AI
+Perguntar sobre esta lição
+O que você gostaria de entender?
+Pergunte qualquer coisa sobre dinheiro, investimentos, trading, cripto ou economia. O Bofao AI se ajusta ao seu nível.
+Perguntar sobre {x}
+Faça uma pergunta…
+Enviar
+Pensando
+Só educativo, não é recomendação financeira. A IA pode errar.
+Restam {n} perguntas hoje
+Suas conversas
+Suas conversas ficam salvas neste dispositivo.
+Nova conversa
+Nova conversa
+Apagar conversa
+Abrir página completa
+Conectado
+Funcionando dentro do Claude
+Não conectado
+O Bofao AI ainda não está conectado
+Quem administra este site ainda não ativou o assistente de IA gratuito. Lições, mercados e a prática de trading funcionam sem ele.
+O assistente de IA não está respondendo agora. Tente de novo em alguns minutos.
+Ver configurações da IA
+O Bofao AI não está conectado agora.
+Você usou as {n} perguntas de hoje. Elas renovam amanhã.
+Muitas perguntas agora. Espere um minuto e tente de novo.
+Não foi possível falar com o Bofao AI. Verifique sua conexão e tente de novo.
+A IA não respondeu. Tente perguntar de outro jeito.
+Algo deu errado. Tente de novo em instantes.
+o básico de investimentos
+Explique ações como se eu fosse iniciante
+Qual é a diferença entre poupar e investir?
+Por que as pessoas gostam de fundos de índice?
+O que é Bitcoin, em palavras simples?
+Qual a diferença entre trading e investimento?
+Como as taxas de juros afetam as ações?
+Monte um plano de estudos de 2 semanas para mim
+Faça um quiz sobre o básico de investimentos
+Explique esta lição de forma mais simples
+Dê outro exemplo da vida real
+Faça um quiz sobre esta lição
+O que a {name} faz e como ganha dinheiro?
+Explique os números principais de {name} de forma simples
+Que riscos de {name} um iniciante deve conhecer?
+Quais são os maiores riscos de {name}?
+Como funciona a oferta de {name}?
+Por que este fato importou tanto?
+Algo assim poderia acontecer de novo?
+Qual é a lição para os investidores de hoje?
+O que posso aprender com {name}?
+Resuma a filosofia de {name} de forma simples
+Como um iniciante poderia aplicar as ideias de {name}?
+@saved 9
+Salvos
+Sua lista de acompanhamento e tudo o que você salvou.
+Lista de acompanhamento
+Toque em Acompanhar em qualquer ação ou moeda.
+Lições
+Pessoas
+História
+Termos do glossário
+Nada salvo ainda.
+@prog 11
+Seu progresso
+Pontos de experiência, sequências e medalhas. Eles premiam o aprendizado e os bons hábitos, nunca operações arriscadas.
+Pontos de experiência
+Sequência atual
+Melhor: {n} dias
+Últimos 28 dias
+Hoje
+Trilhas de aprendizado
+Medalhas
+Como os pontos funcionam
+As lições dão 40 XP mais 10 por resposta certa. A pergunta do dia dá 25. Desafios e medalhas somam mais. Um dia conta para sua sequência quando você aprende algo.
+@settings 40
+Configurações
+Seu perfil
+Nome
+Não definido
+Editar minhas respostas
+Idioma e aparência
+Idioma
+Muda os menus, as lições e as respostas do Bofao AI.
+Tema
+Automático
+Claro
+Escuro
+Status
+Perguntas de hoje
+{n} feitas hoje neste dispositivo.
+Administra este site? O Bofao AI usa um assistente gratuito da Cloudflare. O guia de configuração no README do projeto mostra o passo a passo em uns cinco minutos, sem cartão.
+Histórico de conversas
+{n} conversas salvas neste dispositivo.
+Limpar
+Apagar todas as conversas salvas neste dispositivo?
+Seus dados
+Tudo o que você faz no Bofao fica salvo só neste navegador. Nada é enviado a um servidor do Bofao.
+Baixar um backup
+Seu progresso, sua lista de acompanhamento e sua conta de prática em um arquivo. Sua chave da Finnhub não vai junto.
+Baixar
+Restaurar um backup
+Carregue um arquivo de backup do Bofao neste dispositivo.
+Escolher arquivo
+Backup restaurado.
+Esse não é um arquivo de backup do Bofao.
+Esse arquivo é grande demais para ser um backup do Bofao.
+Recomece com US$ 10.000 em dinheiro virtual.
+Apagar tudo
+Remova seu perfil, seu progresso e sua conta de prática deste dispositivo.
+Apagar
+Isso apaga para sempre seu progresso, seus itens salvos e sua conta de prática do Bofao neste dispositivo. Não dá para desfazer.
+O que o Bofao é e não é, privacidade e fontes de dados.
+Sobre o Bofao
+Versão {v}. Um projeto gratuito de educação financeira.
+Ver a página de boas-vindas
+@connect 29
+Dados de mercado
+O Bofao só mostra dados reais de fornecedores reais e segue as regras deles. Veja de onde vem cada tipo.
+Preços de cripto
+Ao vivo do serviço público gratuito da CoinGecko, que permite uso educativo com crédito.
+Gráficos de ações
+Gráficos ao vivo de milhares de ações do mundo todo pelos widgets gratuitos da TradingView.
+Preços de ações ao vivo, notícias e números
+Os planos gratuitos de dados de ações são para uso pessoal, então cada pessoa conecta sua própria chave gratuita da Finnhub. Você vai precisar dela para praticar com ações.
+Ligado
+Desligado
+Crie uma conta gratuita na Finnhub. Não precisa de cartão.
+Abrir finnhub.io
+Depois de entrar, copie a chave de API que aparece no seu painel da Finnhub.
+Cole aqui e toque em Conectar.
+Sua chave de API da Finnhub
+Cole sua chave
+Conectar
+Verificando sua chave…
+Os preços de ações ao vivo estão conectados.
+Isso não parece uma chave da Finnhub. Copie de novo no seu painel da Finnhub.
+A Finnhub não aceitou essa chave. Copie de novo no seu painel.
+A Finnhub está ocupada. Espere um minuto e tente de novo.
+A chave funciona, mas nenhum preço voltou. Tente de novo daqui a pouco.
+Não foi possível falar com a Finnhub. Verifique sua conexão.
+Conectado ({key})
+Desconectar
+Remover sua chave da Finnhub deste dispositivo? Os preços das ações vão parar de atualizar.
+Sua chave fica neste navegador e só é enviada à Finnhub. Nunca compartilhe com ninguém.
+Sua chave da Finnhub parou de funcionar. Confira em Configurações.
+@tr 3
+Parte deste conteúdo ainda não foi traduzida, então aparece em inglês. O Bofao AI pode explicar qualquer coisa no seu idioma.
+Esta lição ainda não foi traduzida, então aparece em inglês. Peça ao Bofao AI para explicá-la no seu idioma.
+Este perfil ainda não foi traduzido, então aparece em inglês.
+@legal 25
+Aviso legal, privacidade e dados
+O que o Bofao é, o que não é e como trata seus dados. Palavras claras, sem letras miúdas.
+Fontes de dados
+O Bofao é uma plataforma educativa gratuita. A conta de prática usa só dinheiro virtual, e nada no Bofao é recomendação de investimento.
+Só educação
+O Bofao ensina como funcionam o dinheiro, os investimentos, o trading, as criptomoedas e as economias. Lições, exemplos, o assistente de IA e a conta de prática servem para aprender. O Bofao não é corretora, banco, exchange nem consultor de investimentos.
+Dinheiro virtual
+Toda conta de prática começa com US$ 10.000 em dinheiro virtual e tem limite de US$ 1 bilhão. Dinheiro virtual não tem valor em dinheiro. Não pode ser depositado, sacado, transferido, trocado, vendido nem usado para ganhar prêmios. As operações de prática são simulações: nada é realmente comprado ou vendido, e os resultados da prática não preveem resultados reais.
+Não é recomendação de investimento
+Nada no Bofao recomenda comprar, vender ou manter qualquer investimento. Investir envolve riscos, inclusive perder dinheiro. Antes de investir dinheiro de verdade, pesquise por conta própria e considere conversar com um profissional habilitado onde você mora.
+O Bofao mostra dados reais de mercado e indica de onde vêm:
+Preços e gráficos de cripto: o serviço público gratuito da CoinGecko, usado para educação e com crédito.
+Gráficos de ações, cotações e widgets financeiros: os widgets gratuitos da TradingView.
+Preços de ações ao vivo, números das empresas e notícias: Finnhub, pela chave gratuita de cada pessoa, para uso pessoal.
+Bofao AI: funciona com um assistente gratuito da Cloudflare Workers AI configurado por quem administra o site, ou com o Claude quando o Bofao é visto dentro do Claude.
+Os dados podem estar atrasados, incompletos ou, às vezes, errados. Sempre confira números importantes em uma fonte oficial.
+Privacidade
+O Bofao não tem contas nem um servidor do Bofao guardando seus dados. Suas respostas do perfil, seu progresso, sua lista de acompanhamento, seus itens salvos, suas conversas com a IA e sua conta de prática ficam no seu próprio navegador. Você pode baixá-los ou apagá-los em Configurações. Gráficos e preços são carregados dos fornecedores acima, que recebem solicitações web normais do seu navegador. As fontes tipográficas vêm do Google Fonts.
+Sobre o Bofao AI
+Suas perguntas são enviadas ao assistente de IA para obter uma resposta e não são guardadas pelo Bofao. Não digite dados pessoais, senhas ou números de conta. A IA pode errar, então confira o que for importante.
+Jovens
+O Bofao foi feito para aprender em qualquer idade. Se você tem menos de 18 anos, explore com um responsável e nunca use dinheiro de verdade sem ele.
+Conteúdo
+As lições e os perfis resumem fatos amplamente documentados com palavras do próprio Bofao. Nomes de empresas e tickers pertencem aos seus donos e são usados só para identificá-los. O Bofao não usa logotipos de empresas.
+Última atualização: dezembro de 2026.

@@ -1,0 +1,129 @@
+{
+"what-is-crypto": {"title": "What is cryptocurrency?", "summary": "Digital money run by a network instead of a bank.", "mins": 5, "level": 1,
+ "intro": "A cryptocurrency is digital money that runs on a shared network of computers instead of a bank. No company or government controls the main record; the network's rules do.",
+ "sections": [
+  {"h": "Digital money without a bank", "p": ["When you send dollars from your bank, the bank updates its own records. With a cryptocurrency, thousands of computers keep copies of a shared record, called a blockchain.", "They agree on every update using cryptography and rules anyone can check."]},
+  {"h": "Coins and tokens", "p": ["Some cryptocurrencies, like Bitcoin, are meant to work as money. Others, like Ether, pay for running programs on their network.", "Stablecoins, such as USDT and USDC, try to stay worth exactly $1."]},
+  {"h": "Why prices swing so much", "p": ["Most crypto has no company profits or dividends behind it, so its price depends on demand, adoption, regulation and mood.", "That makes prices extremely volatile: drops of 50% or more have happened many times."]}],
+ "figure": {"type": "chain", "labels": ["Block", "Transactions", "Fingerprint of the previous block", "Change one block and every block after it no longer matches"], "caption": "A blockchain links blocks of transactions so past records can't be quietly changed."},
+ "example": {"h": "Real-world example", "p": "Thousands of cryptocurrencies have been created, but most have failed or are nearly worthless. Bitcoin and Ethereum have made up most of the total crypto market value for years."},
+ "vocab": [["Cryptocurrency", "Digital money secured by cryptography and run by a network rather than a bank."], ["Blockchain", "A shared record of transactions kept by many computers."], ["Stablecoin", "A cryptocurrency designed to keep a steady value, usually $1."], ["Volatility", "How sharply a price moves up and down."]],
+ "takeaways": ["Crypto is digital money run by a network, not a bank.", "Coins, tokens and stablecoins do different jobs.", "Prices are extremely volatile."],
+ "quiz": [
+  {"q": "Who keeps the record of Bitcoin transactions?", "a": ["Thousands of computers on the network", "One central bank", "Your email provider"], "c": 0, "e": "The record is shared across the network."},
+  {"q": "What does a stablecoin try to do?", "a": ["Stay worth a steady amount, usually $1", "Double every year", "Pay dividends"], "c": 0, "e": "Stablecoins aim for a fixed value."},
+  {"q": "Why are crypto prices so volatile?", "a": ["They depend mostly on demand and mood", "They're backed by company profits", "Governments set them each day"], "c": 0, "e": "Without profits to anchor them, sentiment drives big swings."}],
+ "check": {"q": "A friend says a new coin can't lose because its price rose 300% this month. What do you know about that claim?", "a": ["Big recent gains say nothing about safety; crypto can fall just as fast", "It's guaranteed to keep rising", "Coins can't go to zero"], "c": 0, "e": "Fast rises often come with fast falls, and many coins have gone to zero."}},
+
+"blockchain": {"title": "How blockchain works", "summary": "Blocks, fingerprints and how strangers agree.", "mins": 6, "level": 2,
+ "intro": "A blockchain is a record book that many computers share. New pages, called blocks, are added in order, and each one is sealed with a code linked to the page before it.",
+ "sections": [
+  {"h": "Blocks and hashes", "p": ["Each block contains a batch of transactions and a hash, a kind of digital fingerprint, of the previous block.", "Change anything in an old block and its fingerprint changes, breaking the link to every block after it."]},
+  {"h": "Agreeing without a boss", "p": ["Computers on the network, called nodes, check every new block against the rules.", "A process called consensus, such as proof of work or proof of stake, decides who adds the next block and makes cheating very expensive."]},
+  {"h": "What it's good for, and what it isn't", "p": ["Blockchains are useful when people who don't trust each other need a shared record that no one can secretly edit.", "They're slower and costlier than a normal database, so they don't make sense for everything."]}],
+ "figure": {"type": "chain", "labels": ["Block", "Transactions", "Fingerprint of the previous block", "Change one block and every block after it no longer matches"], "caption": "Each block carries the fingerprint of the one before it."},
+ "example": {"h": "Real-world example", "p": "The first Bitcoin block, called the genesis block, was created on January 3, 2009. Every Bitcoin block since then links back to it in one unbroken chain."},
+ "vocab": [["Block", "A batch of transactions added to a blockchain."], ["Hash", "A digital fingerprint: a short code that changes completely if the data changes."], ["Node", "A computer that keeps a copy of the blockchain and checks the rules."], ["Consensus", "How a network agrees on which new block is valid."]],
+ "takeaways": ["Each block is linked to the one before it.", "Many nodes check the rules, so no one can quietly change history.", "Blockchains trade speed for trust."],
+ "quiz": [
+  {"q": "What links one block to the previous block?", "a": ["The previous block's hash", "An email", "A bank account number"], "c": 0, "e": "Each block stores the fingerprint of the one before."},
+  {"q": "What do nodes do?", "a": ["Keep copies of the blockchain and check the rules", "Print coins", "Set prices"], "c": 0, "e": "Nodes verify that every block follows the rules."},
+  {"q": "Why is it hard to change an old block?", "a": ["Its fingerprint would change and break every later link", "Old blocks are deleted", "Banks guard them"], "c": 0, "e": "Tampering is obvious because the chain no longer matches."}],
+ "check": {"q": "A company wants a database that only its own employees use, with one manager in charge. Is a public blockchain the best fit?", "a": ["Probably not; a normal database is faster and cheaper", "Yes, always", "Only if it uses Bitcoin"], "c": 0, "e": "Blockchains shine when parties don't trust each other. Here, a regular database does the job."}},
+
+"bitcoin": {"title": "Bitcoin", "summary": "The first cryptocurrency and its fixed supply.", "mins": 6, "level": 1,
+ "intro": "Bitcoin was the first cryptocurrency. It launched in January 2009 with a fixed rule: there will never be more than 21 million bitcoins.",
+ "sections": [
+  {"h": "Where it came from", "p": ["In October 2008, during the global financial crisis, someone using the name Satoshi Nakamoto published a nine-page paper describing a peer-to-peer electronic cash system.", "The network went live in January 2009. Nakamoto's real identity is still unknown."]},
+  {"h": "Fixed supply and halvings", "p": ["New bitcoins are created as a reward for miners who add blocks, roughly every 10 minutes. About every four years, that reward is cut in half.", "It started at 50 bitcoins per block and fell to 3.125 after the April 2024 halving, so new supply keeps shrinking toward the 21 million cap."]},
+  {"h": "Digital gold?", "p": ["Supporters see Bitcoin as digital gold: scarce, hard to censor and owned by no one.", "Critics point to its wild price swings, its energy use and its limited use for everyday payments. Both sides agree it's risky."]}],
+ "figure": {"type": "halving", "labels": ["New bitcoins per block", "Halving"], "caption": "Each halving cuts the reward for new blocks in half."},
+ "example": {"h": "Real-world example", "p": "On May 22, 2010, a programmer named Laszlo Hanyecz paid 10,000 bitcoins for two pizzas, often called the first real-world Bitcoin purchase. At later prices those coins would have been worth hundreds of millions of dollars."},
+ "vocab": [["Halving", "The roughly four-yearly event that cuts the creation of new bitcoins in half."], ["Satoshi Nakamoto", "The pseudonymous creator of Bitcoin."], ["Supply cap", "The most coins that can ever exist: 21 million for Bitcoin."], ["Satoshi (unit)", "The smallest unit of bitcoin: one hundred-millionth of a coin."]],
+ "takeaways": ["Bitcoin launched in 2009 with a 21 million coin limit.", "Halvings cut new supply about every four years.", "It's scarce, but its price is extremely volatile."],
+ "quiz": [
+  {"q": "What's the maximum number of bitcoins that can ever exist?", "a": ["21 million", "1 billion", "There is no limit"], "c": 0, "e": "The cap is written into Bitcoin's rules."},
+  {"q": "What happens at a halving?", "a": ["The reward for new blocks is cut in half", "Everyone's coins are cut in half", "The price halves"], "c": 0, "e": "Only the rate of new supply changes."},
+  {"q": "When did the Bitcoin network go live?", "a": ["January 2009", "1999", "2017"], "c": 0, "e": "The genesis block was created on January 3, 2009."}],
+ "check": {"q": "In your practice account you want to buy 0.01 bitcoin. Is that possible?", "a": ["Yes; bitcoin divides into tiny units", "No; you must buy a whole coin", "Only on weekends"], "c": 0, "e": "One bitcoin divides into 100 million satoshis."}},
+
+"ethereum": {"title": "Ethereum", "summary": "A blockchain for programs, powered by Ether.", "mins": 6, "level": 2,
+ "intro": "Ethereum is a blockchain for running programs, not just sending money. Its currency, Ether (ETH), pays for the computing those programs use.",
+ "sections": [
+  {"h": "A world computer", "p": ["Vitalik Buterin proposed Ethereum in 2013, and it launched with a group of co-founders in July 2015.", "Developers can deploy smart contracts: programs that run exactly as written on the blockchain."]},
+  {"h": "Smart contracts and apps", "p": ["Smart contracts power decentralized finance (lending and trading without a bank), stablecoins, NFTs and more.", "Each action costs a fee, called gas, paid in Ether."]},
+  {"h": "The Merge", "p": ["In September 2022, Ethereum switched from proof of work, which uses mining, to proof of stake, where validators lock up Ether to secure the network.", "The change cut its energy use by more than 99%."]}],
+ "figure": {"type": "ethereum", "labels": ["You send a payment", "Smart contract: if the payment arrives, release the item", "You receive the digital item", "No middleman: the code runs exactly as written, bugs included"], "caption": "A smart contract follows its code automatically."},
+ "example": {"h": "Real-world example", "p": "In 2016, a project called The DAO raised about $150 million in Ether. A bug in its smart contract let an attacker drain about a third of the funds. Ethereum's community chose to reverse it, which split the chain into Ethereum and Ethereum Classic."},
+ "vocab": [["Smart contract", "A program on a blockchain that runs automatically when conditions are met."], ["Gas", "The fee paid in Ether to run transactions and smart contracts."], ["Proof of stake", "Securing a network by having validators lock up coins as collateral."], ["DeFi", "Decentralized finance: financial apps built on blockchains."]],
+ "takeaways": ["Ethereum runs programs called smart contracts.", "Ether pays for the computing, called gas.", "Since 2022 it has used proof of stake."],
+ "quiz": [
+  {"q": "What is a smart contract?", "a": ["A program that runs automatically on a blockchain", "A paper agreement", "A savings account"], "c": 0, "e": "It's code that executes when its conditions are met."},
+  {"q": "What is gas on Ethereum?", "a": ["The fee paid to run transactions", "A kind of fuel", "A stablecoin"], "c": 0, "e": "Every action on Ethereum costs a little gas."},
+  {"q": "What changed with the Merge in 2022?", "a": ["Ethereum switched to proof of stake", "Ethereum shut down", "Ether's supply was capped"], "c": 0, "e": "Mining was replaced by staking."}],
+ "check": {"q": "A smart contract has a bug that lets someone take its funds. What does \"code is law\" mean for its users?", "a": ["The code runs as written, so bugs can cost real money", "Banks will refund them", "Bugs can't happen"], "c": 0, "e": "There's usually no one to reverse a mistake in the code."}},
+
+"wallets": {"title": "Crypto wallets", "summary": "Keys, recovery phrases and keeping them safe.", "mins": 5, "level": 1,
+ "intro": "A crypto wallet doesn't hold coins the way a leather wallet holds cash. It holds the keys that prove you control coins recorded on the blockchain.",
+ "sections": [
+  {"h": "Public address and private key", "p": ["Your public address is like an account number: you can share it so people can send you crypto.", "Your private key, often backed up as a 12- or 24-word recovery phrase, is what lets you spend. Anyone who has it controls your coins."]},
+  {"h": "Hot and cold wallets", "p": ["Hot wallets are apps on internet-connected devices: convenient, but more exposed to hackers.", "Cold wallets, such as hardware devices kept offline, are safer for larger amounts but less convenient."]},
+  {"h": "No password reset", "p": ["If you lose your recovery phrase, no help desk can restore it.", "If someone tricks you into sharing it, the coins can be gone in minutes, and blockchain transfers can't be reversed."]}],
+ "figure": {"type": "wallet", "labels": ["Public address", "Like an account number: safe to share", "Private key or recovery phrase", "Like the only key to a vault: never share it"], "caption": "What to share, and what never to share."},
+ "example": {"h": "Real-world example", "p": "In 2013, a man in Wales threw away a hard drive holding the keys to about 8,000 bitcoins. Without those keys nobody can move the coins, and he spent years trying to get permission to search a landfill for it."},
+ "vocab": [["Wallet", "Software or a device that stores the keys to your crypto."], ["Private key", "The secret that lets you spend crypto. Never share it."], ["Recovery phrase", "A list of words that can restore a wallet's keys."], ["Cold wallet", "A wallet kept offline, such as a hardware device."]],
+ "takeaways": ["A wallet holds keys, not coins.", "Never share your private key or recovery phrase.", "Lost keys usually mean lost coins."],
+ "quiz": [
+  {"q": "What can you safely share?", "a": ["Your public address", "Your private key", "Your recovery phrase"], "c": 0, "e": "The address only lets people send to you."},
+  {"q": "What's the advantage of a cold wallet?", "a": ["It's offline, so it's harder to hack", "It earns interest", "It's faster to use"], "c": 0, "e": "Keeping keys offline keeps them away from hackers."},
+  {"q": "What happens if you lose both your recovery phrase and your device?", "a": ["You usually lose access to the coins", "Support resets it", "The coins come back after 30 days"], "c": 0, "e": "There's no central company to restore access."}],
+ "check": {"q": "Someone claiming to be wallet support asks for your 12-word phrase to fix a problem. What should you do?", "a": ["Refuse; real support never asks for it", "Send it quickly", "Send half of the words"], "c": 0, "e": "Anyone asking for your recovery phrase is trying to steal your coins."}},
+
+"exchanges": {"title": "Crypto exchanges", "summary": "Where people trade crypto, and the trust it requires.", "mins": 5, "level": 2,
+ "intro": "Exchanges are businesses where people buy, sell and store crypto. They make crypto easy to use, but leaving coins on an exchange means trusting that company.",
+ "sections": [
+  {"h": "What exchanges do", "p": ["Centralized exchanges match buyers and sellers, convert crypto to regular money and often hold coins for their customers.", "Decentralized exchanges let people trade directly from their own wallets using smart contracts."]},
+  {"h": "Custody: not your keys, not your coins", "p": ["When an exchange holds your coins, it controls the keys. Crypto users have a saying: not your keys, not your coins.", "If the exchange is hacked, freezes withdrawals or fails, customers can lose access."]},
+  {"h": "Choosing carefully", "p": ["Reputable exchanges are licensed where they operate, publish information about their reserves and let you turn on strong security like two-factor authentication.", "Be wary of any platform promising unusually high interest on deposits."]}],
+ "figure": {"type": "exchange", "labels": ["On an exchange", "The company holds the keys to your coins", "Self-custody", "You hold the keys, and the responsibility"], "caption": "Two ways to hold crypto."},
+ "example": {"h": "Real-world example", "p": "FTX, once one of the world's largest crypto exchanges, collapsed in November 2022 after it emerged that customer money had been misused. Customers were locked out of billions of dollars, and its founder was later convicted of fraud."},
+ "vocab": [["Exchange", "A platform for buying and selling crypto."], ["Custody", "Who holds the keys to the coins."], ["Two-factor authentication", "A second login step, such as a code on your phone."], ["Withdrawal", "Moving crypto or money out of an exchange."]],
+ "takeaways": ["Exchanges are convenient but require trust.", "Not your keys, not your coins.", "Use licensed exchanges and strong security."],
+ "quiz": [
+  {"q": "On a centralized exchange, who controls the keys to coins held there?", "a": ["The exchange", "You", "Bitcoin's creator"], "c": 0, "e": "Custody means the exchange holds the keys."},
+  {"q": "What happened to FTX in 2022?", "a": ["It collapsed after misusing customer money", "It became a bank", "It doubled customer deposits"], "c": 0, "e": "Customers lost access to billions."},
+  {"q": "Which is a warning sign at a crypto platform?", "a": ["Unusually high promised interest on deposits", "Two-factor authentication", "Being licensed"], "c": 0, "e": "Returns that look too good often hide big risks."}],
+ "check": {"q": "You plan to hold some crypto for years. What's a common way to reduce exchange risk?", "a": ["Move it to a wallet you control and protect the recovery phrase", "Keep everything on the newest exchange", "Share your login with a friend"], "c": 0, "e": "Self-custody removes the exchange from the picture, but makes you responsible for the keys."}},
+
+"mining": {"title": "Crypto mining", "summary": "How proof of work creates coins and secures Bitcoin.", "mins": 5, "level": 2,
+ "intro": "Mining is how Bitcoin and some other cryptocurrencies add new blocks and create new coins. Miners use powerful computers to compete in a guessing game.",
+ "sections": [
+  {"h": "Proof of work", "p": ["To add a block, miners must find a number that gives the block's hash a special form. The only way is trial and error, billions of guesses a second.", "The winner adds the block and earns new bitcoins plus transaction fees."]},
+  {"h": "Why it's secure", "p": ["Rewriting history would mean redoing all that work faster than the rest of the network combined.", "That would cost enormous amounts of electricity and equipment, and that cost is what protects the record."]},
+  {"h": "Energy and alternatives", "p": ["Proof of work uses a lot of electricity, which draws criticism. Miners often look for cheap or surplus power.", "Other networks, like Ethereum since 2022, use proof of stake instead, which uses far less energy."]}],
+ "figure": {"type": "halving", "labels": ["New bitcoins per block", "Halving"], "caption": "The reward per block has been cut in half about every four years."},
+ "example": {"h": "Real-world example", "p": "After the April 2024 halving, the reward for each Bitcoin block dropped from 6.25 to 3.125 bitcoins. Miners earned half as many new coins for the same work, which pushed less efficient miners out of business."},
+ "vocab": [["Mining", "Using computers to add blocks and earn new coins."], ["Proof of work", "Securing a blockchain by requiring costly computing to add blocks."], ["Hash rate", "The total guessing power of a network's miners."], ["Block reward", "New coins given to the miner who adds a block."]],
+ "takeaways": ["Miners compete to add blocks and earn rewards.", "The cost of mining protects Bitcoin's history.", "Proof of stake is a low-energy alternative."],
+ "quiz": [
+  {"q": "What do miners earn?", "a": ["New coins plus transaction fees", "A salary from Bitcoin's CEO", "Interest from banks"], "c": 0, "e": "Rewards and fees pay for their work."},
+  {"q": "Why is proof of work hard to cheat?", "a": ["Rewriting history would take enormous computing power", "Cheating is illegal", "Banks check every block"], "c": 0, "e": "An attacker would have to outspend the whole network."},
+  {"q": "Which network switched from mining to proof of stake in 2022?", "a": ["Ethereum", "Bitcoin", "Dogecoin"], "c": 0, "e": "Ethereum's Merge happened in September 2022."}],
+ "check": {"q": "After a halving the block reward falls by half. If the price stays the same, what happens to miners' income from new coins?", "a": ["It falls by half", "It doubles", "It stays the same"], "c": 0, "e": "Half as many new coins at the same price means half the income from rewards."}},
+
+"crypto-risks": {"title": "Crypto risks and scams", "summary": "Red flags and how to protect yourself.", "mins": 6, "level": 1,
+ "intro": "Crypto attracts scammers because transfers are fast, global and hard to reverse. Knowing the common tricks is the best protection.",
+ "sections": [
+  {"h": "Price and project risk", "p": ["Most coins have failed. Even big coins can fall 70% or more, and some projects collapse completely.", "TerraUSD, a so-called stablecoin, lost its $1 peg and became nearly worthless in May 2022."]},
+  {"h": "Common scams", "p": ["Watch out for guaranteed returns, giveaways that ask you to send coins to get double back, fake support agents, and online friendships or romances that end with an investment platform.", "Coins hyped by influencers can be pump-and-dump schemes."]},
+  {"h": "Protecting yourself", "p": ["Never share your recovery phrase. Double-check addresses and websites, and be skeptical of urgency and of anyone you met online who talks about crypto profits.", "If it sounds too good to be true, it is."]}],
+ "figure": {"type": "scam", "labels": ["Guaranteed or very high returns", "Pressure to act right now", "Requests for your recovery phrase or password", "Giveaways: send some, get double back", "A new online friend with a can't-lose platform"], "caption": "Red flags that should stop you immediately."},
+ "example": {"h": "Real-world example", "p": "Fake celebrity giveaways have circulated for years: a video or post claims a famous person will double any crypto you send. Every coin sent is simply stolen, and because blockchain transfers can't be reversed, victims rarely get it back."},
+ "vocab": [["Pump and dump", "Hyping a coin to raise its price, then selling to late buyers."], ["Rug pull", "When a project's creators disappear with investors' money."], ["Phishing", "Tricking people into revealing passwords or keys with fake messages or websites."], ["Peg", "A stablecoin's target value, such as $1."]],
+ "takeaways": ["Most coins fail, and even big ones swing wildly.", "Guaranteed returns and urgency are red flags.", "Never share your recovery phrase with anyone."],
+ "quiz": [
+  {"q": "Someone promises a guaranteed 5% a week. This is most likely…", "a": ["A scam", "A normal bank account", "A government bond"], "c": 0, "e": "No legitimate investment guarantees returns like that."},
+  {"q": "What happened to TerraUSD in May 2022?", "a": ["It lost its $1 peg and collapsed", "It became the top coin", "It paid everyone double"], "c": 0, "e": "Its value fell to almost nothing within days."},
+  {"q": "What is a rug pull?", "a": ["Creators vanishing with investors' money", "A carpet company's stock", "A safe way to sell"], "c": 0, "e": "The project's insiders cash out and disappear."}],
+ "check": {"q": "A video shows a famous entrepreneur promising to double any Bitcoin you send to an address. What should you do?", "a": ["Ignore it; it's a scam", "Send a small amount to test it", "Share it with friends"], "c": 0, "e": "Even a small test amount is simply stolen."}}
+}

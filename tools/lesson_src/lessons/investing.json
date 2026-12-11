@@ -1,0 +1,129 @@
+{
+"what-is-investing": {"title": "What is investing?", "summary": "How investing differs from saving, and why it matters.", "mins": 5, "level": 1,
+ "intro": "Investing means putting money into something you expect to grow in value or pay you over time. It's how savings can do more than sit still.",
+ "sections": [
+  {"h": "Saving vs. investing", "p": ["Saving keeps money safe and easy to reach, like cash in a bank account. Investing buys things such as shares of companies, bonds or property, which can grow but can also lose value.", "Most people need both: savings for emergencies and short-term plans, and investments for goals that are years away."]},
+  {"h": "Why money needs to grow", "p": ["Prices tend to rise over time. This is called inflation. If prices rise 3% a year and your money earns nothing, what it can buy keeps shrinking.", "Investing aims to grow money faster than prices rise, so your future self can buy more, not less."]},
+  {"h": "Risk and reward travel together", "p": ["Investments that can grow more usually swing more along the way. Cash is steady but grows slowly; stocks have historically grown more over long periods but can drop sharply in a single year.", "Time helps. The longer you can wait, the more ups and downs you can ride out."]}],
+ "figure": {"type": "growth", "labels": ["0% a year", "4% a year", "8% a year", "Years", "Start"], "caption": "What $1,000 becomes over 30 years at different yearly growth rates. Illustrations, not promises."},
+ "example": {"h": "Real-world example", "p": "Over the long run, the S&P 500, an index of about 500 large US companies, has returned roughly 10% a year on average including dividends, before inflation. But it lost about 37% in 2008 and about 18% in 2022. The long-term growth came with painful years."},
+ "vocab": [["Asset", "Something you own that has value, such as cash, shares, bonds or property."], ["Return", "What an investment gains or loses, usually shown as a percentage."], ["Inflation", "The general rise in prices over time, which shrinks what money can buy."], ["Risk", "The chance that an investment loses value or doesn't grow as hoped."]],
+ "takeaways": ["Saving protects money; investing tries to grow it.", "Investments that can grow more usually swing more.", "Time is an investor's biggest advantage."],
+ "quiz": [
+  {"q": "What's the main difference between saving and investing?", "a": ["Saving keeps money safe and available; investing aims for growth but can lose value", "Investing is always safer than saving", "There is no real difference"], "c": 0, "e": "Saving puts safety and access first. Investing accepts ups and downs in exchange for the chance of more growth."},
+  {"q": "Prices rise 3% a year and your money earns 0%. What happens?", "a": ["Your money buys more each year", "Your money buys less each year", "Nothing changes"], "c": 1, "e": "Inflation shrinks purchasing power: the same dollars buy fewer things."},
+  {"q": "Why does a long time horizon help investors?", "a": ["It guarantees profits", "It gives investments time to recover from drops and to compound", "It makes risk disappear"], "c": 1, "e": "Time guarantees nothing, but it lets you ride out bad years and lets growth build on growth."}],
+ "check": {"q": "Maria has $1,000 she needs for rent next month and $1,000 she won't need for 20 years. What's the most sensible plan?", "a": ["Invest both in stocks", "Keep the rent money in savings and consider investing the long-term money", "Keep both under the mattress"], "c": 1, "e": "Money needed soon shouldn't be exposed to market drops. Money for distant goals can take more risk for more growth."}},
+
+"stock-market": {"title": "How the stock market works", "summary": "What shares are, why companies sell them and what moves prices.", "mins": 6, "level": 1,
+ "intro": "A stock market is where buyers and sellers trade shares of companies. Prices move every second as people change their minds about what those companies are worth.",
+ "sections": [
+  {"h": "What a share is", "p": ["A share, or stock, is a small piece of ownership in a company. If a company has 1 billion shares and you own 100, you own one ten-millionth of it.", "Shareholders can vote on some company decisions and share in its profits."]},
+  {"h": "Why companies sell shares", "p": ["Companies sell shares to raise money to grow. Their first sale to the public is called an initial public offering, or IPO.", "After that, shares change hands between investors on exchanges such as the New York Stock Exchange and Nasdaq. The company doesn't receive money from those later trades."]},
+  {"h": "What moves prices", "p": ["Prices are set by supply and demand. When more people want to buy than sell, the price rises; when more want to sell, it falls.", "Investors react to company results, news, interest rates and emotions. In the short run prices are noisy; over the long run they tend to follow a company's profits."]}],
+ "figure": {"type": "market", "labels": ["Buyers", "Stock exchange", "Sellers", "The price is set where buyers and sellers agree"], "caption": "An exchange matches people who want to buy with people who want to sell."},
+ "example": {"h": "Real-world example", "p": "When Apple went public in December 1980, it sold shares to raise money for growth. Since then its shares have changed hands between investors countless times, and those trades set the price you see today."},
+ "vocab": [["Share (stock)", "A unit of ownership in a company."], ["Exchange", "A marketplace where shares are bought and sold, like the NYSE or Nasdaq."], ["IPO", "Initial public offering: a company's first sale of shares to the public."], ["Ticker", "The short code for a stock, such as AAPL for Apple."]],
+ "takeaways": ["A share is a small piece of a company.", "Companies raise money in an IPO; afterwards investors trade with each other.", "Prices move with supply and demand, and over time tend to follow profits."],
+ "quiz": [
+  {"q": "What do you own when you buy a share?", "a": ["A loan to the company", "A small piece of ownership in the company", "A product made by the company"], "c": 1, "e": "A share is ownership. A loan to a company is a bond."},
+  {"q": "You buy a share from another investor on an exchange. Who gets your money?", "a": ["The company", "The seller", "The government"], "c": 1, "e": "After the IPO, trades happen between investors, so the seller receives your money."},
+  {"q": "What usually happens to a price when more people want to buy than sell?", "a": ["It rises", "It falls", "It stays the same"], "c": 0, "e": "Buyers compete for limited shares, pushing the price up."}],
+ "check": {"q": "A company reports profits far better than expected. Many investors want to buy and few want to sell. What's the most likely short-term effect?", "a": ["The share price rises", "The share price falls", "The company sends shareholders a check"], "c": 0, "e": "More demand than supply pushes the price up."}},
+
+"making-money": {"title": "How people make money from stocks", "summary": "Price gains, dividends and total return.", "mins": 5, "level": 1,
+ "intro": "Shareholders earn money in two ways: the share price can rise, and some companies pay part of their profit out as dividends. Together they're called total return.",
+ "sections": [
+  {"h": "Price gains", "p": ["If you buy a share at $100 and later sell it for $130, you've made a $30 capital gain.", "You only lock in a gain when you sell. Until then it's an unrealized gain that can grow or shrink."]},
+  {"h": "Dividends", "p": ["Many established companies share profits with their owners as cash dividends, often every quarter. A $100 share paying $3 a year has a 3% dividend yield.", "Fast-growing companies often pay no dividend and reinvest everything instead."]},
+  {"h": "Total return and losses", "p": ["Total return adds the price change and the dividends. Losses work the same way in reverse: if the price falls to $70, you're down 30% on paper.", "A company can also cut or stop its dividend when business is bad."]}],
+ "figure": {"type": "returns", "labels": ["You buy at $100", "Price rises to $110", "Plus $3 of dividends", "Total return: 13%"], "caption": "Total return is price change plus dividends. Example numbers."},
+ "example": {"h": "Real-world example", "p": "Coca-Cola has raised its dividend every year for more than 60 years, so its owners have earned from both dividends and price. Amazon has never paid a regular dividend; its owners have earned only through the share price."},
+ "vocab": [["Capital gain", "Profit from selling something for more than you paid."], ["Dividend", "A share of company profits paid to shareholders, usually in cash."], ["Dividend yield", "Yearly dividends divided by the share price, as a percentage."], ["Total return", "Price change plus dividends over a period."]],
+ "takeaways": ["Shareholders earn through rising prices and dividends.", "Gains aren't locked in until you sell.", "Dividends can grow, shrink or stop."],
+ "quiz": [
+  {"q": "You buy a share for $50 and sell it for $60. What's your capital gain?", "a": ["$10", "$60", "$110"], "c": 0, "e": "$60 − $50 = $10."},
+  {"q": "A $200 share pays $4 a year in dividends. What's its dividend yield?", "a": ["4%", "2%", "20%"], "c": 1, "e": "$4 ÷ $200 = 0.02, or 2%."},
+  {"q": "Why do many fast-growing companies pay no dividend?", "a": ["They aren't allowed to", "They reinvest their profits to grow", "Dividends are banned for technology companies"], "c": 1, "e": "They believe reinvesting will create more value than paying cash out."}],
+ "check": {"q": "Your share rose from $100 to $105 and paid $2 in dividends this year. What's your total return?", "a": ["5%", "7%", "2%"], "c": 1, "e": "$5 of price gain plus $2 of dividends is $7 on $100, or 7%."}},
+
+"compound-interest": {"title": "Compound interest", "summary": "Why starting early matters more than almost anything.", "mins": 5, "level": 1,
+ "intro": "Compounding means earning returns on your past returns. It starts slowly, then speeds up, and it's the main reason starting early matters so much.",
+ "sections": [
+  {"h": "Growth on growth", "p": ["Put $1,000 somewhere that earns 8% a year. After one year you have $1,080. The next year you earn 8% on $1,080, not just on the original $1,000.", "Each year's gains start earning gains of their own."]},
+  {"h": "The rule of 72", "p": ["A handy shortcut: divide 72 by the yearly growth rate to estimate how many years it takes money to double.", "At 8% a year, money doubles in about 9 years (72 ÷ 8). At 4%, it takes about 18 years."]},
+  {"h": "Time beats timing", "p": ["Because compounding accelerates, years matter more than almost anything else. $1,000 growing at 8% becomes about $2,159 after 10 years, but about $10,063 after 30.", "The same math works against you with debt: credit-card interest compounds too."]}],
+ "figure": {"type": "growth", "labels": ["0% a year", "4% a year", "8% a year", "Years", "Start"], "caption": "The same $1,000 after 30 years at 0%, 4% and 8% a year."},
+ "example": {"h": "Real-world example", "p": "Ana invests $2,400 a year from age 25 to 35, then stops: $24,000 in total. Ben invests $2,400 a year from 35 to 65: $72,000 in total. At 7% a year, Ana ends up with roughly $250,000 at 65 and Ben with roughly $227,000, because Ana's money compounded for longer."},
+ "vocab": [["Compound interest", "Earning returns on both your original money and your past returns."], ["Principal", "The original amount you put in."], ["Rule of 72", "Divide 72 by the yearly rate to estimate the years needed to double."], ["Interest rate", "The percentage paid or charged on money over a year."]],
+ "takeaways": ["Compounding is growth on growth.", "At 8% a year, money doubles in about 9 years.", "Starting early beats investing more later."],
+ "quiz": [
+  {"q": "$100 grows 10% a year. How much is it worth after two years?", "a": ["$120", "$121", "$110"], "c": 1, "e": "Year one: $110. Year two: $110 × 1.10 = $121."},
+  {"q": "Using the rule of 72, how long does money take to double at 6% a year?", "a": ["About 6 years", "About 12 years", "About 72 years"], "c": 1, "e": "72 ÷ 6 = 12."},
+  {"q": "Why is credit-card debt so dangerous?", "a": ["Its interest compounds against you", "It has no interest", "It shrinks on its own over time"], "c": 0, "e": "Unpaid interest gets added to what you owe, and then charges interest of its own."}],
+ "check": {"q": "Lea can invest $1,000 today, or wait ten years and invest $1,500. Either way it earns 8% a year until 35 years from today. Which likely ends with more?", "a": ["Investing $1,000 today", "Waiting ten years to invest $1,500", "They end the same"], "c": 0, "e": "$1,000 for 35 years grows to about $14,800; $1,500 for 25 years grows to about $10,300. The extra decade of compounding wins."}},
+
+"dividends": {"title": "Dividends", "summary": "How companies share profits, and how to read a dividend.", "mins": 5, "level": 2,
+ "intro": "A dividend is cash a company pays its shareholders out of its profits. For many investors, dividends are a steady stream of income on top of any price gains.",
+ "sections": [
+  {"h": "How dividends work", "p": ["A company's board decides whether to pay a dividend and how much. Many US companies pay one every quarter.", "To receive it you must own the shares before the ex-dividend date. Buy on or after that date and the dividend goes to the seller."]},
+  {"h": "Yield and payout ratio", "p": ["Dividend yield is the yearly dividend divided by the share price. The payout ratio is the share of profits paid out.", "A company paying out more than it earns may not be able to keep paying, which is why a very high yield can be a warning sign rather than a bargain."]},
+  {"h": "Reinvesting", "p": ["Many brokers can reinvest dividends automatically to buy more shares.", "Those new shares pay dividends too, so reinvesting puts compounding to work."]}],
+ "figure": {"type": "returns", "labels": ["Buy price $100", "A year later $104", "Plus $3 of dividends", "Total return: 7%"], "caption": "Dividends add to whatever the share price does. Example numbers."},
+ "example": {"h": "Real-world example", "p": "Realty Income, a US real-estate company, pays its dividend every month. Procter & Gamble and Coca-Cola have each raised their dividends every year for more than 60 years. On the other hand, many banks cut their dividends sharply during the 2008 financial crisis."},
+ "vocab": [["Ex-dividend date", "The cutoff: you must own shares before this date to get the next dividend."], ["Payout ratio", "The percentage of profits a company pays out as dividends."], ["Dividend yield", "Yearly dividends divided by the share price."], ["Dividend reinvestment", "Automatically using dividends to buy more shares."]],
+ "takeaways": ["Dividends are cash paid out of profits.", "A very high yield can signal trouble.", "Reinvested dividends compound."],
+ "quiz": [
+  {"q": "What must you do to receive the next dividend?", "a": ["Own the shares before the ex-dividend date", "Buy on the payment date", "Email the company"], "c": 0, "e": "Only owners on record before the ex-dividend date receive it."},
+  {"q": "A company earns $2 per share and pays $1.60 in dividends. What's its payout ratio?", "a": ["80%", "60%", "160%"], "c": 0, "e": "$1.60 ÷ $2.00 = 0.8, or 80%."},
+  {"q": "Why can an unusually high dividend yield be a warning sign?", "a": ["The price may have dropped because investors fear trouble", "High yields are always safe", "It means the company is growing fast"], "c": 0, "e": "Yield rises when the price falls. A falling price can mean investors expect a dividend cut."}],
+ "check": {"q": "Two companies each yield 4%. One pays out 40% of its profits; the other pays out 120%. Which dividend looks more sustainable?", "a": ["The one paying out 40%", "The one paying out 120%", "They're equally safe"], "c": 0, "e": "Paying out more than it earns can't last unless profits rise or the company borrows."}},
+
+"diversification": {"title": "Diversification", "summary": "Spreading money out so one failure can't sink you.", "mins": 5, "level": 1,
+ "intro": "Diversification means spreading your money across many investments so that one bad outcome can't sink you. It's the closest thing investing has to a free lunch.",
+ "sections": [
+  {"h": "Don't put all your eggs in one basket", "p": ["Any single company can fail, even a famous one. If all your money is in one stock and it falls 80%, your savings fall 80%.", "Spread across 30 different companies, the same collapse costs you far less."]},
+  {"h": "Spread across different kinds of risk", "p": ["Owning ten technology companies isn't very diversified, because they often fall together.", "Real diversification mixes industries, countries and types of assets, such as stocks, bonds and cash, that don't all move the same way at the same time."]},
+  {"h": "Index funds make it easy", "p": ["An index fund buys every company in an index, such as the S&P 500, in a single purchase.", "That's why many experts suggest low-cost index funds as the core of a long-term portfolio."]}],
+ "figure": {"type": "pie", "labels": ["All in one company", "Spread across many", "If it fails, most of your money goes with it", "If one fails, the others can carry you"], "caption": "Spreading money out limits the damage any single failure can do."},
+ "example": {"h": "Real-world example", "p": "Enron was one of America's most admired companies until it collapsed in 2001. Many employees had most of their retirement savings in Enron shares and lost them along with their jobs. Investors who held Enron as one small part of a broad fund barely felt it."},
+ "vocab": [["Diversification", "Spreading money across many investments to reduce risk."], ["Portfolio", "All the investments you own."], ["Index fund", "A fund that buys every company in a market index."], ["Correlation", "How much two investments tend to move together."]],
+ "takeaways": ["One company's failure shouldn't be able to wreck you.", "Mix industries, countries and asset types.", "Index funds give broad diversification in one step."],
+ "quiz": [
+  {"q": "Which portfolio is most diversified?", "a": ["Five technology stocks", "An index fund of 500 companies plus some bonds", "One very popular stock"], "c": 1, "e": "Hundreds of companies plus a different asset type spreads risk the most."},
+  {"q": "Why doesn't owning ten similar companies give much diversification?", "a": ["They often rise and fall together", "Ten is too many", "Similar companies never fall"], "c": 0, "e": "Similar businesses face the same risks, so they tend to move together."},
+  {"q": "What's a simple way to own hundreds of companies at once?", "a": ["An index fund", "A savings account", "A single blue-chip stock"], "c": 0, "e": "One index fund share holds every company in its index."}],
+ "check": {"q": "Sam's whole practice account is in one cryptocurrency. What change would most reduce his risk?", "a": ["Buying more of the same coin", "Spreading money across several different kinds of assets", "Checking the price more often"], "c": 1, "e": "Diversifying across different assets limits how much any single one can hurt."}},
+
+"risk-management": {"title": "Risk management", "summary": "Deciding how much you could lose before you invest.", "mins": 6, "level": 2,
+ "intro": "Every investment can lose money. Managing risk means deciding in advance how much you can afford to lose, and setting things up so no single mistake can ruin you.",
+ "sections": [
+  {"h": "Know your risk tolerance", "p": ["Risk tolerance is how much ups and downs you can live with, both financially and emotionally. Someone who needs money next year can take less risk than someone investing for 30 years.", "If a 30% drop would make you panic and sell, you're probably taking too much risk."]},
+  {"h": "Size your positions", "p": ["Position sizing means limiting how much goes into any one investment. Many investors keep any single stock to a small slice of their portfolio.", "If one idea goes badly, it hurts, but it doesn't sink you."]},
+  {"h": "Have a plan before you need it", "p": ["Write down why you bought something and what would make you sell. Keep an emergency fund in cash so you're never forced to sell investments at a bad time.", "Avoid borrowing to invest: leverage magnifies losses as well as gains."]}],
+ "figure": {"type": "riskreturn", "labels": ["Risk: how much it can swing", "Potential return", "Cash", "Bonds", "Index funds", "Single stocks", "Crypto"], "caption": "Higher potential returns usually come with bigger swings. A general illustration."},
+ "example": {"h": "Real-world example", "p": "In 2022 the Nasdaq Composite fell about 33% and Bitcoin fell about 65%. Investors with a cash cushion and a long time horizon could wait; many who had borrowed money or needed their cash soon were forced to sell near the bottom."},
+ "vocab": [["Risk tolerance", "How much loss and volatility you can handle."], ["Position size", "How much of your money is in a single investment."], ["Leverage", "Using borrowed money to invest, which magnifies gains and losses."], ["Emergency fund", "Cash set aside for unexpected expenses."]],
+ "takeaways": ["Decide how much you could lose before you invest.", "Keep single positions small.", "Hold an emergency fund and avoid borrowing to invest."],
+ "quiz": [
+  {"q": "What does leverage do?", "a": ["Magnifies both gains and losses", "Removes risk", "Only magnifies gains"], "c": 0, "e": "Borrowed money makes every move bigger, in both directions."},
+  {"q": "Why keep an emergency fund?", "a": ["So you're not forced to sell investments at a bad time", "To earn high returns", "Because cash never loses value"], "c": 0, "e": "Cash on hand means a surprise bill doesn't force you to sell during a crash."},
+  {"q": "\"How big a drop could I live with?\" That question measures your…", "a": ["Risk tolerance", "Dividend yield", "Market value"], "c": 0, "e": "Risk tolerance is about how much loss you can handle."}],
+ "check": {"q": "With $10,000 in practice money, which plan follows good position sizing?", "a": ["$9,000 in one stock you like", "No more than about $1,000 to $2,000 in any single asset", "Borrowing $10,000 more to buy one stock"], "c": 1, "e": "Small positions mean one mistake can't sink the whole account."}},
+
+"long-term": {"title": "Long-term investing", "summary": "Letting time and compounding do the heavy lifting.", "mins": 5, "level": 2,
+ "intro": "Long-term investing means buying good investments and holding them for years, letting compounding work while ignoring most of the day-to-day noise.",
+ "sections": [
+  {"h": "Why time helps", "p": ["Over a single day, stock prices are close to a coin flip. Over decades, they've tended to follow the growth of company profits.", "Historically, US stocks have had plenty of down days but far more up decades."]},
+  {"h": "Dollar-cost averaging", "p": ["Investing a fixed amount on a regular schedule, such as $100 every month, is called dollar-cost averaging.", "You automatically buy more shares when prices are low and fewer when they're high, and you never need to guess the perfect moment."]},
+  {"h": "Staying invested", "p": ["Some of the market's best days have come right after its worst ones. People who sell in a panic often miss the rebound.", "A written plan, low fees and broad diversification make it easier to stay the course."]}],
+ "figure": {"type": "growth", "labels": ["0% a year", "4% a year", "8% a year", "Years", "Start"], "caption": "Patience lets compounding do its work."},
+ "example": {"h": "Real-world example", "p": "Someone who invested in an S&P 500 index fund at the market's peak in October 2007 saw it fall more than 50% by March 2009. If they held on and reinvested dividends, they were back to even by about 2012 and had more than tripled their money by the end of 2021."},
+ "vocab": [["Dollar-cost averaging", "Investing a fixed amount on a regular schedule, whatever the price."], ["Time horizon", "How long until you need the money."], ["Buy and hold", "Buying investments to keep for many years."], ["Expense ratio", "The yearly fee a fund charges, as a percentage of your money."]],
+ "takeaways": ["Short-term prices are noisy; long-term they tend to follow profits.", "Investing a fixed amount regularly removes the need to time the market.", "Panic selling often locks in losses."],
+ "quiz": [
+  {"q": "What is dollar-cost averaging?", "a": ["Investing a fixed amount on a regular schedule", "Buying only when prices fall", "Converting dollars into other currencies"], "c": 0, "e": "A fixed amount on a schedule buys more when prices are low and less when they're high."},
+  {"q": "Why can panic selling be costly?", "a": ["Some of the best days come right after the worst ones", "Selling is illegal during crashes", "Prices never recover"], "c": 0, "e": "Selling after a crash often means missing the rebound."},
+  {"q": "Why do fees matter so much for long-term investors?", "a": ["They compound against you over many years", "They don't matter", "They're only charged once"], "c": 0, "e": "A 1% yearly fee takes a growing bite every single year."}],
+ "check": {"q": "The market drops 20% two years into your 25-year plan. Nothing about your goals has changed. What does a long-term investor usually do?", "a": ["Sell everything to stop the pain", "Stick to the plan and keep investing regularly", "Borrow money to buy more"], "c": 1, "e": "A drop early in a long plan means buying at lower prices. Selling locks in the loss; borrowing adds new risk."}}
+}
