@@ -19,8 +19,10 @@
    PICTURE: the loaded stock's price chart, large, right under a modest title.
    COLOUR and TYPE: white, ink #101418, slate; one yellow slab on the price; green and red only for moves. Manrope 800 over 500.
    LAYOUT: figure-first: chart, finding, scores, stats; then picks, the AI desk, the greats. */
-/* EDIT HERE: colors. --yel is the yellow behind the price; the second value in light-dark() is dark mode. */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f4);--soft:light-dark(#566170,#9ba6b2);--line:light-dark(#e1e5ea,#29323c);--panel:light-dark(#f3f5f7,#171e25);--up:light-dark(#0a7a43,#45d18b);--dn:light-dark(#c3322a,#ff7a6e);--focus:light-dark(#1f5fe0,#8db2ff);--yel:#ffd84a;--r:14px;--f:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif}
+/* EDIT HERE: colors. The first line is light mode, the next two lines are dark mode. --yel is the yellow behind the price. */
+:root{color-scheme:light dark;--bg:#fff;--ink:#101418;--soft:#566170;--line:#e1e5ea;--panel:#f3f5f7;--up:#0a7a43;--dn:#c3322a;--focus:#1f5fe0;--tape:#101418;--yel:#ffd84a;--r:14px;--f:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101418;--ink:#eef1f4;--soft:#9ba6b2;--line:#29323c;--panel:#171e25;--up:#45d18b;--dn:#ff7a6e;--focus:#8db2ff;--tape:#1a2129}}
+:root[data-theme=dark]{--bg:#101418;--ink:#eef1f4;--soft:#9ba6b2;--line:#29323c;--panel:#171e25;--up:#45d18b;--dn:#ff7a6e;--focus:#8db2ff;--tape:#1a2129}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 var(--f);overflow-x:clip}
@@ -31,7 +33,7 @@ h1,h2,h3,h4{margin:0;font-weight:800;line-height:1.05;text-wrap:balance}h1,h2{fo
 body[data-ai=pending] .needs-ai{opacity:.45;pointer-events:none}body[data-ai=off] .needs-ai,body:not([data-ai=off]) .ai-off,body:not([data-ai=pending]) .ai-wait{display:none}
 .fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
 pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}@media(min-width:900px){html{scroll-padding-top:80px}}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:left;float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -50,7 +52,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}@med
 .sugg li{display:flex;gap:10px;align-items:baseline;padding:10px 12px;border-radius:10px;cursor:pointer}.sugg li[aria-selected=true]{background:var(--panel)}.sugg li span{color:var(--soft)}.sugg .none{cursor:default;color:var(--soft);font-size:13px}
 .links{display:flex;gap:2px;margin-left:auto}.links a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700}.links a:hover{background:var(--panel)}
 @media(max-width:899px){.links{margin:0 -12px;width:calc(100% + 24px)}}
-.tape{display:flex;align-items:center;background:light-dark(#101418,#1a2129);color:#eef1f4;font-size:13px;font-weight:600;overflow:hidden}
+.tape{display:flex;align-items:center;background:var(--tape);color:#eef1f4;font-size:13px;font-weight:600;overflow:hidden}
 .tape .lb{flex:none;position:relative;z-index:1;padding:10px 14px 10px max(5vw,16px);background:inherit;color:#9ba6b2}
 .tape-in,.tg,.tg span{flex:none}.tape-in{display:flex;white-space:nowrap;animation:tape 110s linear infinite}.tape:hover .tape-in{animation-play-state:paused}
 .tg{display:flex}.tg span{padding:10px 26px 10px 0;font-variant-numeric:tabular-nums}.tg b{font-weight:800}.tg em{font-style:normal}.tape .up{color:#45d18b}.tape .dn{color:#ff7a6e}
@@ -62,7 +64,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}@med
  <form class="search" id="sf" role="search" autocomplete="off"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="text" placeholder="Check a stock: AAPL, Tesla, Coca-Cola" aria-label="Search stocks" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list" enterkeyhint="search"><ul class="sugg" id="sugg" role="listbox" hidden></ul></form>
  <nav class="links scroll" aria-label="Sections"><a href="#check">Check</a><a href="#picks">Picks</a><a href="#ask">Ask AI</a><a href="#greats">Study the greats</a></nav>
 </header>
-<div class="tape"><span class="lb">Demo prices</span><div class="tape-in" id="tape"></div></div>
+<div class="tape"><span class="lb" id="tapeLbl">Demo prices</span><div class="tape-in" id="tape"></div></div>
 
 <main>
 <!-- ===== Check a stock ===== -->
@@ -95,16 +97,19 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}@med
 .wl .go{flex:1;display:grid;grid-template-columns:minmax(0,1fr) auto 7ch;gap:8px;align-items:center;min-height:48px;padding:0 4px;background:none;border:0;color:inherit;font:600 16px var(--f);text-align:left;cursor:pointer;font-variant-numeric:tabular-nums}.wl .go span{text-align:right}
 .wl .x{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:none;color:var(--soft);font-size:22px;cursor:pointer}
 .aiout{margin-top:14px}.aiout:empty{display:none}.aiout h4{margin:14px 0 4px}.aiout h4:first-child{margin-top:0}.aiout p{margin:6px 0}.aiout ul{margin:4px 0;padding-left:20px}.aiout li{margin:3px 0}
-.note{font-size:13px;color:var(--soft);margin:8px 0 0}
+.note{font-size:13px;color:var(--soft);margin:8px 0 0}#cN:empty{display:none}
+.dm{margin-left:6px;padding:0 6px;border-radius:999px;background:var(--panel);font-weight:700}
+.lv::before{content:"";display:inline-block;width:8px;height:8px;margin-right:6px;border-radius:50%;background:var(--up);vertical-align:1px}
 </style>
 <div class="wrap sheet">
  <div>
   <div class="shead">
-   <div><h1 id="sN">Apple</h1><p class="meta"><b id="sT">AAPL</b> · <span id="sS">Technology</span> · Demo data, not live quotes</p></div>
+   <div><h1 id="sN">Apple</h1><p class="meta"><b id="sT">AAPL</b> · <span id="sS">Technology</span> · <span id="sSrc">Demo data, not live quotes</span></p></div>
    <div class="px"><span class="slab" id="sP">$248.10</span><span class="chg" id="sC"></span></div>
   </div>
   <p class="desc" id="sD"></p>
   <div class="fig" id="cbox"><svg id="chart" role="img" aria-label="Price chart for the selected stock"></svg><div class="tip" id="tip"></div></div>
+  <p class="note" id="cN" aria-live="polite"></p>
   <div class="rbar"><div class="seg" id="rng" role="group" aria-label="Chart range"><button type="button" data-n="21">1M</button><button type="button" data-n="63">3M</button><button type="button" data-n="126">6M</button><button type="button" data-n="252">1Y</button></div><span class="chg" id="rC"></span></div>
   <p class="finding" id="fd"></p>
   <div class="fit"><h3>How it scores in each strategy</h3><p class="small" style="margin:4px 0 8px">Scores run from 0 to 100 against the rest of Bofao’s list. Tap a strategy to rank the picks by it.</p><div id="fit"></div></div>
@@ -145,7 +150,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}@med
  </div>
  <table class="ptab stack" id="pTab"><thead id="pH"></thead><tbody id="pT"></tbody></table>
  <button class="btn ghost" type="button" id="pM" style="margin-top:12px">Show all 10</button>
- <div class="row" style="margin-top:18px"><button class="btn needs-ai" type="button" id="pA">Explain these picks with AI</button><span class="small" style="max-width:60ch">Scores compare each stock only with the others in Bofao’s demo list. They’re a place to start researching, not a buy signal.</span></div>
+ <div class="row" style="margin-top:18px"><button class="btn needs-ai" type="button" id="pA">Explain these picks with AI</button><span class="small" style="max-width:60ch">Scores compare each stock only with the others in Bofao’s demo list. They’re a place to start researching, not a buy signal. <span id="pSrc"></span></span></div>
  <div class="aiout card" id="pO" aria-live="polite" style="max-width:880px"></div>
 </div>
 </section>
@@ -228,7 +233,7 @@ footer{padding:28px max(5vw,16px) 40px;border-top:1px solid var(--line);font-siz
 </div>
 </section>
 </main>
-<footer><div class="wrap"><p>Bofao is a test site for learning. Every price and company figure here is simulated demo data, not a live quote, and nothing on this page is financial advice. Investing carries risk, including losing money. Check live sources, and consider a licensed adviser, before you invest.</p><p>Investor facts checked December 2026.</p></div></footer>
+<footer><div class="wrap"><p>Bofao is a test site for learning. <span id="fSrc">Every price and company figure here is simulated demo data, not a live quote.</span> Nothing on this page is financial advice. Investing carries risk, including losing money. Check live sources, and consider a licensed adviser, before you invest.</p><p>Investor facts checked December 2026.</p></div></footer>
 
 <script>
 {
@@ -246,7 +251,8 @@ const move=c=>(c>=0?'▲':'▼')+nf(Math.abs(c*100),2)+'%';
 const slug=t=>t.toLowerCase().replace(/\./g,'-');
 
 /* ===== EDIT HERE: the stock list (demo numbers, not live quotes) =====
-   Columns: ticker, name, sector, what it does, price, P/E, expected profit growth %/yr,
+   On your own site with a FINNHUB_API_KEY, live prices and company figures replace these numbers.
+   Columns: ticker, name, sector, what it does, price, P/E, profit growth %/yr,
    sales growth %, net margin %, return on equity %, debt/equity, dividend yield %,
    beta (how jumpy it is next to the market), 1-year return %, market cap in $ billions.
    Use null for a number you don't have. */
@@ -390,10 +396,15 @@ const QZ=[
  {q:'What matters most to you?',o:[['Not losing money',{graham:2,marks:2}],['Steady growth for decades',{buffett:2,munger:1,bogle:1}],['Big upside, even if bumpy',{wood:2,druck:1}],['Understanding the big picture',{dalio:3}]]}
 ];
 
-/* ===== EDIT HERE: what Bofao AI is told (your own site also has rules in netlify/functions/ai.mjs) ===== */
+/* ===== EDIT HERE: where Bofao AI lives =====
+   On GitHub Pages, paste your Cloudflare Worker's address between the quotes,
+   like 'https://bofao-ai.yourname.workers.dev'. On Netlify, leave it empty. */
+const AI_URL='';
+
+/* ===== EDIT HERE: what Bofao AI is told (the helper on Netlify or Cloudflare has its own rules too) ===== */
 const RULES=`You are Bofao AI, the assistant inside Bofao, a website for learning about stocks.
 Always:
-- Treat every Bofao price and number as simulated demo data, not a live quote. If you mention one, call it a demo figure.
+- Each Bofao data snapshot says whether its numbers are live market data or simulated demo data. Call demo figures demo figures, and remember live prices can be delayed.
 - Teach, don't advise. Never tell the user to buy or sell, or how much to invest. Give the case for and against, the risks, and what to check with real, live data.
 - You may use general knowledge about the real company, but it has a cutoff date, so flag anything that may have changed.
 - Never invent quotes or claim to know what a famous investor thinks of a stock. Apply their publicly known principles instead.
@@ -420,13 +431,13 @@ function prep(x){if(!(x.b>0))x.b=1;if(x.r1==null)x.r1=0;x.h=hist(x);const n=x.h.
 function reset(){U=STOCKS.map(a=>mk(a,false)).concat(FUNDS.map(a=>mk(a,true)));U.forEach(prep);const m=byT('MCD');if(m)m.note='Its return on equity and debt-to-equity aren’t meaningful because years of buybacks pushed its shareholder equity below zero.'}
 
 /* ===== Scoring: each factor is ranked 0–1 against the other stocks, then weighted ===== */
-const F={val:x=>x.pe>0?1/x.pe:null,peg:x=>x.pe==null||x.g==null?null:x.pe>0&&x.g>0?-x.pe/x.g:-1e9,grw:x=>x.g,rgr:x=>x.rg,mar:x=>x.m,roe:x=>x.roe,debt:x=>x.de==null?null:-x.de,yld:x=>x.dy,stab:x=>-x.b,mom:x=>x.r1,contra:x=>-x.r1,cost:x=>x.er==null?null:-x.er,breadth:x=>x.nh};
+const F={val:x=>x.pe>0?1/x.pe:null,peg:x=>x.pe==null||x.g==null?null:x.pe>0&&x.g>0?-x.pe/x.g:-1e9,grw:x=>x.g,rgr:x=>x.rg,mar:x=>x.m,roe:x=>x.roe,debt:x=>x.de==null?null:-x.de,yld:x=>x.dy,stab:x=>x.b==null?null:-x.b,mom:x=>x.r1,contra:x=>x.r1==null?null:-x.r1,cost:x=>x.er==null?null:-x.er,breadth:x=>x.nh};
 function pr(L,f){const v=L.map(f).filter(z=>z!=null).sort((a,b)=>a-b);return x=>{const z=f(x);if(z==null||v.length<2)return .5;let lo=0,eq=0;for(const w of v){if(w<z)lo++;else if(w===z)eq++}return(lo+(eq-1)/2)/(v.length-1)}}
-function screen(id,rk='any'){const st=ST[id];let L=U.filter(x=>!!st.etf===x.e);if(!st.etf&&rk!=='any')L=L.filter(x=>x.b<=(rk==='low'?.9:1.3));const P={};for(const k in st.w)P[k]=pr(L,F[k]);return L.map(x=>{const parts=Object.entries(st.w).map(([k,w])=>({k,w,p:P[k](x)}));return{x,parts,score:Math.round(parts.reduce((a,q)=>a+q.w*q.p,0)*100)}}).sort((a,b)=>b.score-a.score||a.x.t.localeCompare(b.x.t))}
+function screen(id,rk='any',inc){const st=ST[id];let L=U.filter(x=>!!st.etf===x.e&&(!x.extra||x===inc));if(!st.etf&&rk!=='any')L=L.filter(x=>x.b!=null&&x.b<=(rk==='low'?.9:1.3));const P={};for(const k in st.w)P[k]=pr(L,F[k]);return L.map(x=>{const parts=Object.entries(st.w).map(([k,w])=>({k,w,p:P[k](x)}));return{x,parts,score:Math.round(parts.reduce((a,q)=>a+q.w*q.p,0)*100)}}).sort((a,b)=>b.score-a.score||a.x.t.localeCompare(b.x.t))}
 const WHY={
  val:[x=>`cheaper than most (P/E ${nf(x.pe)})`,x=>`pricier than most (P/E ${nf(x.pe)})`],
  peg:[x=>`growth looks fairly priced (PEG ${nf(x.pe/x.g)})`,x=>x.g>0&&x.pe>0?`expensive for its growth (PEG ${nf(x.pe/x.g)})`:'no profit growth expected'],
- grw:[x=>`profits expected to grow ${nf(x.g)}% a year`,x=>`slow expected profit growth (${nf(x.g)}%)`],
+ grw:[x=>`profits growing ${nf(x.g)}% a year`,x=>`slow profit growth (${nf(x.g)}%)`],
  rgr:[x=>x.rg>0?`sales up ${nf(x.rg)}%`:`sales growth of ${sgn(x.rg)}%`,x=>`weak sales growth (${sgn(x.rg)}%)`],
  mar:[x=>`high profit margin (${nf(x.m)}%)`,x=>`thin profit margin (${nf(x.m)}%)`],
  roe:[x=>`high return on equity (${nf(x.roe)}%)`,x=>`low return on equity (${nf(x.roe)}%)`],
@@ -441,10 +452,11 @@ const WHY={
 const goods=q=>q.parts.filter(p=>p.p>=.6).sort((a,b)=>b.w*b.p-a.w*a.p).slice(0,2).map(p=>WHY[p.k][0](q.x));
 const bad=q=>{const p=q.parts.filter(p=>p.p<=.35).sort((a,b)=>a.p-b.p||b.w-a.w)[0];return p?WHY[p.k][1](q.x):''};
 const fitL=s=>s>=75?'Strong fit':s>=55?'Good fit':s>=40?'Mixed fit':'Weak fit';
-function scoresFor(x){return Object.keys(ST).filter(id=>!!ST[id].etf===x.e).map(id=>{const r=screen(id),i=r.findIndex(q=>q.x===x);return{id,q:r[i],rank:i+1,of:r.length}})}
+function scoresFor(x){return Object.keys(ST).filter(id=>!!ST[id].etf===x.e).map(id=>{const r=screen(id,'any',x),i=r.findIndex(q=>q.x===x);return{id,q:r[i],rank:i+1,of:r.length}}).filter(o=>o.q)}
 
 /* ===== State ===== */
 let cur=null,range=252,strat='buffett',risk='any',inv='buffett',gfil='all',CH=null,AI=null,aiState='pending',chatAC=null,quietHash=false;
+const LIVE={on:false,hist:false,metrics:'',fail:0,pending:''}; // live market data, switched on by startLive()
 let WL=store.get('bofao.watch',null);if(!Array.isArray(WL))WL=['SPY','NVDA','KO','BRK.B'];
 
 /* ===== Chart ===== */
@@ -454,7 +466,10 @@ const tick=t=>'$'+(t>=1000?Math.round(t).toLocaleString('en-US'):String(+t.toFix
 const RN={21:'1 month',63:'3 months',126:'6 months',252:'1 year'};
 function draw(){
  if(!cur)return;const W=box.clientWidth,H=box.clientHeight;if(!W||!H)return;
- const sm=W<520,v=cur.h.slice(-range-1),d=DAYS.slice(-range-1),n=v.length;
+ if(LIVE.on&&!cur.hreal){if(LIVE.hist&&!cur.hload&&!cur.herr)fetchHist(cur);return drawRange(W,H)}
+ if(!cur.h||cur.h.length<2)return drawRange(W,H);
+ $('#rng').hidden=false;$('#cN').textContent=cur.hreal?'Daily closing prices from Twelve Data.':'';
+ const sm=W<520,v=cur.h.slice(-range-1),d=(cur.hd||DAYS).slice(-v.length),n=v.length;
  let lo=Math.min(...v),hi=Math.max(...v);const pd=(hi-lo)*.08||1;lo-=pd;hi+=pd;
  const L=4,R=sm?52:66,T=14,B=28,X=i=>L+i*(W-L-R)/(n-1),Y=p=>T+(hi-p)/(hi-lo)*(H-T-B);
  const up=v[n-1]>=v[0],col=up?'var(--up)':'var(--dn)';
@@ -468,24 +483,43 @@ function draw(){
  CH={X,Y,v,d,n,L,R,W};
  const ch=(v[n-1]/v[0]-1)*100,rc=$('#rC');rc.textContent=`${sgn(ch)}% over ${RN[range]}`;rc.className='chg '+(up?'up':'dn');
 }
+function drawRange(W,H){ // live mode without a price history: show the real 52-week and day ranges instead of a made-up chart
+ CH=null;tip.style.opacity=0;$('#rng').hidden=true;const x=cur,pad=W<520?16:28,rows=[];
+ if(x.lo!=null&&x.hi!=null&&(x.mlive||x.rlive))rows.push(['52-week range',x.lo,x.hi]);
+ if(x.live&&x.dl!=null&&x.dh!=null&&x.dh>0)rows.push(['Today’s range',x.dl,x.dh]);
+ const gap=Math.min(120,(H-40)/Math.max(rows.length,1)),top=Math.max(48,(H-(rows.length-1)*gap)/2);let s='';
+ rows.forEach(([lab,lo,hi],i)=>{const y=Math.round(top+i*gap),span=(hi-lo)||1,px=(pad+Math.max(0,Math.min(1,(x.p-lo)/span))*(W-pad*2)).toFixed(1);
+  s+=`<text x="${pad}" y="${y-20}" font-size="13" font-weight="700" fill="var(--ink)">${esc(lab)}</text><line x1="${pad}" x2="${W-pad}" y1="${y}" y2="${y}" stroke="var(--line)" stroke-width="10" stroke-linecap="round"/><line x1="${pad}" x2="${px}" y1="${y}" y2="${y}" style="stroke:var(--ink)" stroke-width="10" stroke-linecap="round" opacity=".18"/><circle cx="${px}" cy="${y}" r="9" style="fill:var(--ink)"/><text x="${pad}" y="${y+30}" font-size="13" fill="var(--soft)">${money(lo)}</text><text x="${W-pad}" y="${y+30}" font-size="13" fill="var(--soft)" text-anchor="end">${money(hi)}</text>`});
+ if(!rows.length)s=`<text x="${W/2}" y="${H/2}" font-size="16" fill="var(--soft)" text-anchor="middle">${LIVE.on?'Waiting for live prices…':'No price history for this one.'}</text>`;
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=s;
+ $('#cN').textContent=!LIVE.on?'':x.hload?'Loading the price chart…':!LIVE.hist?'These are the real price ranges. Add a Twelve Data key in Netlify to see the full price chart.':x.herr==='rate_limited'?'The chart service is busy. Try again in a minute.':x.herr?'No chart history for this one yet, so here are its price ranges.':'';
+ const rc=$('#rC'),ok=x.r1!=null&&(x.mlive||x.rlive);rc.textContent=ok?`${sgn(x.r1)}% over 1 year`:'';rc.className='chg '+((x.r1||0)>=0?'up':'dn');
+}
 svg.addEventListener('pointermove',e=>{if(!CH)return;const r=svg.getBoundingClientRect();let i=Math.round((e.clientX-r.left-CH.L)/((CH.W-CH.L-CH.R)/(CH.n-1)));i=Math.max(0,Math.min(CH.n-1,i));const x=CH.X(i),y=CH.Y(CH.v[i]),hv=svg.querySelector('#hv'),hl=svg.querySelector('#hl'),hc=svg.querySelector('#hc');if(!hv)return;hv.style.display='';hl.setAttribute('x1',x);hl.setAttribute('x2',x);hc.setAttribute('cx',x);hc.setAttribute('cy',y);tip.textContent=`${money(CH.v[i])} · ${CH.d[i].toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}`;tip.style.left=Math.max(80,Math.min(CH.W-80,x))+'px';tip.style.top=y+'px';tip.style.opacity=1});
 svg.addEventListener('pointerleave',()=>{const hv=svg.querySelector('#hv');if(hv)hv.style.display='none';tip.style.opacity=0});
 const ro=new ResizeObserver(()=>draw());ro.observe(box);
 
 /* ===== Check a stock ===== */
 function load(x){
- if(!x)return;cur=x;
- $('#sN').textContent=x.n;$('#sT').textContent=x.t;$('#sS').textContent=x.s;$('#sP').textContent=money(x.p);
- const c=$('#sC');c.textContent=`${move(x.c1)} today`;c.className='chg '+(x.c1>=0?'up':'dn');
- $('#sD').textContent=x.d+(x.note?' '+x.note:'');
+ if(!x)return;cur=x;if(x.herr==='rate_limited')x.herr='';
+ paintHead();$('#sD').textContent=x.d+(x.note?' '+x.note:'');
  draw();renderFit();renderFinding();renderStats();renderWatchBtn();
  $('#aB').textContent=`Analyze ${x.t} with AI`;$('#aO').textContent='';
- const s=$('#cS');if(s)s.value=x.t;
+ const s=$('#cS');if(s){if([...s.options].some(o=>o.value===x.t))s.value=x.t;else renderInv()}
 }
+function paintHead(){const x=cur;$('#sN').textContent=x.n;$('#sT').textContent=x.t;$('#sS').textContent=x.s;$('#sP').textContent=money(x.p);const c=$('#sC');c.textContent=`${move(x.c1)} today`;c.className='chg '+(x.c1>=0?'up':'dn');const s=srcLine(x),el=$('#sSrc');el.textContent=s[0];el.className=s[1]?'lv':''}
+function srcLine(x){if(!LIVE.on)return['Demo data, not live quotes',0];if(!x.live)return['Waiting for the live price…',0];const age=Date.now()-x.qt,when=new Date(x.qt).toLocaleString([],age>18*36e5?{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}:{hour:'numeric',minute:'2-digit'});return age<20*6e4?[`Live price · ${when}`,1]:[`Market closed · last price ${when}`,0]}
 function renderFit(){const sc=scoresFor(cur);$('#fit').innerHTML=sc.map(o=>`<button type="button" data-s="${o.id}" aria-pressed="${o.id===strat}"><span>${esc(ST[o.id].n)}</span><span class="tr"><i style="width:${o.q.score}%"></i></span><b>${o.q.score}</b></button>`).join('')+(cur.e?'<p class="note">Funds are scored only on “Own the whole market”, because the other screens judge single companies.</p>':'')}
 function renderFinding(){const sc=scoresFor(cur),o=sc.find(o=>o.id===strat)||sc.slice().sort((a,b)=>b.q.score-a.q.score)[0];if(!o){$('#fd').textContent='';return}const g=goods(o.q),b=bad(o.q);$('#fd').textContent=`${cur.t} scores ${o.q.score} out of 100 on ${ST[o.id].n}, ranking ${o.rank} of ${o.of} ${cur.e?'funds':'stocks'}.`+(g.length?` Strengths: ${g.join(' and ')}.`:'')+(b?` Watch: ${b}.`:'')}
-function renderStats(){const x=cur,rg=money(x.lo)+' – '+money(x.hi);const rows=x.e?[['Fund size',capf(x.cap)],['Yearly fee',pct(x.er,2)],['Companies held',(x.nh||0).toLocaleString('en-US')],['P/E of holdings',nf(x.pe)],['Dividend yield',pct(x.dy)],['Beta',nf(x.b,2)],['1-year return',sgn(x.r1)+'%'],['52-week range',rg]]:[['Market cap',capf(x.cap)],['P/E',nf(x.pe)],['Expected profit growth',x.g==null?'—':nf(x.g)+'% a year'],['Sales growth',x.rg==null?'—':sgn(x.rg)+'%'],['Net margin',pct(x.m)],['Return on equity',x.roe==null?'n/m':pct(x.roe)],['Debt to equity',x.de==null?'n/m':nf(x.de,2)],['Dividend yield',pct(x.dy)],['Beta',nf(x.b,2)],['1-year return',sgn(x.r1)+'%'],['52-week range',rg]];$('#st').innerHTML=rows.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${String(v).split(' – ').map(p=>`<span>${esc(p)}</span>`).join(' – ')}</dd></div>`).join('')}
-function renderTape(){const g=U.map(x=>`<span><b>${esc(x.t)}</b> ${money(x.p)} <em class="${x.c1>=0?'up':'dn'}">${move(x.c1)}</em></span>`).join('');$('#tape').innerHTML=`<div class="tg">${g}</div><div class="tg" aria-hidden="true">${g}</div>`}
+function renderStats(){
+ // In live mode, any number that isn't live gets a small "demo" tag so nobody mistakes it for real data.
+ const x=cur,L=LIVE.on,m=!!x.mlive,rl=m||!!x.rlive,tag=ok=>L&&!ok?'<span class="dm">demo</span>':'',na=L?'—':'n/m';
+ const rg=x.lo!=null&&x.hi!=null?money(x.lo)+' – '+money(x.hi):'—',r1=x.r1==null?'—':sgn(x.r1)+'%';
+ const rows=x.e?[['Fund size',capf(x.cap),0],['Yearly fee',pct(x.er,2),1],['Companies held',x.nh?x.nh.toLocaleString('en-US'):'—',1],['P/E of holdings',nf(x.pe),m],['Dividend yield',pct(x.dy),m],['Beta',nf(x.b,2),m],['1-year return',r1,rl],['52-week range',rg,rl]]
+ :[['Market cap',capf(x.cap),m],['P/E',nf(x.pe),m],['Profit growth',x.g==null?'—':nf(x.g)+'% a year',m],['Sales growth',x.rg==null?'—':sgn(x.rg)+'%',m],['Net margin',pct(x.m),m],['Return on equity',x.roe==null?na:pct(x.roe),m],['Debt to equity',x.de==null?na:nf(x.de,2),m],['Dividend yield',pct(x.dy),m],['Beta',nf(x.b,2),m],['1-year return',r1,rl],['52-week range',rg,rl]];
+ $('#st').innerHTML=rows.map(([k,v,ok])=>`<div><dt>${esc(k)}${tag(ok)}</dt><dd>${String(v).split(' – ').map(p=>`<span>${esc(p)}</span>`).join(' – ')}</dd></div>`).join('');
+}
+function renderTape(){const g=U.filter(x=>!x.extra).map(x=>`<span><b>${esc(x.t)}</b> ${money(x.p)} <em class="${x.c1>=0?'up':'dn'}">${move(x.c1)}</em></span>`).join('');$('#tape').innerHTML=`<div class="tg">${g}</div><div class="tg" aria-hidden="true">${g}</div>`}
 function renderWatch(){const L=WL.map(byT).filter(Boolean);$('#wl').innerHTML=L.length?L.map(x=>`<li><button class="go" type="button" data-t="${esc(x.t)}"><b>${esc(x.t)}</b><span>${money(x.p)}</span><span class="${x.c1>=0?'up':'dn'}">${move(x.c1)}</span></button><button class="x" type="button" data-x="${esc(x.t)}" aria-label="Remove ${esc(x.t)} from watchlist">×</button></li>`).join(''):'<li class="small" style="padding:12px 0">Nothing saved yet. Load a stock and press Save.</li>';renderWatchBtn()}
 function renderWatchBtn(){if(!cur)return;const on=WL.includes(cur.t),b=$('#wB');b.textContent=on?'Saved ✓':'Save '+cur.t;b.title=on?'Click to remove it from your watchlist':'';b.setAttribute('aria-pressed',String(on))}
 
@@ -531,7 +565,7 @@ function quizRes(){
 }
 
 /* ===== Bofao AI: Claude when this page is opened inside Claude, or your own /api/ai helper on Netlify ===== */
-const API='/api/ai';
+const API=(u=>u?(/^https?:\/\//.test(u)?u:'https://'+u):'/api/ai')(AI_URL.trim().replace(/\/+$/,''));
 const setAI=s=>{aiState=s;document.body.dataset.ai=s};
 function fromClaude(){return new Promise(res=>{let n=0;(function t(){const c=window.claude;if(c&&typeof c.use==='function'){Promise.resolve().then(()=>c.use('sample')).then(s=>res(s?(msgs,o)=>s(msgs.map((m,i)=>i?m:{role:m.role,content:RULES+'\n\n'+m.content}),o).then(r=>r&&r.text||''):null),()=>res(null))}else if(++n>25)res(null);else setTimeout(t,200)})()})}
 function fromServer(){if(!/^https?:$/.test(location.protocol))return Promise.resolve(null);return fetch(API).then(r=>r.ok?r.json():null).then(j=>j&&j.ok?(msgs,o={})=>fetch(API,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({messages:msgs}),signal:o.signal}).then(async r=>{const j=await r.json().catch(()=>({}));if(!r.ok){const e=new Error(j.error||(r.status===429?'Too many questions at once.':'Server error '+r.status));e.code=j.code||(r.status===429?'rate_limited':'server');throw e}const t=j.text||'';if(o.onText)o.onText({text:t});return t}):null).catch(()=>null)}
@@ -541,7 +575,8 @@ function md(el,text){el.textContent='';let ul=null;for(const raw of String(text)
 const nt=s=>{const p=document.createElement('p');p.className='note';p.textContent=s;return p};
 function oops(e,out,last){md(out,last||'');const c=e&&e.code;if(c==='not_granted'){setAI('off');out.append(nt('Bofao AI isn’t allowed here, so the AI buttons are hidden.'))}else if(c==='rate_limited')out.append(nt('Bofao AI is busy. Wait a minute, then try again.'));else if(e&&(e.name==='AbortError'||c==='aborted'))out.append(nt('Stopped.'));else out.append(nt('Bofao AI ran into a problem'+(e&&e.message?': '+e.message:'.')))}
 async function ask(out,prompt,btn){if(!AI||aiState!=='ready')return;out.textContent='Thinking…';if(btn)btn.disabled=true;let last='',raf=0;try{const t=await AI([{role:'user',content:prompt}],{onText:({text})=>{last=text;if(!raf)raf=requestAnimationFrame(()=>{raf=0;md(out,last)})}});cancelAnimationFrame(raf);md(out,t||last||'No answer came back. Try again.')}catch(e){cancelAnimationFrame(raf);oops(e,out,last)}finally{if(btn)btn.disabled=false}}
-function brief(x){const o={ticker:x.t,name:x.n,type:x.e?'index fund (ETF)':'stock',sector:x.s,about:x.d,demo_price_usd:x.p,demo_change_today_pct:+(x.c1*100).toFixed(2),demo_1yr_return_pct:x.r1,pe:x.pe,beta:x.b,dividend_yield_pct:x.dy};if(x.e)Object.assign(o,{fund_size_billion_usd:x.cap,yearly_fee_pct:x.er,companies_held:x.nh});else Object.assign(o,{market_cap_billion_usd:x.cap,expected_profit_growth_pct:x.g,sales_growth_pct:x.rg,net_margin_pct:x.m,return_on_equity_pct:x.roe,debt_to_equity:x.de});o.bofao_scores=Object.fromEntries(scoresFor(x).map(s=>[ST[s.id].n,s.q.score]));o.note='All figures are simulated demo values, not live data.';return o}
+function brief(x){const o={ticker:x.t,name:x.n,type:x.e?'index fund (ETF)':'stock',sector:x.s,about:x.d,price_usd:x.p,change_today_pct:+(x.c1*100).toFixed(2),one_year_return_pct:x.r1,pe:x.pe,beta:x.b,dividend_yield_pct:x.dy};if(x.e)Object.assign(o,{fund_size_billion_usd:x.cap,yearly_fee_pct:x.er,companies_held:x.nh});else Object.assign(o,{market_cap_billion_usd:x.cap,profit_growth_pct_per_year:x.g,sales_growth_pct:x.rg,net_margin_pct:x.m,return_on_equity_pct:x.roe,debt_to_equity:x.de});o.bofao_scores=Object.fromEntries(scoresFor(x).map(s=>[ST[s.id].n,s.q.score]));
+ o.data=x.live?`LIVE market data: price from Finnhub as of ${new Date(x.qt).toLocaleString('en-US')} (can be delayed). `+(x.mlive?'Company figures are live from Finnhub.':'Company figures are simulated demo values.'):'DEMO data: every figure is simulated, not live.';return o}
 const anaP=x=>{const st=ST[strat];return`Analyze ${x.n} (${x.t}) for a Bofao user whose chosen strategy is "${st.n}" (${st.b}) and whose risk setting is "${risk}".\nBofao demo data: ${JSON.stringify(brief(x))}\n\nWrite exactly these sections:\n## Quick take\n## Why it scores this way\n## Bull case\n## Bear case\n## Check before you decide\n(three bullets: things to look up with live data)`};
 function ctxFor(text){
  const norm=s=>s.toLowerCase().replace(/[’']/g,''),lo=norm(text),UP=text.toUpperCase();
@@ -568,13 +603,16 @@ function askAbout(s){go('ask');const t=`Tell me about ${s}: what it does, how it
 /* ===== Search ===== */
 const q=$('#q'),sg=$('#sugg');let sList=[],sIdx=-1;
 function findS(s){s=s.trim().toLowerCase();if(!s)return[];return U.filter(x=>x.t.toLowerCase().startsWith(s)||x.n.toLowerCase().includes(s)).sort((a,b)=>(b.t.toLowerCase()===s)-(a.t.toLowerCase()===s)||(b.t.toLowerCase().startsWith(s))-(a.t.toLowerCase().startsWith(s))||a.t.localeCompare(b.t)).slice(0,7)}
-function paintS(){const v=q.value.trim();if(!v){sg.hidden=true;q.setAttribute('aria-expanded','false');return}sg.hidden=false;q.setAttribute('aria-expanded','true');sg.innerHTML=sList.length?sList.map((x,i)=>`<li role="option" id="op${i}" aria-selected="${i===sIdx}" data-t="${esc(x.t)}"><b>${esc(x.t)}</b><span>${esc(x.n)}</span></li>`).join(''):`<li class="none">Not in Bofao’s demo list. Press Enter to ask Bofao AI about “${esc(v)}”.</li>`;if(sIdx>=0)q.setAttribute('aria-activedescendant','op'+sIdx);else q.removeAttribute('aria-activedescendant')}
-function pickS(x){if(!x)return;q.value='';sList=[];sg.hidden=true;q.setAttribute('aria-expanded','false');q.blur();go('stock-'+slug(x.t))}
-q.addEventListener('input',()=>{sList=findS(q.value);sIdx=sList.length?0:-1;paintS()});
+function paintS(){const v=q.value.trim();if(!v){sg.hidden=true;q.setAttribute('aria-expanded','false');return}sg.hidden=false;q.setAttribute('aria-expanded','true');sg.innerHTML=sList.length?sList.map((x,i)=>`<li role="option" id="op${i}" aria-selected="${i===sIdx}" data-t="${esc(x.t)}"><b>${esc(x.t)}</b><span>${esc(x.n)}</span></li>`).join(''):LIVE.on?`<li class="none">Searching for “${esc(v)}”… Press Enter to look it up.</li>`:`<li class="none">Not in Bofao’s demo list. Press Enter to ask Bofao AI about “${esc(v)}”.</li>`;if(sIdx>=0)q.setAttribute('aria-activedescendant','op'+sIdx);else q.removeAttribute('aria-activedescendant')}
+function pickS(x){if(!x)return;q.value='';sList=[];sg.hidden=true;q.setAttribute('aria-expanded','false');q.blur();if(x.remote&&!byT(x.t))addRemote(x.t,false,x.type).then(y=>{if(y)go('stock-'+slug(y.t))});else go('stock-'+slug(x.t))}
+function flash(msg){sg.hidden=false;sg.innerHTML=`<li class="none">${esc(msg)}</li>`;setTimeout(()=>{if(!q.value.trim())sg.hidden=true},3500)}
+let sTimer=0,sReq=0;
+async function remoteSearch(v){const id=++sReq;try{const j=await mget({type:'search',q:v});if(id!==sReq||q.value.trim()!==v)return;const more=(j.results||[]).filter(r=>!byT(r.symbol)&&!sList.some(s=>s.t===r.symbol)).map(r=>({t:r.symbol,n:r.name,type:r.type,remote:true}));sList=sList.concat(more).slice(0,8);if(sIdx<0&&sList.length)sIdx=0;paintS()}catch(e){if(id===sReq&&!sList.length&&q.value.trim()===v){sg.innerHTML=`<li class="none">${esc(e.message)}</li>`}}}
+q.addEventListener('input',()=>{sList=findS(q.value);sIdx=sList.length?0:-1;paintS();clearTimeout(sTimer);const v=q.value.trim();if(LIVE.on&&v)sTimer=setTimeout(()=>remoteSearch(v),300)});
 q.addEventListener('keydown',e=>{if(e.key==='ArrowDown'&&sList.length){sIdx=(sIdx+1)%sList.length;paintS();e.preventDefault()}else if(e.key==='ArrowUp'&&sList.length){sIdx=(sIdx-1+sList.length)%sList.length;paintS();e.preventDefault()}else if(e.key==='Escape'){sg.hidden=true;q.setAttribute('aria-expanded','false')}});
 q.addEventListener('blur',()=>setTimeout(()=>{sg.hidden=true;q.setAttribute('aria-expanded','false')},150));
-sg.addEventListener('pointerdown',e=>{const li=e.target.closest('li[data-t]');if(li){e.preventDefault();pickS(byT(li.dataset.t))}});
-$('#sf').addEventListener('submit',e=>{e.preventDefault();const v=q.value.trim();if(!v)return;const x=sList[sIdx]||findS(v)[0];if(x)pickS(x);else{q.value='';sg.hidden=true;askAbout(v)}});
+sg.addEventListener('pointerdown',e=>{const li=e.target.closest('li[data-t]');if(li){e.preventDefault();pickS(sList.find(s=>s.t===li.dataset.t)||byT(li.dataset.t))}});
+$('#sf').addEventListener('submit',e=>{e.preventDefault();const v=q.value.trim();if(!v)return;const x=sList[sIdx]||findS(v)[0];if(x)pickS(x);else if(LIVE.on&&/^[A-Za-z]{1,5}(\.[A-Za-z])?$/.test(v))pickS({t:v.toUpperCase(),remote:true});else{q.value='';sg.hidden=true;askAbout(v)}});
 
 /* ===== Links you can bookmark: #stock-aapl, #picks-lynch, #greats-buffett ===== */
 function hashQuiet(h){if(location.hash!=='#'+h){quietHash=true;location.hash=h}}
@@ -582,8 +620,8 @@ function go(h){if(location.hash==='#'+h)route(true);else location.hash=h}
 function route(scroll){
  let h='';try{h=decodeURIComponent(location.hash.slice(1)).toLowerCase()}catch(e){}
  let sec='';
- if(h.startsWith('stock-')){const x=U.find(x=>slug(x.t)===h.slice(6));if(x){load(x);sec='check'}}
- else if(h.startsWith('picks-')){const id=h.slice(6);if(Object.hasOwn(ST,id)){setStrat(id,true);sec='picks'}}
+ if(h.startsWith('stock-')){const x=U.find(x=>slug(x.t)===h.slice(6));if(x){load(x);sec='check'}else{const T=h.slice(6).toUpperCase().replace(/-/g,'.');if(LIVE.on)addRemote(T).then(y=>{if(y){load(y);if(scroll)document.getElementById('check').scrollIntoView()}});else LIVE.pending=T}}
+ else if(h.startsWith('picks-')){const id=h.slice(6);if(Object.prototype.hasOwnProperty.call(ST,id)){setStrat(id,true);sec='picks'}}
  else if(h.startsWith('greats-')){const id=h.slice(7);if(INV.some(i=>i.id===id)){selInv(id,true);sec='greats'}}
  else if(['check','picks','ask','greats','own'].includes(h))sec=h;
  if(scroll&&sec)document.getElementById(sec).scrollIntoView();
@@ -627,10 +665,67 @@ $('#qz').addEventListener('change',quizRes);
 $('#qr').addEventListener('click',e=>{const g=e.target.closest('[data-g]');if(g){go('greats-'+g.dataset.g);return}const r=e.target.closest('[data-run]');if(r)go('picks-'+r.dataset.run)});
 $('#sg2').addEventListener('click',e=>{const b=e.target.closest('button');if(b)send(b.textContent)});
 $('#cf').addEventListener('submit',e=>{e.preventDefault();const v=$('#msg').value;$('#msg').value='';send(v)});
-$('#msg').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('#cf').requestSubmit()}});
+$('#msg').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();const f=$('#cf');if(f.requestSubmit)f.requestSubmit();else $('#sendB').click()}});
 $('#stopB').addEventListener('click',()=>{if(chatAC)chatAC.abort()});
 $('#cG').addEventListener('click',()=>{$('#cM').textContent=applyCSV($('#csv').value)});
 $('#cR').addEventListener('click',()=>{reset();refresh();$('#cM').textContent='Back to Bofao’s demo data.'});
+
+/* ===== Live market data: only on your own site, once FINNHUB_API_KEY is set in Netlify (see the README) ===== */
+const MKT='/api/market';
+async function mget(params){const r=await fetch(MKT+(params?'?'+new URLSearchParams(params):''));const j=await r.json().catch(()=>({}));if(!r.ok){const e=new Error(j.error||`The price service had a problem (${r.status}).`);e.code=j.code||(r.status===429?'rate_limited':'error');throw e}return j}
+const dayOf=t=>{const d=new Date(t);d.setHours(12,0,0,0);return d};
+function applyQuote(x,q){
+ x.p=q.price;x.c1=q.changePct!=null?q.changePct/100:(q.prevClose?q.price/q.prevClose-1:0);x.dl=q.low;x.dh=q.high;x.qt=q.time?q.time*1000:Date.now();x.live=true;
+ if(x.hreal&&x.h.length){const d=dayOf(x.qt),last=x.hd[x.hd.length-1];if(+d===+last)x.h[x.h.length-1]=x.p;else if(d>last){x.h.push(x.p);x.hd.push(d)}}
+}
+function applyMetrics(x,m){const f={pe:'pe',growth:'g',salesGrowth:'rg',margin:'m',roe:'roe',debtEquity:'de',yield:'dy',beta:'b',return1y:'r1'};for(const k in f)x[f[k]]=m[k]==null?null:+(+m[k]).toFixed(2);x.cap=m.cap==null?null:m.cap/1000;if(m.hi52!=null&&m.lo52!=null){x.hi=m.hi52;x.lo=m.lo52}x.mlive=true}
+async function startLive(){
+ if(!/^https?:$/.test(location.protocol))return;
+ let s=null;try{s=await mget()}catch(e){}
+ if(!s||!s.ok){LIVE.pending='';return}
+ LIVE.on=true;LIVE.hist=!!s.history;paintSources();
+ await refreshQuotes();
+ for(const t of WL)if(!byT(t))await addRemote(t,true);
+ const p=LIVE.pending;LIVE.pending='';const y=p?(byT(p)||await addRemote(p,true)):null;
+ load(y||cur);if(y)document.getElementById('check').scrollIntoView();
+ renderWatch();loadMetrics();
+ setInterval(()=>{if(document.visibilityState==='visible')refreshQuotes()},60000);
+}
+async function refreshQuotes(){
+ const core=U.filter(x=>!x.extra).map(x=>x.t),extra=U.filter(x=>x.extra).map(x=>x.t);
+ try{const res=await Promise.all([mget({type:'quotes',symbols:core.join(',')}),...(extra.length?[mget({type:'quotes',symbols:extra.join(',')})]:[])]);
+  for(const j of res)for(const[t,qq]of Object.entries(j.quotes||{})){const x=byT(t);if(x&&qq)applyQuote(x,qq)}LIVE.fail=0}
+ catch(e){LIVE.fail++}
+ renderTape();renderWatch();if(cur){paintHead();draw()}paintSources();
+}
+async function loadMetrics(){
+ LIVE.metrics='loading';paintSources();
+ try{const j=await mget({type:'metrics',symbols:U.filter(x=>!x.extra&&!x.e).map(x=>x.t).join(',')});let n=0;for(const[t,m]of Object.entries(j.metrics||{})){const x=byT(t);if(x&&m){applyMetrics(x,m);n++}}LIVE.metrics=n?'ok':'failed'}
+ catch(e){LIVE.metrics='failed'}
+ paintSources();renderPicks();if(cur){renderFit();renderFinding();renderStats();draw()}
+}
+async function fetchHist(x){
+ if(x.hload||x.hreal)return;x.hload=true;x.herr='';
+ try{const j=await mget({type:'history',symbol:x.t});const pts=(j.points||[]).filter(p=>Array.isArray(p)&&isFinite(p[1]));if(pts.length<5){const e=new Error('No chart data');e.code='no_data';throw e}
+  x.h=pts.map(p=>+p[1]);x.hd=pts.map(p=>{const[a,b,c]=String(p[0]).split('-').map(Number);return new Date(a,b-1,c,12)});x.hreal=true;
+  if(x.live)applyQuote(x,{price:x.p,changePct:x.c1*100,low:x.dl,high:x.dh,time:x.qt/1000});
+  if(!x.mlive){const y=x.h.slice(-253);x.lo=Math.min(...y);x.hi=Math.max(...y);x.r1=+((y[y.length-1]/y[0]-1)*100).toFixed(1);x.rlive=true}
+ }catch(e){x.herr=e.code||'error'}
+ x.hload=false;if(cur===x){draw();renderStats()}
+}
+async function addRemote(t,silent,type){
+ t=String(t||'').toUpperCase();if(!/^[A-Z0-9.\-]{1,12}$/.test(t))return null;if(byT(t))return byT(t);
+ try{const j=await mget({type:'stock',symbol:t}),p=j.profile||{},fund=/ETF|ETP/i.test(type||'');
+  if(byT(t))return byT(t);
+  const x=mk([t,p.name||t,p.industry||(fund?'Fund':'Stock'),`${p.name||t}. Added from live search, so it isn’t ranked in Bofao’s Picks.`],fund);
+  x.extra=true;x.h=[];x.hd=null;x.c1=0;applyQuote(x,j.quote);if(j.metrics)applyMetrics(x,j.metrics);U.push(x);return x}
+ catch(e){if(!silent)flash(e.code==='not_found'?`Couldn’t find a price for ${t}.`:e.message);return null}
+}
+function paintSources(){
+ const on=LIVE.on;$('#tapeLbl').textContent=on?'Live prices':'Demo prices';
+ $('#fSrc').textContent=on?`Prices and company figures come from Finnhub${LIVE.hist?', and charts from Twelve Data':''}. They can be delayed, and anything tagged demo is made up.`:'Every price and company figure here is simulated demo data, not a live quote.';
+ $('#pSrc').textContent=!on?'':LIVE.metrics==='ok'?'Company figures from Finnhub.':LIVE.metrics==='failed'?'Live company figures didn’t load, so these scores use demo figures.':'Loading live company figures…';
+}
 
 /* ===== Start ===== */
 reset();
@@ -641,6 +736,7 @@ $$('#rng button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.n==
 renderTape();load(byT('AAPL'));renderPicks();renderGrid();renderInv();renderWatch();quizRes();
 if(location.hash)route(true);
 firstOk([fromClaude(),fromServer()]).then(fn=>{AI=fn;setAI(fn?'ready':'off')});
+startLive();
 }
 </script>
 </body>
